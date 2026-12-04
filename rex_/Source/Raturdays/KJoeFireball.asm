@@ -1,5 +1,5 @@
 ###########################################################################################
-[Raturdays] Knuckle Joe fireball direction + stored-charge aura + muted fireball sounds [Claude]
+[Raturdays] Knuckle Joe fireball direction + charge aura/loss + muted fireball sounds [Claude]
 ###########################################################################################
 # Re-hooks BaseItem::processGameProc @ $80994d74 (runs every frame for every item; Stamina.asm also hooks it).
 # v3: was @ $80994e4c, which only runs for items in the dead area (blast zone), so it never ran in flight.
@@ -228,6 +228,51 @@ HOOK @ $80839218	# Fighter::processFixPosition (every frame, every fighter; r3 =
 	lwz r30, 0x60(r31)		# moduleAccesser
 	lwz r30, 0xD8(r30)		# moduleEnumeration
 	lwz r29, 0x64(r30)		# workManageModule
+	# -- charge loss: on death / rebirth, and when grabbed or hit out of the charging (hold) phase --
+	mr r3, r31
+	%call(0x80797608)		# soExternalValueAccesser::getStatusKind(fighter)
+	mr r26, r3
+	cmpwi r26, 0xBD			# Dead
+	beq- jtReset
+	cmpwi r26, 0xBE			# Rebirth
+	beq- jtReset
+	cmpwi r26, 0x112		# still in the neutral B charge action
+	beq+ jtKeep
+	mr r3, r29			# isFlag(LA-Bit[102]) = was in the charging phase (PSA sets it every hold frame)
+	%lwi(r4, 0x12000066)
+	lwz r12, 0x0(r3)
+	lwz r12, 0x4C(r12)
+	mtctr r12
+	bctrl
+	rlwinm. r3, r3, 0, 24, 31
+	beq+ jtKeep
+	mr r3, r29			# offFlag(LA-Bit[102]): handled
+	%lwi(r4, 0x12000066)
+	lwz r12, 0x0(r3)
+	lwz r12, 0x54(r12)
+	mtctr r12
+	bctrl
+	cmpwi r26, 0x3D			# Capture_Pulled .. Damage_Fall = grabbed or hit out of it
+	blt+ jtKeep			# (fire, rolls, dodges keep the charge)
+	cmpwi r26, 0x49
+	bgt+ jtKeep
+jtReset:
+	mr r3, r29			# offFlag(LA-Bit[102])
+	%lwi(r4, 0x12000066)
+	lwz r12, 0x0(r3)
+	lwz r12, 0x54(r12)
+	mtctr r12
+	bctrl
+	li r0, 0			# setFloat(0.0, LA-Float[29]) = charge gone
+	stw r0, 0x9C(r1)
+	lfs f1, 0x9C(r1)
+	mr r3, r29
+	%lwi(r4, 0x1100001D)
+	lwz r12, 0x0(r3)
+	lwz r12, 0x3C(r12)
+	mtctr r12
+	bctrl
+jtKeep:
 	bl jtData			# r28 = data: 3 aura handles, then per aura (x offset, y offset, z rotation)
 	word 0
 	word 0

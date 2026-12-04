@@ -582,5 +582,17 @@ Custom Random Names (150) - Gated [Sauz]
 * 8067E91B 8067E92B
 * 8067E938 8067E948
 * 8067E958 8067E965
+# Frame counter at 0x8067EA10 (unused bytes after the names) + name pick = (randi(150) + counter) % 150
+* C0000000 00000003
+* 3D808068 816CEA10
+* 396B0001 916CEA10
+* 4E800020 00000000
+# name entry Z: mix the counter into the random index (hook after bl randi)
+* C2675A10 00000005
+* 3D808068 816CEA10
+* 7C635A14 39600096
+* 7D835B96 7D8C59D6
+* 7C6C1850 3C808068
+* 60000000 00000000
 * E0000000 80008000
 .include Source/Raturdays/KJoeFireball.asm

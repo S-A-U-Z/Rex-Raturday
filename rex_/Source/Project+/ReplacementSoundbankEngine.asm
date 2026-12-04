@@ -14,6 +14,7 @@
 .alias sprintf                      = 0x803F89FC
 .alias strcat                       = 0x803FA384
 .alias itoa                         = 0x803fcb50
+.alias OSReport                     = 0x801D8600
 .alias SDStreamOpen                 = 0x805a7500
 .alias SDStreamRead                 = 0x805a7700
 .alias SDStreamClose                = 0x805a7650
