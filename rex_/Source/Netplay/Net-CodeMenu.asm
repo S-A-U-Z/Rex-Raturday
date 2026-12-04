@@ -462,7 +462,7 @@ loc_0x037:
 	li r3, 0x0
 	stb r3, 0x0(r31)
 	lis r3, 0x804e
-	ori r3, r3, 0x1aac
+	ori r3, r3, 0x1acc
 	subi r4, r25, 0x1
 	stw r4, 0x0(r3)
 	addi r25, r25, 0x18
@@ -509,7 +509,7 @@ loc_0x062:
 	li r3, 0x0
 	stb r3, 0x0(r31)
 	lis r3, 0x804e
-	ori r3, r3, 0x1d10
+	ori r3, r3, 0x1d30
 	subi r4, r25, 0x1
 	stw r4, 0x0(r3)
 	addi r25, r25, 0x18
@@ -556,7 +556,7 @@ loc_0x08D:
 	li r3, 0x0
 	stb r3, 0x0(r31)
 	lis r3, 0x804e
-	ori r3, r3, 0x1f74
+	ori r3, r3, 0x1f94
 	subi r4, r25, 0x1
 	stw r4, 0x0(r3)
 	addi r25, r25, 0x18
@@ -603,7 +603,7 @@ loc_0x0B8:
 	li r3, 0x0
 	stb r3, 0x0(r31)
 	lis r3, 0x804e
-	ori r3, r3, 0x21d8
+	ori r3, r3, 0x21f8
 	subi r4, r25, 0x1
 	stw r4, 0x0(r3)
 	addi r25, r25, 0x18
@@ -2261,35 +2261,35 @@ loc_0x09E:
 HOOK @ $80023D60                # Address = $(ba + 0x00023D60)
 {
 	lis r11, 0x804e
-	lwz r10, 0x266c(r11)
+	lwz r10, 0x268c(r11)
 	lis r12, 0x80b8
 	stw r10, 0x7aa8(r12)
-	lwz r10, 0x26a8(r11)
+	lwz r10, 0x26c8(r11)
 	stw r10, 0x7aec(r12)
-	lwz r10, 0x26e4(r11)
+	lwz r10, 0x2704(r11)
 	stw r10, 0x7ae8(r12)
-	lwz r10, 0x271c(r11)
+	lwz r10, 0x273c(r11)
 	stw r10, 0x7b10(r12)
-	lwz r10, 0x2760(r11)
+	lwz r10, 0x2780(r11)
 	lis r12, 0x80b9
 	stw r10, -0x7cac(r12)
-	lwz r10, 0x2794(r11)
+	lwz r10, 0x27b4(r11)
 	stw r10, -0x7ca8(r12)
-	lwz r10, 0x27cc(r11)
+	lwz r10, 0x27ec(r11)
 	stw r10, -0x7be0(r12)
-	lwz r10, 0x2814(r11)
+	lwz r10, 0x2834(r11)
 	stw r10, -0x7bbc(r12)
-	lwz r10, 0x2858(r11)
+	lwz r10, 0x2878(r11)
 	stw r10, -0x7ba4(r12)
-	lwz r10, 0x2898(r11)
+	lwz r10, 0x28b8(r11)
 	stw r10, -0x7ba0(r12)
-	lwz r10, 0x28d4(r11)
+	lwz r10, 0x28f4(r11)
 	stw r10, -0x7b88(r12)
-	lwz r10, 0x2914(r11)
+	lwz r10, 0x2934(r11)
 	stw r10, -0x7b7c(r12)
-	lwz r10, 0x2954(r11)
+	lwz r10, 0x2974(r11)
 	stw r10, -0x7af0(r12)
-	lwz r10, 0x299c(r11)
+	lwz r10, 0x29bc(r11)
 	stw r10, -0x7acc(r12)
 	lwz r12, 0x4(r11)
 	addi r10, r11, 0x7d8
@@ -2342,7 +2342,7 @@ HOOK @ $807C1A20                # Address = $(ba + 0x007C1A20)
 	stwu r1, -0x9c(r1)
 	stmw r3, 0x8(r1)
 	lis r31, 0x804e
-	lwz r31, 0x2c00(r31)
+	lwz r31, 0x2c20(r31)
 	cmpwi r31, 0x1
 	bne loc_0x038
 	lwz r27, 0xd8(r27)
@@ -2355,12 +2355,12 @@ HOOK @ $807C1A20                # Address = $(ba + 0x007C1A20)
 	lwz r31, 0x64(r26)
 	lfs f2, 0x8(r31)
 	lis r30, 0x804e
-	ori r30, r30, 0x2cdc
+	ori r30, r30, 0x2cfc
 	lfs f0, 0x8(r30)
 	fmuls f1, f1, f0
 	fadds f1, f1, f2
 	lis r30, 0x804e
-	ori r30, r30, 0x2c28
+	ori r30, r30, 0x2c48
 	lfs f2, 0x8(r30)
 	fneg f0, f2
 	fcmpu cr0, f1, f0
@@ -2376,12 +2376,12 @@ loc_0x024:
 	lwz r31, 0x58(r26)
 	lfs f2, 0xc(r31)
 	lis r30, 0x804e
-	ori r30, r30, 0x2d1c
+	ori r30, r30, 0x2d3c
 	lfs f0, 0x8(r30)
 	fmuls f1, f1, f0
 	fadds f1, f1, f2
 	lis r30, 0x804e
-	ori r30, r30, 0x2c64
+	ori r30, r30, 0x2c84
 	lfs f2, 0x8(r30)
 	fneg f0, f2
 	fcmpu cr0, f1, f0
@@ -2411,7 +2411,7 @@ loc_0x038:
 HOOK @ $8083ADE0                # Address = $(ba + 0x0083ADE0)
 {
 	lis r4, 0x804e
-	lwz r4, 0x2c00(r4)
+	lwz r4, 0x2c20(r4)
 	cmpwi r4, 0x1
 	bne loc_0x01C
 	cmpwi r3, -0x1
@@ -2568,7 +2568,7 @@ loc_0x014:
 HOOK @ $808E00A4                # Address = $(ba + 0x008E00A4)
 {
 	lis r6, 0x804e
-	lwz r6, 0x29d8(r6)
+	lwz r6, 0x29f8(r6)
 	cmpwi r6, 0x1
 	bne loc_0x005
 	li r0, 0x8
@@ -3703,7 +3703,7 @@ loc_0x028:
 	addi r26, r3, 0x1f
 	li r28, 0x0
 	lbz r27, 0x0(r26)
-	cmpwi r28, 0xa1
+	cmpwi r28, 0xa3
 	bge loc_0x055
 loc_0x04E:
 	cmpw r27, r30
@@ -3712,7 +3712,7 @@ loc_0x04E:
 loc_0x051:
 	lbzu r27, 0x4(r26)
 	addi r28, r28, 0x1
-	cmpwi r28, 0xa1
+	cmpwi r28, 0xa3
 	blt+ loc_0x04E
 loc_0x055:
 	lis r28, 0xffff
@@ -5088,7 +5088,7 @@ HOOK @ $808E0094                # Address = $(ba + 0x008E0094)
 	word 0x00000000                 # ....
 data_0x00D:
 	lis r30, 0x804e
-	lwz r30, 0x2a24(r30)
+	lwz r30, 0x2a44(r30)
 	cmplwi r30, 0x0
 	lis r11, 0x2
 	li r12, 0x0
@@ -5115,11 +5115,11 @@ loc_0x018:
 HOOK @ $808734F8                # Address = $(ba + 0x008734F8)
 {
 	lis r11, 0x804e
-	lwz r12, 0x2a6c(r11)
+	lwz r12, 0x2a8c(r11)
 	cmplwi r12, 0x0
 	beq loc_0x022
 	mtctr r12
-	lwz r11, 0x2b1c(r11)
+	lwz r11, 0x2b3c(r11)
 	mr r0, r11
 	bdz loc_0x018
 	add r0, r11, r3
@@ -5141,12 +5141,12 @@ loc_0x013:
 	subf r0, r0, r3
 loc_0x018:
 	lis r11, 0x804e
-	lwz r12, 0x2b5c(r11)
+	lwz r12, 0x2b7c(r11)
 	cmpw r0, r12
 	bge loc_0x01D
 	mr r0, r12
 loc_0x01D:
-	lwz r12, 0x2ba4(r11)
+	lwz r12, 0x2bc4(r11)
 	cmpw r0, r12
 	ble loc_0x021
 	mr r0, r12

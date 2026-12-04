@@ -1439,7 +1439,6 @@ op lwz r4, 0x5D00(r4)	@ $800AF6E0
 SSS Stage Lists and Alt Stage Display [DukeItOut, Kapedani]
 ###########################################################
 
-.alias muSelectStageSwitch__selectRandom		= 0x806b74f0
 .alias muSelectStageSwitch__dispPreview			= 0x806b6ab4
 .alias g_muSelectStageFileTask					= 0x806BB388
 .alias muSelectStageFileTask__deleteAllFileData	= 0x806b8768
@@ -1466,7 +1465,6 @@ SSS Stage Lists and Alt Stage Display [DukeItOut, Kapedani]
 .alias STAGE_FOLDER 					= 0x8053EFE4
 .alias ASL_BUTTON						= 0x800B9EA0
 .alias STAGE_STRIKE_TABLE				= 0x806AEDFA
-.alias RSS_HAZARD_DATA					= 0x806AEDBE
 .alias RSS_EXDATA_BONUS					= 0x806AEE18
 .alias CURRENT_PAGE						= 0x80496000
 .alias MUSIC_SELECT_STEP				= 0x80002810
@@ -1594,13 +1592,8 @@ HOOK @ $806b6b38	# muSelectStageTask::dispPreview
 	lbz r3, 0x25(r12)		# /
 	b forceHazard 
 notMusicSelect:
-	lbz r3, 0x46(r29)	# \ check if mixed hazards
-	cmpwi r3, 0x1		# /
+	lbz r3, 0x46(r29)	# all hazards / default / no hazards [Rex: Hazard Switch removed, default = hazards on]
 	srawi r3, r3, 1		# shift bit to the right so that all hazards = 0x0, no hazards = 0x1
-	bne+ forceHazard 	
-	subi r3, r28, 0x2
-	%lbd (r4, CURRENT_PAGE)
-	%call(muSelectStageSwitch__selectRandom)	# get if hazard from hazard switch
 forceHazard:
 	lis r12, 0x806B
 	ori r4, r12, 0x94EC	# MenSelMapCursorB

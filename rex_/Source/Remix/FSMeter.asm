@@ -159,10 +159,19 @@ end_displayMeter:
 	ori r12,r12,0x5ad0				# /
 	mtctr r12
 	bctrl
+	lis r11,0x805A					# \ playerNo is the port, not the HUD slot (Claude 2026-11-24, same lookup as Stamina.asm):
+	lwz r12,0x00E0(r11)				# | playerId = g_GameGlobal->globalModeMelee.playerInitData[playerNo].playerId
+	lwz r12,0x8(r12)				# |
+	mulli r3,r3,92					# |
+	add r12,r12,r3					# |
+	lbz r3,0x9A(r12)				# /
+	lwz r12,0x02D0(r11)				# \ IfMngr
+	add r3,r12,r3					# | HUD slot = IfMngr->field_0x68[playerId]
+	lbz r3,0x68(r3)					# /
+	cmplwi r3,0x3					# \ no valid HUD slot, don't do anything
+	bgt- end						# /
 	mulli r0,r3,0x4 				# math for IfPlayer slot
-	lis r3,0x805A					# \ IfMngr
-	lwz r3,0x02D0(r3)				# /
-	add r3,r3,r0 					# \ get the IfPlayer of the specific slot
+	add r3,r12,r0 					# \ get the IfPlayer of the HUD slot
 	lwz r3,0x4C(r3)					# /
 	cmpwi r3,0x0 					# \ no IfPlayer exists, don't do anything
 	beq- end						# /
