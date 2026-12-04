@@ -1,0 +1,586 @@
+###############################################
+[Legacy TE] Extra null pointer catch [Fracture]
+###############################################
+.RESET
+op cmplwi r0, 0x30 @ $8018CFC4
+op blt- 0x34	   @ $8018CFC8
+
+########################################################################
+Decrease MenuInstance Heap in SSE (for use with 242 + 50CC) [Exul Anima]
+########################################################################
+word 0x117E00 @ $8042207C     # Decreases MenuInstance heap by 48KB: 16KB is to resolve overlap between this and BrawlX heap in SSE, the other 32KB is room for expansion.
+
+.include Source/LegacyTE/Replays.asm
+.include Source/Extras/EXClassicTrophies.asm
+.include Source/Project+/StageFiles.asm
+.include Source/Project+/CustomRequirements.asm
+.include Source/Project+/Shake.asm
+.include Source/Project+/LedgeGrab.asm
+.include Source/Project+/ScreenKO.asm
+.include Source/Project+/Timeout.asm
+.include Source/Project+/UCF.asm
+.include Source/Project+/PSA.asm
+.include Source/Project+/AnimatedCSS.asm
+.include Source/Project+/Hurtbox.asm
+
+.include Source/ProjectM/IdleAudioFade.asm
+
+###############################################
+Sleep doesn't pierce armour in air [Eon]
+# Formerly in Source/ProjectM/PSA/Misc.asm
+# Moved so the rest of that file could be
+# converted into an inject!
+###############################################
+HOOK @ $8085CDD0
+{
+    stw r4, 0xC(r1)
+    lwz r3, 0xD8(r4)
+}
+HOOK @ $8085CDF0 
+{
+    lwz r3, 0xC(r1)
+    lwz r3, 0xD8(r3)
+    lwz r3, 0x14(r3)
+    lwz r12, 0(r3)
+    lwz r12, 0x14(r12)
+    mtctr r12 
+    bctrl 
+    cmpwi r3, 2 #if situation = in air, noReaction = true
+    beq true
+false:
+    li r3, 0
+    b %end%
+true:
+    li r3, 1
+}
+
+###########################################################
+Olimar Antenna Light Changes with Pikmin Color V1.1 [Magus]
+###########################################################
+HOOK @ $80913198
+{
+  lwz r12, 0x70(r21)	# \
+  lwz r12, 0x20(r12)	# |
+  lwz r12, 0x0C(r12)	# | Access character ID
+  lwz r12, 0x2D0(r12)	# |
+  lwz r12, 0x08(r12)	# |
+  lis r3, 0x9200	# | \ Safety check for Nana
+  cmpw r12, r3		# | |
+  bge- loc_0x12C	# | |
+  lis r3, 0x8120	# | |
+  cmpw r12, r3		# | |
+  blt- loc_0x12C	# | /
+  lwz r12, 0x110(r12)	# / 
+  cmpwi r12, 0x19		# \ 
+  bne+ loc_0x12C		# / Only do the below for Olimar
+  lwz r12, 32(r20)
+  lwz r12, 12(r12)
+  lwz r11, 212(r21)
+  addi r11, r11, 0x1D00
+  lwz r3, -8(r11)
+  li r0, 0xFFFF
+  rlwinm r3, r3, 10, 27, 31
+  cmpwi r3, 0x6
+  bge- loc_0x44
+  mulli r3, r3, 0xC
+  lwzx r11, r11, r3
+  lwz r0, 9468(r11)
+
+loc_0x44:
+  lwz r11, 372(r12)
+  lwz r3, 376(r12)
+  stw r0, 376(r12)
+  cmpw r11, r0;  beq+ loc_0x12C
+  cmpw r3, r0;  bne- loc_0x12C
+  stw r0, 372(r12)
+  stwu r1, -124(r1)
+  stmw r3, 8(r1)
+  mflr r31
+  mr r30, r0
+  lwz r29, 148(r21)
+  li r28, 0xE
+
+loc_0x7C:
+  lis r3, 0x805A
+  lwz r3, 328(r3)
+  lwz r4, 72(r29)
+  lis r5, 0x100
+  subi r5, r5, 0x100
+  li r6, 0x0
+  li r7, 0x0
+  lis r8, 0x1A
+  or r8, r8, r28
+  lis r12, 0x8006
+  ori r12, r12, 0xE20
+  mtctr r12
+  bctrl 
+  addi r28, r28, 0x1
+  cmpwi r28, 0x14
+  bne+ loc_0x7C
+  addi r30, r30, 0xF
+  li r22, 0xFFFF
+  lis r12, 0x3FC0
+  ori r12, r12, 0x0
+  stw r12, 20(r2)
+  li r11, 0x0
+  stw r11, 24(r2)
+  stw r11, 28(r2)
+  stw r11, 32(r2)
+  li r14, 0x2329
+  mr r3, r29
+  lis r4, 0x1A
+  or r4, r4, r30
+  li r5, 0x1E
+  addi r6, r2, 0x18
+  mr r7, r6
+  li r8, 0x0
+  li r9, 0x2
+  li r10, 0x0
+  lfs f1, 20(r2)
+  stw r22, 16(r2)
+  lis r12, 0x807A
+  ori r12, r12, 0x3DC0
+  mtctr r12
+  bctrl 
+  mtlr r31
+  lmw r3, 8(r1)
+  addi r1, r1, 0x7C
+
+loc_0x12C:
+  mr r3, r20
+}
+
+
+
+.include Source/ProjectM/SpecialModes/AllStarVs.asm
+.include Source/ProjectM/SpecialModes/BombRain.asm
+.include Source/ProjectM/SpecialModes/RandomElement.asm
+.include Source/ProjectM/SpecialModes/Rules.asm
+.include Source/ProjectM/SpecialModes/Stamina.asm
+.include Source/ProjectM/SpecialModes/Turbo.asm
+.include Source/ProjectM/SpecialModes/War.asm
+.include Source/ProjectM/SpecialModes/Wild.asm
+.include Source/ProjectM/SpecialModes/Zero2Death.asm
+
+.include Source/Project+/EffectCommands.asm
+.include Source/Project+/Attributes.asm
+.include Source/Project+/PokeTrainer.asm
+
+.include Source/Project+/L-Cancel.asm
+.include Source/Project+/InputSystem.asm
+.include Source/Project+/AirDodge.asm
+.include Source/Project+/Pause.asm
+.include Source/Project+/Collision.asm
+#.include Source/Project+/BootToCSS.asm
+.include Source/Project+/Boss.asm
+.include Source/Project+/Articles.asm
+.include Source/Project+/IndependentSub.asm
+.include Source/Project+/TrainingMode.asm
+.include Source/Project+/VictoryCamera.asm
+.include Source/Project+/ResultsSkip.asm
+.include Source/Project+/Unlocks.asm
+
+.include Source/LegacyTE/ASLHelper.asm
+.include Source/LegacyTE/UnboundedTeamEngine.asm
+
+.include Source/ProjectM/CustomAI.asm
+.include Source/ProjectM/Events.asm
+.include Source/ProjectM/Handicap.asm
+
+.include Source/Community/MusicSelect.asm
+.include Source/Community/Subspace.asm
+
+.include Source/Community/PSA/Angle.asm
+.include Source/Community/PSA/IC-Basics.asm
+.include Source/Community/PSA/Maths.asm
+.include Source/Community/PSA/PointerWizardry.asm
+.include Source/Community/PSA/PSA.asm
+.include Source/Community/PSA/VariableParameter.asm
+.include Source/Community/TrailEffects.asm
+.include source/Community/Character-CostumeSwapper.asm
+
+#.include Source/Project+/TexFlags.asm	# This code is currently having issues interacting with the Code Menu. Included 
+					# to allow an understanding of how it will mechanically work in the future.
+
+.include Source/P+Ex/AllStar.asm
+.include Source/P+Ex/CustomEnding.asm
+.include Source/P+Ex/Misc.asm
+.include Source/P+Ex/PassiveAnim.asm
+.include Source/P+Ex/PlatformIgnore.asm
+.include Source/P+Ex/SoundbankFix.asm
+.include Source/P+Ex/SlotEx.asm
+.include Source/Community/lavaInjectLoader.asm
+
+#.include Source/Remix/ArticlePlatforms.asm
+.include Source/Remix/CustomHUD.asm
+.include Source/Remix/UITouchups.asm
+.include Source/Remix/FinishZoom.asm
+.include Source/Remix/CSSFix.asm
+.include Source/Remix/Rules.asm
+.include Source/Remix/PSA.asm
+.include Source/Remix/Misc.asm
+.include Source/Remix/FSMeter.asm
+.include Source/Remix/ClassicMode.asm
+.include Source/Remix/Tags.asm
+
+.include Source/Extras/Console.asm	# Only use this on a Wii or Wii U! The codes in this are necessary for the slower specifications of the actual console.
+#.include Source/Extras/Netplay.asm	# Only use this in Dolphin! The codes in this will result in bad behavior on the Wii!
+
+.include Source/Extras/More.asm
+
+###############################
+Custom Random Names (150) - Gated [Sauz]
+###############################
+* 2067EA18 8067E0F0
+* 0667E0F0 00000885
+* EFBC94EF BCA6EFBC
+* A3EFBCAF 00EFBC94
+* EFBC9700 EFBC96EF
+* BC9700EF BCA1EFBC
+* A9EFBCB2 00EFBCA1
+* EFBCACEF BCB0EFBC
+* A8EFBCA1 00EFBCA1
+* EFBCAEEF BCA4EFBC
+* B900EFBC A1EFBCAE
+* EFBCAFEF BCAE00EF
+* BCA1EFBC B4EFBCAF
+* EFBCAD00 EFBCA2EF
+* BC90EFBC B8EFBCB8
+* 00EFBCA2 EFBCA1EF
+* BCB2EFBC AEEFBCB9
+* 00EFBCA2 EFBCA5EF
+* BCA1EFBC B3EFBCB4
+* 00EFBCA2 EFBCA5EF
+* BCB4EFBC A100EFBC
+* A2EFBCA9 EFBCACEF
+* BCB4EFBC A800EFBC
+* A2EFBCAC EFBCAFEF
+* BCAFEFBC A400EFBC
+* A2EFBCAE EFBCA1EF
+* BCAEEFBC A100EFBC
+* A2EFBCAF EFBCA7EF
+* BCB5EFBC B300EFBC
+* A2EFBCAF EFBCAEEF
+* BCA500EF BCA2EFBC
+* B2EFBCA1 EFBCB400
+* EFBCA2EF BCB2EFBC
+* A2EFBCB2 EFBCA100
+* EFBCA2EF BCB2EFBC
+* B5EFBCA8 00EFBCA2
+* EFBCB5EF BCA2EFBC
+* A2EFBCA1 00EFBCA2
+* EFBCB5EF BCA2EFBC
+* B500EFBC A2EFBCB5
+* EFBCADEF BCB000EF
+* BCA2EFBC B5EFBCAE
+* EFBCAEEF BCB900EF
+* BCA3EFBC A1EFBCAE
+* EFBCA4EF BCB900EF
+* BCA3EFBC A8EFBCA1
+* EFBCA400 EFBCA3EF
+* BCA8EFBC A5EFBCA5
+* EFBCBA00 EFBCA3EF
+* BCA8EFBC A9EFBCA2
+* EFBCA900 EFBCA3EF
+* BCA8EFBC A9EFBCAC
+* EFBCAC00 EFBCA3EF
+* BCACEFBC A9EFBCB0
+* EFBCA400 EFBCA3EF
+* BCACEFBC B5EFBCA5
+* EFBCB300 EFBCA3EF
+* BCAFEFBC ADEFBCA2
+* EFBCAF00 EFBCA3EF
+* BCB2EFBC A5EFBCA5
+* EFBCB000 EFBCA3EF
+* BCB2EFBC B5EFBCAE
+* EFBCAB00 EFBCA3EF
+* BCB5EFBC B2EFBCB3
+* EFBCA500 EFBCA3EF
+* BCB5EFBC B4EFBCA9
+* EFBCA500 EFBCA4EF
+* BCA1EFBC A4EFBCA4
+* EFBCB900 EFBCA4EF
+* BCA1EFBC B0EFBCA8
+* 00EFBCA4 EFBCA1EF
+* BCB3EFBC A800EFBC
+* A4EFBCA1 EFBCB7EF
+* BCA700EF BCA4EFBC
+* A5EFBCAD EFBCAFEF
+* BCAE00EF BCA4EFBC
+* AFEFBCAF EFBCAD00
+* EFBCA4EF BCB2EFBC
+* A9EFBCB0 00EFBCA4
+* EFBCB5EF BCA2EFBC
+* B3EFBC81 00EFBCA4
+* EFBCB5EF BCAEEFBC
+* ABEFBCB2 00EFBCA5
+* EFBCB2EF BCADEFBC
+* 8EEFBC8E 00EFBCA6
+* EFBCA1EF BCB400EF
+* BCA6EFBC A9EFBCAC
+* EFBCB4EF BCA800EF
+* BCA6EFBC ACEFBCA1
+* EFBCB400 EFBCA6EF
+* BCACEFBC A9EFBCAE
+* EFBCB400 EFBCA6EF
+* BCB2EFBC A5EFBCA1
+* EFBCAB00 EFBCA6EF
+* BCB2EFBC A5EFBCA4
+* 00EFBCA6 EFBCB2EF
+* BCA5EFBC AE00EFBC
+* A7EFBCA1 EFBCADEF
+* BCA5EFBC B200EFBC
+* A7EFBCA8 EFBCAFEF
+* BCB3EFBC B400EFBC
+* A7EFBCA8 EFBCAFEF
+* BCB5EFBC AC00EFBC
+* A7EFBCA9 EFBCB2EF
+* BCACEFBC B900EFBC
+* A7EFBCAF EFBCA400
+* EFBCA7EF BCB2EFBC
+* A1EFBCB0 EFBCA500
+* EFBCA7EF BCB2EFBC
+* A1EFBCB6 EFBCA500
+* EFBCA7EF BCB2EFBC
+* A9EFBCAD 00EFBCA7
+* EFBCB5EF BCB900EF
+* BCA8EFBC A1EFBCAE
+* EFBCAEEF BCA100EF
+* BCA8EFBC A1EFBCB5
+* EFBCAEEF BCB400EF
+* BCA8EFBC A5EFBCA1
+* EFBCA400 EFBCA8EF
+* BCA5EFBC ACEFBCAF
+* 00EFBCA9 EFBCB2EF
+* BCAFEFBC AE00EFBC
+* AAEFBCA1 EFBCA2EF
+* BCA2EFBC B200EFBC
+* AAEFBCA5 EFBCB0EF
+* BCB2EFBC B300EFBC
+* AAEFBCA5 EFBCB2EF
+* BCB2EFBC B900EFBC
+* AAEFBCA5 EFBCB3EF
+* BCB5EFBC B300EFBC
+* AAEFBCAE EFBCABEF
+* BCB9EFBC B300EFBC
+* AAEFBCAF EFBCB2EF
+* BCB0EFBC 8100EFBC
+* ABEFBCA9 EFBCA4EF
+* BCA4EFBC AF00EFBC
+* ABEFBCA9 EFBCACEF
+* BCACEFBC A100EFBC
+* ABEFBCA9 EFBCB4EF
+* BCB4EFBC B900EFBC
+* ACEFBCA1 EFBCA200
+* EFBCACEF BCA1EFBC
+* B0EFBCA9 EFBCAE00
+* EFBCACEF BCA1EFBC
+* B2EFBCB0 00EFBCAC
+* EFBCA1EF BCB6EFBC
+* A100EFBC ACEFBCA5
+* EFBCA6EF BCB400EF
+* BCACEFBC A9EFBCB0
+* 00EFBCAC EFBCADEF
+* BCA6EFBC A1EFBCAF
+* 00EFBCAD EFBCA1EF
+* BCACEFBC B400EFBC
+* ADEFBCA1 EFBCAEEF
+* BCA100EF BCADEFBC
+* A5EFBCAC EFBCA5EF
+* BCA500EF BCADEFBC
+* AFEFBCAD EFBCADEF
+* BCB900EF BCADEFBC
+* AFEFBCAE EFBCA5EF
+* BCB900EF BCADEFBC
+* B5EFBCB4 EFBCACEF
+* BCB900EF BCAEEFBC
+* 91EFBC90 EFBCA4EF
+* BCAF00EF BCAEEFBC
+* A5EFBCB2 EFBCA400
+* EFBCAEEF BCAFEFBC
+* AFEFBCA2 00EFBCAF
+* EFBCABEF BCA1EFBC
+* B900EFBC AFEFBCAD
+* EFBCA5EF BCA7EFBC
+* A100EFBC AFEFBCB4
+* EFBCA9EF BCB300EF
+* BCAFEFBC B5EFBCA7
+* EFBCA800 EFBCB0EF
+* BCA8EFBC AFEFBCA2
+* EFBC9F00 EFBCB0EF
+* BCA9EFBC BAEFBCBA
+* EFBCA100 EFBCB0EF
+* BCAFEFBC B7EFBCA5
+* EFBCB200 EFBCB0EF
+* BCB5EFBC AEEFBCA3
+* EFBCA800 EFBCB2EF
+* BCA1EFBC A2EFBCA9
+* EFBCB400 EFBCB2EF
+* BCA1EFBC AEEFBCA4
+* EFBCAD00 EFBCB2EF
+* BCA1EFBC B400EFBC
+* B2EFBCA5 EFBCA8EF
+* BCA5EFBC A500EFBC
+* B2EFBCA9 EFBCA7EF
+* BCA8EFBC B400EFBC
+* B2EFBCA9 EFBCABEF
+* BCA5EFBC B300EFBC
+* B2EFBCA9 EFBCBAEF
+* BCBA00EF BCB2EFBC
+* AFEFBCA2 EFBCA9EF
+* BCAE00EF BCB2EFBC
+* B5EFBCA8 EFBCB2EF
+* BCAF00EF BCB2EFBC
+* B5EFBCAE EFBC8E00
+* EFBCB3EF BCA1EFBC
+* A8EFBCB5 EFBCB200
+* EFBCB3EF BCA1EFBC
+* B3EFBCB3 EFBCB900
+* EFBCB3EF BCA1EFBC
+* B5EFBCBA 00EFBCB3
+* EFBCA3EF BCA1EFBC
+* B2EFBCA5 00EFBCB3
+* EFBCA3EF BCAFEFBC
+* AFEFBCA2 00EFBCB3
+* EFBCA3EF BCB2EFBC
+* B0EFBCB9 00EFBCB3
+* EFBCA8EF BCA1EFBC
+* A7EFBCB9 00EFBCB3
+* EFBCA8EF BCB2EFBC
+* B5EFBCA7 00EFBCB3
+* EFBCA9EF BCACEFBC
+* ACEFBCB9 00EFBCB3
+* EFBCACEF BCA1EFBC
+* B000EFBC B3EFBCAC
+* EFBCAFEF BCB000EF
+* BCB3EFBC ACEFBCB5
+* EFBCB2EF BCB000EF
+* BCB3EFBC ADEFBCA1
+* EFBCB3EF BCA800EF
+* BCB3EFBC ADEFBCB5
+* EFBCB2EF BCA600EF
+* BCB3EFBC AEEFBCA1
+* EFBCA9EF BCAC00EF
+* BCB3EFBC AEEFBCA1
+* EFBCB800 EFBCB3EF
+* BCAFEFBC AEEFBCB9
+* 00EFBCB3 EFBCB4EF
+* BCA1EFBC AEEFBCAB
+* 00EFBCB3 EFBCB4EF
+* BCA5EFBC A1EFBCAC
+* 00EFBCB3 EFBCB5EF
+* BCA7EFBC A1EFBCB2
+* 00EFBCB3 EFBCB5EF
+* BCBAEFBC B900EFBC
+* B4EFBCA1 EFBCAEEF
+* BCAB00EF BCB4EFBC
+* AFEFBCAD 00EFBCB4
+* EFBCB2EF BCAFEFBC
+* B5EFBCB4 00EFBCB5
+* EFBCA6EF BCAF00EF
+* BCB5EFBC A7EFBCAC
+* EFBCB900 EFBCB5EF
+* BCAFEFBC A800EFBC
+* B5EFBCB3 EFBCA1EF
+* BCA7EFBC A900EFBC
+* B6EFBCA5 EFBCACEF
+* BCADEFBC A100EFBC
+* B7EFBCA1 EFBCB4EF
+* BCA5EFBC B200EFBC
+* B7EFBCA5 EFBCB2EF
+* BCA5EFBC B700EFBC
+* B7EFBCA9 EFBCAEEF
+* BCA400EF BCB7EFBC
+* A9EFBCAE EFBCAEEF
+* BCB200EF BCB7EFBC
+* A9EFBCB4 EFBCA3EF
+* BCA800EF BCB7EFBC
+* A9EFBCBA EFBCB2EF
+* BCA400EF BCB8EFBC
+* A2EFBCAF EFBCB800
+* EFBCB9EF BCA1EFBC
+* A4EFBCAF EFBCB200
+* EFBCB9EF BCA9EFBC
+* ABEFBCA5 EFBCB300
+* EFBCB9EF BCAFEFBC
+* A7EFBCA9 00EFBCBA
+* EFBCAFEF BCA9EFBC
+* AEEFBCB8 00000000
+* 0667EA18 00000258
+* 8067E0F0 8067E0FD
+* 8067E104 8067E10B
+* 8067E115 8067E125
+* 8067E132 8067E13F
+* 8067E14C 8067E159
+* 8067E169 8067E179
+* 8067E186 8067E196
+* 8067E1A6 8067E1B6
+* 8067E1C6 8067E1D3
+* 8067E1E0 8067E1F0
+* 8067E1FD 8067E20D
+* 8067E21A 8067E227
+* 8067E237 8067E247
+* 8067E254 8067E264
+* 8067E274 8067E284
+* 8067E294 8067E2A4
+* 8067E2B4 8067E2C4
+* 8067E2D4 8067E2E4
+* 8067E2F4 8067E304
+* 8067E311 8067E31E
+* 8067E32B 8067E33B
+* 8067E348 8067E355
+* 8067E365 8067E375
+* 8067E385 8067E38F
+* 8067E39F 8067E3AC
+* 8067E3BC 8067E3CC
+* 8067E3D9 8067E3E6
+* 8067E3F6 8067E406
+* 8067E416 8067E426
+* 8067E430 8067E440
+* 8067E450 8067E45D
+* 8067E467 8067E477
+* 8067E487 8067E494
+* 8067E4A1 8067E4AE
+* 8067E4BE 8067E4CE
+* 8067E4DE 8067E4EE
+* 8067E4FE 8067E50E
+* 8067E51E 8067E52E
+* 8067E53E 8067E548
+* 8067E558 8067E565
+* 8067E572 8067E57F
+* 8067E589 8067E599
+* 8067E5A6 8067E5B3
+* 8067E5C3 8067E5D3
+* 8067E5E3 8067E5F3
+* 8067E603 8067E610
+* 8067E61D 8067E62A
+* 8067E63A 8067E647
+* 8067E654 8067E664
+* 8067E674 8067E684
+* 8067E694 8067E6A4
+* 8067E6B4 8067E6BE
+* 8067E6CE 8067E6DE
+* 8067E6EE 8067E6FB
+* 8067E70B 8067E71B
+* 8067E728 8067E738
+* 8067E748 8067E755
+* 8067E765 8067E775
+* 8067E785 8067E795
+* 8067E7A5 8067E7B5
+* 8067E7C2 8067E7CF
+* 8067E7DF 8067E7EF
+* 8067E7FF 8067E80F
+* 8067E81C 8067E829
+* 8067E839 8067E849
+* 8067E859 8067E866
+* 8067E873 8067E87D
+* 8067E88D 8067E897
+* 8067E8A4 8067E8AE
+* 8067E8BE 8067E8CE
+* 8067E8DE 8067E8EE
+* 8067E8FB 8067E90B
+* 8067E91B 8067E92B
+* 8067E938 8067E948
+* 8067E958 8067E965
+* E0000000 80008000
+.include Source/Raturdays/KJoeFireball.asm
