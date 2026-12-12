@@ -8,7 +8,6 @@ RSS Page Switch [DukeItOut, Kapedani]
 .alias muProcStageSwitch__init		= 0x806ab724
 .alias muProcStageSwitch__exit		= 0x806ac0e8
 .alias muSelectStageSwitch__selectSequential	= 0x806b7618
-.alias muSelectStageSwitch__selectRandom	= 0x806b74f0
 .alias muProcMenu__setAnimUpdateRate	= 0x806a53f8
 .alias MuObject__changeTexPatAnimN	= 0x800b4c14
 .alias MuObject__changeClrAnimN		= 0x800b50cc
@@ -33,7 +32,6 @@ RSS Page Switch [DukeItOut, Kapedani]
 .alias NUM_STAGES_EX_PAGE_START		= 0x80496002
 .alias NUM_STAGES 					= 0x800AF673
 .alias RSS_EXDATA					= 0x806AEDA0
-.alias RSS_HAZARD_DATA				= 0x806AEDBE
 .alias RSS_EXDATA_BONUS				= 0x806AEE18
 .alias RSS_EXDATA_PATH_FULL			= 0x806AEDE0
 .alias RSS_EXDATA_PATH				= 0x806AEDE4
@@ -48,7 +46,7 @@ RSS Page Switch [DukeItOut, Kapedani]
 .alias MUSIC_SELECT_STEP			= 0x80002810
 
 .alias DEFAULT_RSS_INDEX			= 0xFF	# Index of main .rss to load/save; is set to 0xFF for Netplay!
-.alias NUM_PRESETS					= 0x7	# Change for more presets
+.alias NUM_PRESETS					= 0x3	# Change for more presets [Rex: Default, Casual, Legal-Only]
 
 .alias LAST_PRESET = NUM_PRESETS - 1
 
@@ -147,35 +145,15 @@ op lwz r0, 0x750(r31) @ $806abd50	# /
 HOOK @ $806ab708	# muProcStageSwitch::__ct
 {
 	sth r0, 0x762(r30)	# \ Clear out additional byte at 0x763 (so it can be used as current page number)
-	sth r0, 0x764(r30)	# / Clear out additional bytes at 0x764 and 0x765 (so it can be used to keep track of whether in hazard switch and can be used to keep track of last page)	
-} 	
+	sth r0, 0x764(r30)	# / Clear out additional bytes at 0x764 and 0x765 (0x764 = 0xFF on full exit, 0x765 = last page)
+	stb r0, 0x760(r30)	# [Rex] No Custom Stages/Hazard Switch button: not attached to the menu and the cursor can't reach it
+}
 op lwz r5, 0x688(r23) @ $806abb18
 op mr r5, r22 @ $806abe24
 op mr r5, r27 @ $806ac264
 #op mr r21, r24 @ $806acb1c
 HOOK @ $806acb1c	# muProcStageSwitch::selectProc
 {
-	cmpwi r24, 0x29 			# \ Check if Custom Stage button is pressed
-	bne+ notHazardSwitchButton	# /
-	mr r3, r22
-	%call (muProcStageSwitch__exit)
-	mr r3, r22
-	lbz r12, 0x764(r3)	# \
-	not r12, r12		# | Flip between RSS/Hazard switch
-	andi. r12, r12, 0x1	# |
-	stb r12, 0x764(r3) 	# /
-	lwz r4, 0x654(r3)
-	%call (muProcStageSwitch__init)
-	li r4, 0x23
-	%lwd (r3, g_sndSystem)      # \
-    li r5, -0x1                 # |
-    li r6, 0x0                  # | g_sndSystem->playSE(0x23, -0x1, 0x0, 0x0, -0x1);
-    li r7, 0x0                  # |
-    li r8, -0x1                 # |
-    %call (sndSystem__playSE)   # /
-
-	%branch (0x806acd2c)
-notHazardSwitchButton:
 	li r12, 0x0							# \ reset RSS_CURRENT_PRESET
 	%shd(r12, r11, RSS_CURRENT_PRESET)	# /
 	mr r21, r24
@@ -183,15 +161,6 @@ notHazardSwitchButton:
 	blt+ %end%
 	addi r21, r24, 0x9 
 }
-HOOK @ $806a4170	# muRuleTask::__ct
-{
-	stw	r3, 0x248(r20)	# Original operation
-	addi r4, r31, 1024	# "MenMainSwitch0106_TopN__0"
-	%call (MuObject__changeTexPatAnimN)	# Initialize pat anim for go to Hazard switch button
-	lwz r3, 0x248(r20)
-}
-op li r5, 0x14 @ $806abd2c	# \ setAnimFrame also change pat frame along with clr for Hazard switch button
-op li r5, 0x14 @ $806abd44	# /
 
 HOOK @ $806ac260	# muProcStageSwitch::selectProc
 {	
@@ -282,14 +251,12 @@ notExiting:
 
 	%lwi (r12, RSS_EXDATA)			# \
 	mulli r10, r9, 0x6				# |
-	mulli r11, r11, 0x1e			# |
-	add r10, r10, r11				# |
 	add r8, r12, r10				# |
 	lbz r10, 0x739(r30)				# \	
 	andi. r10, r10, 0x3				# | 
 	stb r10, 0x0(r8)				# |
 	lbz r10, 0x73A(r30)				# |
-	stb r10, 0x1(r8)				# | Store random/hazard stage switch data for current page
+	stb r10, 0x1(r8)				# | Store random stage switch data for current page
 	lhz r10, 0x73C(r30)				# |
 	sth r10, 0x2(r8)				# |
 	lhz r10, 0x73E(r30)				# |
@@ -351,7 +318,7 @@ HOOK @ $806a40b4	# muRuleTask::__ct
 {
 	stw	r3, 0x1A0(r20)	# Original operation
 	addi r4, r31, 868
-	%call (MuObject__changeTexPatAnimN)	# Initialize pat anim for go to Hazard switch button
+	%call (MuObject__changeTexPatAnimN)	# Initialize pat anim for the page button
 	lwz r3, 0x1A0(r20)
 }
 
@@ -393,11 +360,6 @@ HOOK @ $806abac0	# muProcStageSwitch::init
 	add r3, r3, r24		# | this->muObjects[i + 0x57]
 	lwz r3, 0x15c(r3)	# /
 	subi r4, r26, 0x1420	# "MenMainSwitch0105_TopN__0"
-	lbz r12, 0x764(r31)		# \
-	cmpwi r12, 0x0			# | check if hazard switch
-	beq+ notHazardSwitch	# /
-	subi r4, r26, 0x1412	# "105_TopN__0"
-notHazardSwitch:
 	%call (MuObject__changeClrAnimN)		# \
 	mr r3, r31								# |
 	addi r4, r22, 0x57						# | Set animUpdateRate to 0.0 to ensure anim doesn't play 
@@ -424,11 +386,6 @@ HOOK @ $806abc24	# muProcStageSwitch::init
 	add r3, r3, r27		# | this->muObjects[i + 0x76]
 	lwz r3, 0x1d8(r3)	# /
 	subi r4, r26, 0x1420	# "MenMainSwitch0105_TopN__0"
-	lbz r12, 0x764(r31)		# \
-	cmpwi r12, 0x0			# | check if hazard switch
-	beq+ notHazardSwitch	# /
-	subi r4, r26, 0x1412	# "105_TopN__0"
-notHazardSwitch:
 	%call (MuObject__changeClrAnimN)		# \
 	mr r3, r31								# |
 	addi r4, r22, 0x76						# | Set animUpdateRate to 0.0 to ensure anim doesn't play 
@@ -535,11 +492,6 @@ HOOK @ $806aba4c	# muProcStageSwitch::init
 	lwz	r3, 0x64C(r31)		# \ this->muObjects[0x54] (title)
 	lwz	r3, 0x150(r3)		# /
 	subi r4, r26, 0x14BC	# "MenMainSwitch0101_TopN__0"
-	lbz r22, 0x764(r31)		# \
-	cmpwi r22, 0x0			# | check if hazard switch
-	beq+ notHazardSwitch	# /
-	subi r4, r26, 0x14AE	# "101_TopN__0"
-notHazardSwitch:
 	%call (MuObject__changeTexPatAnimN)		# \
 	mr r3, r31								# |
 	li r4, 0x54								# | Set animUpdateRate to 0.0 to ensure anim doesn't play 
@@ -550,10 +502,6 @@ notHazardSwitch:
 	lwz	r3, 0x64C(r31)		# \ this->muObjects[0x55]	(turn all stages)
 	lwz	r3, 0x154(r3)		# /
 	subi r4, r26, 0x1488	# "MenMainSwitch0106_TopN__0"
-	cmpwi r22, 0x0			# \ check if hazard switch
-	beq+ notHazardSwitch2	# /
-	subi r4, r26, 0x147A	# "106_TopN__0"
-notHazardSwitch2:
 	%call (MuObject__changeClrAnimN)		# \
 	mr r3, r31								# |
 	li r4, 0x55								# | Set animUpdateRate to 0.0 to ensure anim doesn't play 
@@ -595,15 +543,9 @@ HOOK @ $806ab938	# muProcStageSwitch::init
 {
 	%lwi (r12, RSS_EXDATA)	# \
 	lbz r10, 0x763(r31)		# |
-	mulli r10, r10, 0x6		# | 
-	lbz r11, 0x764(r31)		# |
-	mulli r11, r11, 0x1e	# | Get random (or hazard) stage switch data for current page
-	add r10, r10, r11		# |
+	mulli r10, r10, 0x6		# | Get random stage switch data for current page
 	lhzx r11, r12, r10 		# | 
 	slwi r11,r11,8			# |
-	lbz r3, 0x764(r31)		# \
-	slwi r3,r3,18			# | Get whether or not in hazard switch
-	or r11, r3, r11		 	# /
 	addi r10, r10, 0x2		# |
 	lwzx r3, r12, r10		# /
 }
@@ -613,15 +555,12 @@ HOOK @ $806ac04c	# muProcStageSwitch::proc
 	%lwi (r12, RSS_EXDATA)			# \
 	lbz r9, 0x763(r31)				# |
 	mulli r10, r9, 0x6				# |
-	lbz r11, 0x764(r31)				# |
-	mulli r11, r11, 0x1e			# |
-	add r10, r10, r11				# |
 	add r8, r12, r10				# |
 	lbz r10, 0x739(r31)				# \
 	andi. r10, r10, 0x3				# |
 	stb r10, 0x0(r8)				# |
 	lbz r10, 0x73A(r31)				# | 
-	stb r10, 0x1(r8)				# | Store random/hazard stage switch data for current page
+	stb r10, 0x1(r8)				# | Store random stage switch data for current page
 	lhz r10, 0x73C(r31)				# |
 	sth r10, 0x2(r8)				# |
 	lhz r10, 0x73E(r31)				# |	
@@ -961,40 +900,9 @@ checkIfNand:							# |
 	cmpwi r12, 0x0						# /
 }
 
-CODE @ $806b74f0	# muSelectStageTask::selectRandom (turn into function to get hazard setting)
-{
-	%lwi (r12, RSS_HAZARD_DATA)
-	mulli r10, r4, 0x6				# \
-	add r12, r12, r10				# |
-	cmpwi r3, 0x1f					# |
-	blt+ notMeleeStages				# |
-	subi r3, r3, 0xF 				# | 
-	subi r12, r12, 0x2				# | Get hazard setting from selected stage
-notMeleeStages:						# |
-	#lwz r10, 0x2(r12)				# |
-	lhz r10, 0x2(r12)				# |
-	slwi r10,r10,16					# |
-	lhz r12, 0x4(r12)				# |
-	or r10, r10, r12				# |
-	not r10, r10					# |
-	sraw r10, r10, r3				# |
-	andi. r3, r10, 0x1				# |
-	blr
-}
-
 HOOK @ $806c9030	# scSelStage::process
 {
-	%lbd (r4, CURRENT_PAGE)
-	lbz r8, 0x45(r5)	# selectStageTask->hazard
-
-	lwz r3, 0x6158(r5)	# selectStageTask->selectedEntry.index
-	lwz r9, 0x40(r5)	# \
-	cmplwi r9, 0x2		# | check if setting < 3
-	ble- setHazard 		# /
-random:
-	%call(muSelectStageSwitch__selectRandom)	# get hazard setting
-	mr r8, r3
-setHazard:
+	lbz r8, 0x45(r5)	# selectStageTask->hazard [Rex: Hazard Switch removed, random rule picks use the SSS setting too]
 	lwz	r5, 0x3AC(r31)
 	%lwd(r3, g_GameGlobal)
 	lwz	r4, 0x14(r3)

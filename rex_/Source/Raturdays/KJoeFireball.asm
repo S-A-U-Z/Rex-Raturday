@@ -209,7 +209,7 @@ HOOK @ $80839218	# Fighter::processFixPosition (every frame, every fighter; r3 =
 {
 	# ---- [Raturdays] Knuckle Joe (ftKind 0x5F): stored full fireball charge -> 3 charge auras that follow him ----
 	# Shown while LA-Bit[101] (0x12000065) is on (Joe is in the charge action) or the charge LA-Float[29]
-	# (0x1100001D) is >= 240 (stored full charge). The aura (0x01040025) loops forever once detached, so the code spawns
+	# (0x1100001D) is >= 180 (stored full charge). The aura (0x01040025) loops forever once detached, so the code spawns
 	# 3 (offset + turned), moves them to him every frame (setPos) and kills them when the charge is used / he charges.
 	stwu r1, -0xC0(r1)
 	stw r0, 0x8(r1)
@@ -285,7 +285,7 @@ jtKeep:
 	word 0x42F00000
 	word 0xBF99999A
 	word 0x40A66666
-	word 0x43700000
+	word 0x43340000
 jtData:
 	mflr r28
 	li r27, 0			# want the auras?
@@ -303,7 +303,7 @@ jtData:
 	lwz r12, 0x38(r12)
 	mtctr r12
 	bctrl
-	%lwi(r12, 0x43700000)		# 240.0 = full
+	%lwi(r12, 0x43340000)		# 180.0 = full
 	stw r12, 0x9C(r1)
 	lfs f0, 0x9C(r1)
 	fcmpo cr0, f1, f0

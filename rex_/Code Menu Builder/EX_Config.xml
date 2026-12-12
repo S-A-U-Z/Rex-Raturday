@@ -144,6 +144,8 @@
     <character name="Excitebiker" slotID="0x82" />
     <character name="Fancy Pants" slotID="0x87" />
     <character name="Zero" slotID="0x67" />
+    <character name="Mach Rider" slotID="0x8D" />
+    <character name="Ice Climber" slotID="0x8F" />
   </characterList>
   <!--Use this block to register Addons for inclusion in the menu!-->
   <!--To define entries manually, you may add entries to this block!-->

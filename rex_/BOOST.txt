@@ -597,4 +597,5 @@ Custom Random Names (150) - Gated [Sauz]
 * E0000000 80008000
 #.include Source/Raturdays/KJoeFireball.asm	# moved into pf/module/ft_kjoe.rel (BrawlModding\FighterModuleCodes\kjoe_ft.c), 2026-12-02
 
-.include Source/Raturdays/CSSDiamondHitbox.asm
+#.include Source/Raturdays/CSSDiamondHitbox.asm	# moved into pf/plugins/CSSCoins.rel (BrawlModding\Rebrand\plugin), 2026-12-08
+#.include Source/Raturdays/CSSCoinsFloat.asm	# moved into pf/plugins/CSSCoins.rel (BrawlModding\Rebrand\plugin), 2026-12-08

@@ -133,7 +133,7 @@ HOOK @ $8068482C        #Go to SSS (This occurs only while holding L)
 0x80, 0x81, 0x82, 0x83,  | # Zero Suit Samus, Roxas, Excitebiker, Mega Man
 0x84, 0x85, 0x86, 0x87,  | # Lucina, Deathborn, Hero, Fancy Pants
 0x88, 0x89, 0x8A, 0x8B,  | # Wolf, Mythra, Super Sonic, Sephiroth
-0x8C, 0x8D, 0x8E, 0x8F,  | # Kumatora, Unknown, Pyra, Unknown
+0x8C, 0x8D, 0x8E, 0x8F,  | # Kumatora, Mach Rider, Pyra, Unknown
 0x90, 0x91, 0x92, 0x93,  | # Unknown, Banjo-Kazooie, Incineroar, Unknown
 0x94, 0x95, 0x96, 0x97,  | # Mega Charizard X, Roy, Unknown, Zack
 0x98, 0x99, 0x9A, 0x9B,  | # Unknown, Giga Dry Bowser, Bayonetta, Meta Knight
