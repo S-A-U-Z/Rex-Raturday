@@ -26,7 +26,7 @@
 			<defaultValue value="false" editable="true" />
 		</codeMenuToggle>
 		<codeMenuToggle name="Autosave Replays">
-			<defaultValue value="true" editable="true" />
+			<defaultValue value="false" editable="true" />
 		</codeMenuToggle>
 		<codeMenuToggle name="Save Previous Replay">
 			<defaultValue value="false" editable="true" />
@@ -287,14 +287,14 @@
 			<option value="10" />
 		</codeMenuSelection>
 		<codeMenuSelection name="Automatic L-Cancelling">
-			<defaultOption index="0" editable="true" />
+			<defaultOption index="2" editable="true" />
 			<option value="OFF" />
 			<option value="ON" />
 			<option value="Modified" />
 		</codeMenuSelection>
 		<codeMenuFloat name="ALC Modifier">
 			<minValue value="0.099000" />
-			<defaultValue value="0.500000" editable="true" />
+			<defaultValue value="0.700000" editable="true" />
 			<maxValue value="3.000000" />
 			<speed value="0.050000" />
 		</codeMenuFloat>
@@ -327,12 +327,12 @@
 			<!--Note: This Selection is a mirror of "Player 1 Codes > Input Buffer"!-->
 		</codeMenuSelection>
 		<codeMenuSelection name="Automatic L-Cancelling">
-			<defaultOption index="0" editable="true" />
+			<defaultOption index="2" editable="true" />
 			<!--Note: This Selection is a mirror of "Player 1 Codes > Automatic L-Cancelling"!-->
 		</codeMenuSelection>
 		<codeMenuFloat name="ALC Modifier">
 			<minValue value="0.099000" />
-			<defaultValue value="0.500000" editable="true" />
+			<defaultValue value="0.700000" editable="true" />
 			<maxValue value="3.000000" />
 			<speed value="0.050000" />
 		</codeMenuFloat>
@@ -365,12 +365,12 @@
 			<!--Note: This Selection is a mirror of "Player 1 Codes > Input Buffer"!-->
 		</codeMenuSelection>
 		<codeMenuSelection name="Automatic L-Cancelling">
-			<defaultOption index="0" editable="true" />
+			<defaultOption index="2" editable="true" />
 			<!--Note: This Selection is a mirror of "Player 1 Codes > Automatic L-Cancelling"!-->
 		</codeMenuSelection>
 		<codeMenuFloat name="ALC Modifier">
 			<minValue value="0.099000" />
-			<defaultValue value="0.500000" editable="true" />
+			<defaultValue value="0.700000" editable="true" />
 			<maxValue value="3.000000" />
 			<speed value="0.050000" />
 		</codeMenuFloat>
@@ -403,12 +403,12 @@
 			<!--Note: This Selection is a mirror of "Player 1 Codes > Input Buffer"!-->
 		</codeMenuSelection>
 		<codeMenuSelection name="Automatic L-Cancelling">
-			<defaultOption index="0" editable="true" />
+			<defaultOption index="2" editable="true" />
 			<!--Note: This Selection is a mirror of "Player 1 Codes > Automatic L-Cancelling"!-->
 		</codeMenuSelection>
 		<codeMenuFloat name="ALC Modifier">
 			<minValue value="0.099000" />
-			<defaultValue value="0.500000" editable="true" />
+			<defaultValue value="0.700000" editable="true" />
 			<maxValue value="3.000000" />
 			<speed value="0.050000" />
 		</codeMenuFloat>

@@ -326,4 +326,4 @@ Source/Extras/Netplay.asm
 Source/Extras/More.asm
 Custom Random Names (150) - Gated [Sauz]
 Source/Raturdays/KJoeFireball.asm
-	[Raturdays] Knuckle Joe fireball faces its velocity (+ Stamina world-wrap item hook) [Claude]
+	[Raturdays] Knuckle Joe fireball direction + stored-charge aura + muted fireball sounds [Claude]
