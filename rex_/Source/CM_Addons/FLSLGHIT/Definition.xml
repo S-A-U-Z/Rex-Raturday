@@ -1,0 +1,7 @@
+<addon name="Flashing Lights on Hit toggle v1.0.0 [MarioDox]" shortName="FLSLGHIT">
+	<codeMenuPage shortName="_MAIN">
+		<codeMenuToggle name="Flashing lights on hit" shortName="ONOFF">
+			<defaultValue value="true" />
+		</codeMenuToggle>
+	</codeMenuPage>
+</addon>

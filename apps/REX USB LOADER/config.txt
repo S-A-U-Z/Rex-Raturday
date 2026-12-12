@@ -1,0 +1,25 @@
+# USBLoader config
+# lines starting with # are comments
+# see README-CFG.txt for help on options
+
+# For Super Smash REX, the config is actually in meta.xml
+# That config is read first, and this config file is ignored.
+# This config is still here for documentation purposes. 
+
+# Automatically boot this Game ID
+RSBE01
+# Disable the GUI completely
+intro = 0
+# Choose the USB device as the boot disk
+device = usb
+# Leave partition stuff on auto
+partition = auto
+# Boot with IOS-249
+ios = 249
+# Video settings on default with sharpness patches
+video = system
+video_patch = all
+# Enable Ocarina codes and patches
+ocarina = 1
+# Hooktype set to AxNextFrame
+hooktype = axframe
