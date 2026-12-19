@@ -1,0 +1,392 @@
+PowerPC Assembly Functions (Code Menu Building Utility v1.5.3)
+Building "dnet.cmnu" for Project+ EX Netplay (Dolphin)
+Note: This code menu was configured for use with Dolphin only, and IS NOT COMPATIBLE with consoles!
+	Attempting to use this code menu on console can (and likely will) damage your system.
+
+Applying Menu Properties block from "EX_Config.xml"...
+Build Base Folder argument detected, applying settings...
+[SUCCESS] Build Base Folder is now "rex_/./."!
+Menu Title argument detected, applying settings...
+[SUCCESS] Menu title is now "REX ZERO Code Menu"!
+Menu header comments block detected! Parsing contents...
+[WARNING] Comment Declaration block parsed, but no valid entries were found!
+
+Applying Line Colors block from "EX_Config.xml"...
+[WARNING] Line Colors Block parsed, but no valid entries found!
+
+Parsing Character List block from "EX_Config.xml"...
+Base Character List argument detected, applying settings...
+[SUCCESS] Base Character list changed to "P+EX (Alloys)"!
+Adding Characters to Character List...
+[ADDED] "Lyn" (Slot ID = 0x34)
+[ADDED] "Dr. Mario" (Slot ID = 0x36)
+[ADDED] "Mega Man X" (Slot ID = 0x37)
+[ADDED] "Isaac" (Slot ID = 0x3A)
+[ADDED] "Young Link" (Slot ID = 0x3F)
+[ADDED] "Dark Samus" (Slot ID = 0x40)
+[ADDED] "Pichu" (Slot ID = 0x41)
+[ADDED] "Metal Sonic" (Slot ID = 0x42)
+[ADDED] "Bomberman" (Slot ID = 0x43)
+[ADDED] "Big Boss" (Slot ID = 0x44)
+[ADDED] "Ken" (Slot ID = 0x45)
+[ADDED] "Phantom Ganon" (Slot ID = 0x46)
+[ADDED] "Blood Falcon" (Slot ID = 0x47)
+[ADDED] "Lucina" (Slot ID = 0x4B)
+[ADDED] "Dr. Luigi" (Slot ID = 0x4C)
+[ADDED] "Shadow" (Slot ID = 0x4D)
+[ADDED] "Nu-13" (Slot ID = 0x4E)
+[ADDED] "Cloud" (Slot ID = 0x4F)
+[ADDED] "Dark Pit" (Slot ID = 0x50)
+[ADDED] "Sukapon" (Slot ID = 0x51)
+[ADDED] "Ryu" (Slot ID = 0x52)
+[ADDED] "Ninten" (Slot ID = 0x53)
+[ADDED] "Dry Bowser" (Slot ID = 0x54)
+[ADDED] "Geno" (Slot ID = 0x55)
+[ADDED] "Elizabeth" (Slot ID = 0x56)
+[ADDED] "Navarre" (Slot ID = 0x57)
+[ADDED] "Alph" (Slot ID = 0x58)
+[ADDED] "Chrom" (Slot ID = 0x59)
+[ADDED] "Shulk" (Slot ID = 0x5A)
+[ADDED] "Yu" (Slot ID = 0x5B)
+[ADDED] "Squall" (Slot ID = 0x5C)
+[ADDED] "Toon Zelda" (Slot ID = 0x5D)
+[ADDED] "Daisy" (Slot ID = 0x5E)
+[ADDED] "Knuckle Joe" (Slot ID = 0x5F)
+[ADDED] "Louie" (Slot ID = 0x60)
+[ADDED] "Corrin(F)" (Slot ID = 0x61)
+[ADDED] "Sceptile" (Slot ID = 0x62)
+[ADDED] "Little Mac" (Slot ID = 0x63)
+[ADDED] "PAC-MAN" (Slot ID = 0x64)
+[ADDED] "Toad" (Slot ID = 0x65)
+[ADDED] "Blaziken" (Slot ID = 0x66)
+[ADDED] "Zero" (Slot ID = 0x67)
+[ADDED] "Black Knight" (Slot ID = 0x68)
+[ADDED] "Masked Man" (Slot ID = 0x69)
+[ADDED] "Robin(M)" (Slot ID = 0x6E)
+[ADDED] "Sans" (Slot ID = 0x6F)
+[ADDED] "Isabelle" (Slot ID = 0x70)
+[ADDED] "Palutena" (Slot ID = 0x71)
+[ADDED] "Zeraora" (Slot ID = 0x72)
+[ADDED] "Tails" (Slot ID = 0x73)
+[ADDED] "Bandana Dee" (Slot ID = 0x74)
+[ADDED] "Sub-Zero" (Slot ID = 0x75)
+[ADDED] "Sandbag" (Slot ID = 0x76)
+[ADDED] "Simon" (Slot ID = 0x77)
+[ADDED] "Richter" (Slot ID = 0x78)
+[ADDED] "Black Shadow" (Slot ID = 0x79)
+[ADDED] "Metal Face" (Slot ID = 0x7A)
+[ADDED] "Terry" (Slot ID = 0x7B)
+[ADDED] "Fierce Deity" (Slot ID = 0x7C)
+[ADDED] "Joker" (Slot ID = 0x7D)
+[ADDED] "VectorMan" (Slot ID = 0x7E)
+[ADDED] "Wii Fit Trainer(F)" (Slot ID = 0x7F)
+[ADDED] "Zero Suit Samus(Ult)" (Slot ID = 0x80)
+[ADDED] "Roxas" (Slot ID = 0x81)
+[ADDED] "Corrin(M)" (Slot ID = 0x82)
+[ADDED] "Lucina(Ult)" (Slot ID = 0x84)
+[ADDED] "Deathborn" (Slot ID = 0x85)
+[ADDED] "Hero" (Slot ID = 0x86)
+[ADDED] "Wolf(Ult)" (Slot ID = 0x88)
+[ADDED] "Mythra" (Slot ID = 0x89)
+[ADDED] "Super Sonic" (Slot ID = 0x8A)
+[ADDED] "Sephiroth" (Slot ID = 0x8B)
+[ADDED] "Kumatora" (Slot ID = 0x8C)
+[ADDED] "Pyra" (Slot ID = 0x8E)
+[ADDED] "Banjo-Kazooie" (Slot ID = 0x91)
+[ADDED] "Incineroar" (Slot ID = 0x92)
+[ADDED] "Mega Charizard X" (Slot ID = 0x94)
+[ADDED] "Roy(Ult)" (Slot ID = 0x95)
+[ADDED] "Zack" (Slot ID = 0x97)
+[ADDED] "Giga Dry Bowser" (Slot ID = 0x99)
+[ADDED] "Bayonetta" (Slot ID = 0x9A)
+[ADDED] "Meta Knight(Brawl)" (Slot ID = 0x9B)
+[ADDED] "Big Jigglypuff" (Slot ID = 0x9C)
+[ADDED] "Silver" (Slot ID = 0x9D)
+[ADDED] "Mega Mewtwo Y" (Slot ID = 0x9F)
+[ADDED] "Metal Mario" (Slot ID = 0xA1)
+[ADDED] "Sora" (Slot ID = 0xA2)
+[ADDED] "Mega Lucario" (Slot ID = 0xA3)
+[ADDED] "Ganondorf(Sword)" (Slot ID = 0xA4)
+[ADDED] "Suitless Samus" (Slot ID = 0xA5)
+[ADDED] "Giant D.K." (Slot ID = 0xA6)
+[ADDED] "Falco(Ult)" (Slot ID = 0xA7)
+[ADDED] "Lucas(Ult)" (Slot ID = 0xA8)
+[ADDED] "Wii Fit Trainer(M)" (Slot ID = 0xA9)
+[ADDED] "King K. Rool" (Slot ID = 0xAB)
+[ADDED] "Alucard" (Slot ID = 0xAC)
+[ADDED] "Rock" (Slot ID = 0xB0)
+[ADDED] "Shovel Knight" (Slot ID = 0xB7)
+[ADDED] "Kazuya" (Slot ID = 0xBB)
+[ADDED] "Super Shadow" (Slot ID = 0xBD)
+[ADDED] "Master Chief" (Slot ID = 0xBF)
+[ADDED] "Primid" (Slot ID = 0xC0)
+[ADDED] "Dark Samus(Ult)" (Slot ID = 0xC4)
+[ADDED] "Sol Badguy" (Slot ID = 0xC7)
+[ADDED] "Dragon King" (Slot ID = 0xCC)
+[ADDED] "Chrom(Ult)" (Slot ID = 0xAD)
+[ADDED] "Greninja" (Slot ID = 0xB8)
+[ADDED] "Dedede(Ult)" (Slot ID = 0xB2)
+[ADDED] "Mega Man" (Slot ID = 0x83)
+[CHANGED] "Corrin(M)" (Slot ID: 0x82): Name = "Excitebiker"
+[ADDED] "Fancy Pants" (Slot ID = 0x87)
+[ERROR] Unable to process entry "Zero" (Slot ID = 0x67)!
+	Name is used by: "Zero" (Slot ID = 0x67)!
+	Slot ID is used by: "Zero" (Slot ID = 0x67)!
+Final Character List (Base List = "P+EX (Alloys)")
+	"Alph" (Slot ID = 0x58)
+	"Alucard" (Slot ID = 0xAC)
+	"Bandana Dee" (Slot ID = 0x74)
+	"Banjo-Kazooie" (Slot ID = 0x91)
+	"Bayonetta" (Slot ID = 0x9A)
+	"Big Boss" (Slot ID = 0x44)
+	"Big Jigglypuff" (Slot ID = 0x9C)
+	"Black Knight" (Slot ID = 0x68)
+	"Black Shadow" (Slot ID = 0x79)
+	"Blaziken" (Slot ID = 0x66)
+	"Blood Falcon" (Slot ID = 0x47)
+	"Blue Alloy" (Slot ID = 0x6B)
+	"Bomberman" (Slot ID = 0x43)
+	"Bowser" (Slot ID = 0x0C)
+	"Captain Falcon" (Slot ID = 0x0A)
+	"Charizard" (Slot ID = 0x1E)
+	"Chrom" (Slot ID = 0x59)
+	"Chrom(Ult)" (Slot ID = 0xAD)
+	"Cloud" (Slot ID = 0x4F)
+	"Corrin(F)" (Slot ID = 0x61)
+	"Daisy" (Slot ID = 0x5E)
+	"Dark Pit" (Slot ID = 0x50)
+	"Dark Samus" (Slot ID = 0x40)
+	"Dark Samus(Ult)" (Slot ID = 0xC4)
+	"Deathborn" (Slot ID = 0x85)
+	"Dedede" (Slot ID = 0x23)
+	"Dedede(Ult)" (Slot ID = 0xB2)
+	"Diddy Kong" (Slot ID = 0x1C)
+	"Donkey Kong" (Slot ID = 0x01)
+	"Dr. Luigi" (Slot ID = 0x4C)
+	"Dr. Mario" (Slot ID = 0x36)
+	"Dragon King" (Slot ID = 0xCC)
+	"Dry Bowser" (Slot ID = 0x54)
+	"Elizabeth" (Slot ID = 0x56)
+	"Excitebiker" (Slot ID = 0x82)
+	"Falco" (Slot ID = 0x15)
+	"Falco(Ult)" (Slot ID = 0xA7)
+	"Fancy Pants" (Slot ID = 0x87)
+	"Fierce Deity" (Slot ID = 0x7C)
+	"Fox" (Slot ID = 0x07)
+	"Ganondorf" (Slot ID = 0x16)
+	"Ganondorf(Sword)" (Slot ID = 0xA4)
+	"Geno" (Slot ID = 0x55)
+	"Giant D.K." (Slot ID = 0xA6)
+	"Giga Bowser" (Slot ID = 0x2C)
+	"Giga Dry Bowser" (Slot ID = 0x99)
+	"Green Alloy" (Slot ID = 0x6D)
+	"Greninja" (Slot ID = 0xB8)
+	"Hero" (Slot ID = 0x86)
+	"Ice Climbers" (Slot ID = 0x10)
+	"Ike" (Slot ID = 0x25)
+	"Incineroar" (Slot ID = 0x92)
+	"Isaac" (Slot ID = 0x3A)
+	"Isabelle" (Slot ID = 0x70)
+	"Ivysaur" (Slot ID = 0x22)
+	"Jigglypuff" (Slot ID = 0x27)
+	"Joker" (Slot ID = 0x7D)
+	"Kazuya" (Slot ID = 0xBB)
+	"Ken" (Slot ID = 0x45)
+	"King K. Rool" (Slot ID = 0xAB)
+	"Kirby" (Slot ID = 0x06)
+	"Knuckle Joe" (Slot ID = 0x5F)
+	"Knuckles" (Slot ID = 0x35)
+	"Kumatora" (Slot ID = 0x8C)
+	"Link" (Slot ID = 0x02)
+	"Little Mac" (Slot ID = 0x63)
+	"Louie" (Slot ID = 0x60)
+	"Lucario" (Slot ID = 0x24)
+	"Lucas" (Slot ID = 0x1B)
+	"Lucas(Ult)" (Slot ID = 0xA8)
+	"Lucina" (Slot ID = 0x4B)
+	"Lucina(Ult)" (Slot ID = 0x84)
+	"Luigi" (Slot ID = 0x09)
+	"Lyn" (Slot ID = 0x34)
+	"Mario" (Slot ID = 0x00)
+	"Marth" (Slot ID = 0x13)
+	"Masked Man" (Slot ID = 0x69)
+	"Master Chief" (Slot ID = 0xBF)
+	"Mega Charizard X" (Slot ID = 0x94)
+	"Mega Lucario" (Slot ID = 0xA3)
+	"Mega Man" (Slot ID = 0x83)
+	"Mega Man X" (Slot ID = 0x37)
+	"Mega Mewtwo Y" (Slot ID = 0x9F)
+	"Meta Knight" (Slot ID = 0x18)
+	"Meta Knight(Brawl)" (Slot ID = 0x9B)
+	"Metal Face" (Slot ID = 0x7A)
+	"Metal Mario" (Slot ID = 0xA1)
+	"Metal Sonic" (Slot ID = 0x42)
+	"Mewtwo" (Slot ID = 0x33)
+	"Mr. Game and Watch" (Slot ID = 0x14)
+	"Mythra" (Slot ID = 0x89)
+	"Navarre" (Slot ID = 0x57)
+	"Ness" (Slot ID = 0x0B)
+	"Ninten" (Slot ID = 0x53)
+	"Nu-13" (Slot ID = 0x4E)
+	"Olimar" (Slot ID = 0x1A)
+	"PAC-MAN" (Slot ID = 0x64)
+	"Palutena" (Slot ID = 0x71)
+	"Peach" (Slot ID = 0x0D)
+	"Phantom Ganon" (Slot ID = 0x46)
+	"Pichu" (Slot ID = 0x41)
+	"Pikachu" (Slot ID = 0x08)
+	"Pit" (Slot ID = 0x19)
+	"Primid" (Slot ID = 0xC0)
+	"Pyra" (Slot ID = 0x8E)
+	"R.O.B." (Slot ID = 0x26)
+	"Red Alloy" (Slot ID = 0x6A)
+	"Richter" (Slot ID = 0x78)
+	"Ridley" (Slot ID = 0x38)
+	"Robin(M)" (Slot ID = 0x6E)
+	"Rock" (Slot ID = 0xB0)
+	"Roxas" (Slot ID = 0x81)
+	"Roy" (Slot ID = 0x32)
+	"Roy(Ult)" (Slot ID = 0x95)
+	"Ryu" (Slot ID = 0x52)
+	"Samus" (Slot ID = 0x03)
+	"Sandbag" (Slot ID = 0x76)
+	"Sans" (Slot ID = 0x6F)
+	"Sceptile" (Slot ID = 0x62)
+	"Sephiroth" (Slot ID = 0x8B)
+	"Shadow" (Slot ID = 0x4D)
+	"Sheik" (Slot ID = 0x0F)
+	"Shovel Knight" (Slot ID = 0xB7)
+	"Shulk" (Slot ID = 0x5A)
+	"Silver" (Slot ID = 0x9D)
+	"Simon" (Slot ID = 0x77)
+	"Snake" (Slot ID = 0x2A)
+	"Sol Badguy" (Slot ID = 0xC7)
+	"Sonic" (Slot ID = 0x2B)
+	"Sopo" (Slot ID = 0x11)
+	"Sora" (Slot ID = 0xA2)
+	"Squall" (Slot ID = 0x5C)
+	"Squirtle" (Slot ID = 0x20)
+	"Sub-Zero" (Slot ID = 0x75)
+	"Suitless Samus" (Slot ID = 0xA5)
+	"Sukapon" (Slot ID = 0x51)
+	"Super Shadow" (Slot ID = 0xBD)
+	"Super Sonic" (Slot ID = 0x8A)
+	"Tails" (Slot ID = 0x73)
+	"Terry" (Slot ID = 0x7B)
+	"Toad" (Slot ID = 0x65)
+	"Toon Link" (Slot ID = 0x28)
+	"Toon Zelda" (Slot ID = 0x5D)
+	"VectorMan" (Slot ID = 0x7E)
+	"Waluigi" (Slot ID = 0x39)
+	"Wario" (Slot ID = 0x17)
+	"Warioman" (Slot ID = 0x2D)
+	"Wii Fit Trainer(F)" (Slot ID = 0x7F)
+	"Wii Fit Trainer(M)" (Slot ID = 0xA9)
+	"Wolf" (Slot ID = 0x29)
+	"Wolf(Ult)" (Slot ID = 0x88)
+	"Yellow Alloy" (Slot ID = 0x6C)
+	"Yoshi" (Slot ID = 0x05)
+	"Young Link" (Slot ID = 0x3F)
+	"Yu" (Slot ID = 0x5B)
+	"Zack" (Slot ID = 0x97)
+	"Zelda" (Slot ID = 0x0E)
+	"Zeraora" (Slot ID = 0x72)
+	"Zero" (Slot ID = 0x67)
+	"Zero Suit Samus" (Slot ID = 0x04)
+	"Zero Suit Samus(Ult)" (Slot ID = 0x80)
+
+Parsing Addon Includes block from "EX_Config.xml"...
+[NOTE] Auto-Detect Mode enabled! Collecting Addons from "./Addons/"...
+[SUCCESS] Identified 4 potential Addon(s)!
+Attempting to parse Addon in "./Addons/Flashing Lights on Hit Toggle"... 
+[SUCCESS] Successfully parsed and included Addon "Flashing Lights on Hit toggle v1.0.0 [MarioDox]" (ShortName: "FLSLGHIT")!
+Attempting to parse Addon in "./Addons/Hitfalling Toggle v1.0.1"... 
+[SUCCESS] Successfully parsed and included Addon "Hitfalling Toggle v1.0.1 [Eon, mawwwk, QuickLava]" (ShortName: "WIPMHTFL")!
+Attempting to parse Addon in "./Addons/Raycast Debugger Toggle v1.0.1"... 
+[SUCCESS] Successfully parsed and included Addon "Raycast Debugger Toggle v1.0.1 [Eon, QuickLava]" (ShortName: "RAYDEBUG")!
+Attempting to parse Addon in "./Addons/Universal Walljumps v1.0.1"... 
+[SUCCESS] Successfully parsed and included Addon "Universal Walljumps v1.0.1 [Dantarion, QuickLava]" (ShortName: "UNVWLJMP")!
+
+Adding Rosters to Code Menu from "EX_Config.xml"...
+[ADDED]"EX Only" (Filename: CSS_EXOnly.bx)
+[ADDED]"L-Loads Only" (Filename: CSS_LLoad.bx)
+[ADDED]"vP+" (Filename: CSS_PPlus.bx)
+Final Roster List:
+	"Default" (Filename: css.bx)
+	"EX Only" (Filename: CSS_EXOnly.bx)
+	"L-Loads Only" (Filename: CSS_LLoad.bx)
+	"vP+" (Filename: CSS_PPlus.bx)
+
+Setting Dash Attack Item Grab Toggle status...
+[SET] Feature is now included!
+
+Setting Jumpsquat Modifier status...
+[SET] Feature is now included!
+
+Setting Player Slot Color Changer status... 
+[SET] Feature is now included!
+Parsing Color Definitions... 
+[ADDED] "Pink"!
+[ADDED] "Purple"!
+	Flags: DisableHueMod
+[ADDED] "Orange"!
+[ADDED] "Cyan"!
+[ADDED] "Gray"!
+	Flags: DisableSatModUp | DisableSatModDown
+[ADDED] "Light Gray"!
+	Flags: DisableSatModUp | DisableSatModDown
+[ADDED] "Black"!
+	Flags: DisableSatModUp | DisableSatModDown | DisableLumModUp | DisableLumModDown
+[ADDED] "Black_IG"!
+	Flags: DisableSatModUp | DisableSatModDown | DisableLumModUp | DisableLumModDown
+[ADDED] "White"!
+	Flags: DisableSatModUp | DisableSatModDown
+Parsing Color Scheme Definitions... 
+[ADDED] "Pink"!
+[ADDED] "Purple"!
+[ADDED] "Orange"!
+[ADDED] "Cyan"!
+[ADDED] "Gray"!
+[ADDED] "Black"!
+[ADDED] "White"!
+[ADDED] "RGB"!
+[ADDED] "DarkRGB"!
+Final Color Scheme List:
+           "P1" [P1 + Red Team]
+           "P2" [P2 + Blue Team]
+           "P3" [P3]
+           "P4" [P4 + Green Team]
+         "Pink" 
+       "Purple" 
+       "Orange" 
+         "Cyan" 
+         "Gray" 
+        "Black" 
+        "White" 
+          "RGB" 
+      "DarkRGB" 
+
+
+Finalizing Addon Content Installs...
+Installing "Flashing Lights on Hit toggle v1.0.0 [MarioDox]"...
+	Page Target "_MAIN"... Success!
+Installing "Hitfalling Toggle v1.0.1 [Eon, mawwwk, QuickLava]"...
+	Page Target "_SPECIAL"... Success!
+Installing "Raycast Debugger Toggle v1.0.1 [Eon, QuickLava]"...
+	Page Target "_DEBUG"... Success!
+Installing "Universal Walljumps v1.0.1 [Dantarion, QuickLava]"...
+	Page Target "_SPECIAL"... Success!
+
+Parsing Options XML from "./Code_Menu_Output/Net-Code_Menu_Options.xml"...
+[SUCCESS] Applying settings...
+[NOTE] XML parsed successfully, no changes detected!
+Note: Backed up ".././pf/menu3/dnet.cmnu" and overwrote it with the newly built Code Menu.
+
+Writing ASM file... Success!
+Note: Backed up ".././Source/Netplay/Net-CodeMenu.asm" and overwrote it with the newly built ASM.
+Note: Additionally copied over Addons folder!
+Note: Backed up and rebuilt ".././NETPLAY.GCT".
+Note: Backed up and rebuilt ".././NETBOOST.GCT".
+Note: The built GCTs are configured for use in Dolphin Netplay only, and ARE NOT COMPATIBLE with consoles!
+Attempting to use them on console can (and likely will) damage your system.
+
