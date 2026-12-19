@@ -4193,11 +4193,11 @@ loc_0x021:
 	lis r31, 0x804e
 	ori r31, r31, 0x788
 	stw r4, 0x0(r31)
-	lis r29, 0x804e
-	ori r29, r29, 0x774
-	lbzx r29, r29, r8
-	cmpwi r29, 0x78
-	bge loc_0x068
+	lis r29, 0x805a                 # [Rex] tag read from the CSS selection data: g_GameGlobal->selCharData
+	lwz r29, 0xe0(r29)
+	lwz r29, 0x10(r29)
+	mulli r27, r8, 0x5c
+	add r29, r29, r27
 	mr r30, r4
 	lis r31, 0x804e
 	ori r31, r31, 0x648
@@ -4217,10 +4217,10 @@ loc_0x021:
 	mr r4, r30
 	bla 0x3fa280
 	subi r20, r7, 0x7
-	mulli r31, r29, 0x124
-	lis r30, 0x9017
-	ori r30, r30, 0x2e20
-	lhzux r31, r30, r31
+	li r26, 0x6                     # [Rex] up to 5 tag characters
+	addi r30, r29, 0xc4             # [Rex] playersInitData[port].name (0xB8 + 0x0C)
+	nop
+	lhz r31, 0x0(r30)
 	li r27, 0x24
 	stbu r27, 0x1(r20)
 	lis r27, 0x804e
@@ -4229,8 +4229,8 @@ loc_0x021:
 	beq loc_0x054
 loc_0x048:
 	li r29, 0x14
-	cmpwi r29, 0x21
-	bge loc_0x051
+	subic. r26, r26, 0x1
+	beq loc_0x054
 loc_0x04B:
 	rlwnm r28, r31, r29, 28, 31     # (Mask: 0x0000000f)
 	lbzx r28, r27, r28
