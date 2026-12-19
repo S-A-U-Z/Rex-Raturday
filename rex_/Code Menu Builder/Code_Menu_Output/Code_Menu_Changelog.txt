@@ -130,6 +130,8 @@ Adding Characters to Character List...
 [ERROR] Unable to process entry "Zero" (Slot ID = 0x67)!
 	Name is used by: "Zero" (Slot ID = 0x67)!
 	Slot ID is used by: "Zero" (Slot ID = 0x67)!
+[ADDED] "Mach Rider" (Slot ID = 0x8D)
+[ADDED] "Ice Climber" (Slot ID = 0x8F)
 Final Character List (Base List = "P+EX (Alloys)")
 	"Alph" (Slot ID = 0x58)
 	"Alucard" (Slot ID = 0xAC)
@@ -180,6 +182,7 @@ Final Character List (Base List = "P+EX (Alloys)")
 	"Green Alloy" (Slot ID = 0x6D)
 	"Greninja" (Slot ID = 0xB8)
 	"Hero" (Slot ID = 0x86)
+	"Ice Climber" (Slot ID = 0x8F)
 	"Ice Climbers" (Slot ID = 0x10)
 	"Ike" (Slot ID = 0x25)
 	"Incineroar" (Slot ID = 0x92)
@@ -205,6 +208,7 @@ Final Character List (Base List = "P+EX (Alloys)")
 	"Lucina(Ult)" (Slot ID = 0x84)
 	"Luigi" (Slot ID = 0x09)
 	"Lyn" (Slot ID = 0x34)
+	"Mach Rider" (Slot ID = 0x8D)
 	"Mario" (Slot ID = 0x00)
 	"Marth" (Slot ID = 0x13)
 	"Masked Man" (Slot ID = 0x69)
@@ -393,5 +397,8 @@ Parsing Options XML from "./Code_Menu_Output/Code_Menu_Options.xml"...
 	- Default Option is now "Modified" (index 2)
 [CHANGED] "Player 4 Codes > ALC Modifier"
 	- Default Value is now 0.70
+Note: Backed up ".././pf/menu3/data.cmnu" and overwrote it with the newly built Code Menu.
 
 Writing ASM file... Success!
+Note: Backed up ".././Source/CodeMenu/CodeMenu.asm" and overwrote it with the newly built ASM.
+Note: Additionally copied over Addons folder!

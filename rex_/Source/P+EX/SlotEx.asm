@@ -11,7 +11,7 @@ Table:
 0x0480A504, 0xFFFFFFFF, 0xFFFFFFFF, 0xFFFFFFFF,  | # Zero Suit Samus, Yoshi, Kirby, Fox
 0xFFFFFFFF, 0xFFFFFFFF, 0x0A470A0A, 0xFFFFFFFF,  | # Pikachu, Luigi, Captain Falcon, Ness
 0x0C300C0C, 0x0D5E0D0D, 0xFFFFFFFF, 0xFFFFFFFF,  | # Bowser, Peach, Zelda, Sheik
-0xFFFFFFFF, 0xFFFFFFFF, 0xFFFFFFFF, 0x13A71313,  | # Ice Climbers, Marth, Mr. Game & Watch, Falco
+0x108F1010, 0xFFFFFFFF, 0xFFFFFFFF, 0x13A71313,  | # Ice Climbers, Marth, Mr. Game & Watch, Falco
 0x14A41414, 0x15351515, 0x169B1616, 0x17501717,  | # Ganondorf, Wario, Meta Knight, Pit
 0xFFFFFFFF, 0x19A81919, 0xFFFFFFFF, 0xFFFFFFFF,  | # Olimar, Lucas, Diddy Kong, Unknown
 0x1C941C1C, 0xFFFFFFFF, 0xFFFFFFFF, 0x1FB21F1F,  | # Charizard, Squirtle, Ivysaur, King Dedede
@@ -42,7 +42,7 @@ Table:
 0xFFFFFFFF, 0xFFFFFFFF, 0xFFFFFFFF, 0xFFFFFFFF,  | # Zero Suit Samus, Roxas, Excitebiker, Mega Man
 0xFFFFFFFF, 0xFFFFFFFF, 0xFFFFFFFF, 0xFFFFFFFF,  | # Lucina, Deathborn, Hero, Fancy Pants
 0xFFFFFFFF, 0xFFFFFFFF, 0xFFFFFFFF, 0xFFFFFFFF,  | # Wolf, Mythra, Super Sonic, Sephiroth
-0xFFFFFFFF, 0xFFFFFFFF, 0xFFFFFFFF, 0xFFFFFFFF,  | # Kumatora, Unknown, Pyra, Unknown
+0xFFFFFFFF, 0xFFFFFFFF, 0xFFFFFFFF, 0xFFFFFFFF,  | # Kumatora, Mach Rider, Pyra, Ice Climber
 0xFFFFFFFF, 0xFFFFFFFF, 0xFFFFFFFF, 0xFFFFFFFF,  | # Unknown, Banjo-Kazooie, Incineroar, Unknown
 0xFFFFFFFF, 0xFFFFFFFF, 0xFFFFFFFF, 0xFFFFFFFF,  | # Mega Charizard X, Roy, Unknown, Zack
 0xFFFFFFFF, 0xFFFFFFFF, 0xFFFFFFFF, 0xFFFFFFFF,  | # Unknown, Giga Dry Bowser, Bayonetta, Meta Knight

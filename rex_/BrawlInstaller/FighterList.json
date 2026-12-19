@@ -5808,5 +5808,40 @@
     "CosmeticAttributes": null,
     "CSSSlotAttributes": null,
     "ExportFranchiseIcon": true
+  },
+  {
+    "EntryName": "Mach Rider",
+    "FighterFileName": "Mach",
+    "FullPacFileName": "mach/FitMach.pac",
+    "FullKirbyPacFileName": "kirby/FitKirbyMach.pac",
+    "ModuleFileName": "ft_mach.rel",
+    "InternalName": "MACH",
+    "DisplayName": "Mach Rider",
+    "Ids": {
+      "FighterConfigId": 141,
+      "CosmeticConfigId": 141,
+      "SlotConfigId": 141,
+      "CSSSlotConfigId": 141,
+      "CosmeticId": 52,
+      "FranchiseId": 51,
+      "TrophyThumbnailId": null,
+      "RecordsIconId": null,
+      "StageId": null,
+      "StageCosmeticId": null,
+      "MasqueradeId": null,
+      "TrophyId": null
+    },
+    "VictoryThemeId": 61440,
+    "CreditsThemeId": 61441,
+    "SoundbankId": 540,
+    "KirbySoundbankId": 60,
+    "KirbyLoadType": 0,
+    "EffectPacId": 419,
+    "KirbyEffectPacId": null,
+    "FighterAttributes": null,
+    "SlotAttributes": null,
+    "CosmeticAttributes": null,
+    "CSSSlotAttributes": null,
+    "ExportFranchiseIcon": true
   }
 ]
