@@ -300,8 +300,26 @@ streamOpened:
   lwz r4, 8(r4)			# Normally E3C6C
   bla 0x1D3698			# Gets pointer info for bank 144
   */
+  mr r9, r4                 # [Rex] keep the Group Ref Vector
   mr r4, r8
   bla 0x3FEC
+  # [Rex] Fix (2026-11-28): when a custom bank is reloaded back to back (CSS -> SSS), its expansion
+  # slot can be empty here (no copy of the bank 0x144 template). That gave a 9-byte header length,
+  # tripped the guard and left the fighter silent for the whole match. Rebuild the slot instead.
+  lwz r0, 0x84(r3)          # \ Template copy's file count (0x5C + 0x28)
+  cmpwi r0, 0               # | Already set up?
+  bne+ haveCopy             # /
+  stw r8, 0(r3)             # Claim the slot for this bank
+  mr r30, r3
+  lwz r4, 0xA28(r9)         # \ Group Obj of bank 0x144 (the custom-bank template)
+  add r4, r28, r4           # /
+  lwz r5, 0x28(r4)          # \ Same copy size as HOOK $801C7918
+  slwi r5, r5, 5            # |
+  addi r5, r5, 0x2C         # /
+  addi r3, r30, 0x5C
+  bla 0x4338                # memcpy
+  mr r3, r30
+haveCopy:
   addi r3, r3, 0x5C
   b sawndHeaderLenCalc
 notCustomBank:
@@ -423,15 +441,9 @@ badSawnd:
   %call (SDStreamClose)      # /
   bl guardPrint
   word 0x52534245
-  word 0x20677561
-  word 0x72643A20
-  word 0x62616420
-  word 0x7361776E
-  word 0x64202530
-  word 0x33582C20
-  word 0x7573696E
-  word 0x67206469
-  word 0x73630A00
+  word 0x20626164
+  word 0x20253033
+  word 0x580A0000
 guardPrint:
   mflr r3                    # \ Log it, so it shows up in dolphin.log
   subi r4, r26, 0x7          # |

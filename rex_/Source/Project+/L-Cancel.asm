@@ -159,6 +159,8 @@ L-Cancel Landing Lag and Success Rate and Score Display is Auto L-Cancel Option 
 #
 # 3.1: Added replay support
 # 3.1a: Fixed Multiman Brawl Alloy crash.
+# R+: Momentum carry. An uncanceled aerial landing keeps sliding: its ground friction is multiplied by
+#     CarryFriction until the landing ends. L-canceled landings are unchanged.
 #########################################################################################################################################################################
 #check frame = 6 and disable flash
 # Code Menu mod made by Desi, based on Per Player versions by wiiztec
@@ -166,6 +168,7 @@ L-Cancel Landing Lag and Success Rate and Score Display is Auto L-Cancel Option 
 .alias CodeMenuStart = 0x804E
 .alias CodeMenuHeader = 0x02A8       #Offset of word containing location of the player 1 toggle. Source is compiled with headers for this.
 .alias CodeMenuHeaderInputBuffer = 0x2C4
+.alias CarryFriction = 0x3E80        #[R+] Top half of the float. 0x3E80 = 0.25, 0x3F00 = 0.5, 0x3F80 = 1.0 (no carry), 0 = never slows down
 
 HOOK @ $80874850 
 {
@@ -251,9 +254,12 @@ checkForAutoLcancel:
   lbz r11, 0xB(r6)     #Load Option Selection
   cmpwi r11, 0x1
   beq applyRedFlashNoCancel
+  bl carryMomentum      #[R+] uncanceled
+  li r6, 0
   b checkForInputBuffer
 
 applyRedFlashNoCancel:
+  bl carryMomentum      #[R+] uncanceled
   lis r0, 0xFF00      #Red Flash
   ori r0, r0, 0x0080
   bl 0x4  #set LR
@@ -268,6 +274,7 @@ applyModifiedLCancelFlash:
   add r6, r11, r6
   lfs f0, 0x8 (r6)
   fmuls f30, f30, f0
+  bl carryMomentum      #[R+] uncanceled
   lis r0, 0x8000      #Purple Flash for Modified Values
   ori r0, r0, 0x8080
   bl 0x4  #set LR
@@ -374,6 +381,41 @@ loc_0x98:
   fdivs f31, f31, f30
   b %end%
 
+
+#[R+] Momentum carry: lower the friction of the fighter's active ground movement.
+#The game rebuilds it at the next action, so nothing has to be put back. Leaves f1 alone (needed below).
+#0x18-0x20(r1) are free here (the function only fills them after this hook).
+carryMomentum:
+  mflr r0
+  stw r0, 0x18(r1)
+  li r4, 3                  # 3 = stop energy, then 0 = motion energy (the one landings use)
+carryLoop:
+  stw r4, 0x1C(r1)
+  lwz r3, 0xD8(r31)
+  lwz r3, 0x7C(r3)          # kinetic module
+  lwz r12, 0x0(r3)
+  lwz r12, 0x20(r12)        # getEnergy
+  mtctr r12
+  bctrl
+  lbz r0, 0x5(r3)
+  andi. r0, r0, 0x80        # is it active?
+  beq carryNext
+  lis r0, CarryFriction
+  stw r0, 0x20(r1)
+  lfs f0, 0x20(r1)
+  lfs f4, 0x20(r3)          # friction X
+  fmuls f4, f4, f0
+  stfs f4, 0x20(r3)
+  lfs f4, 0x24(r3)          # friction Y
+  fmuls f4, f4, f0
+  stfs f4, 0x24(r3)
+carryNext:
+  lwz r4, 0x1C(r1)
+  subic. r4, r4, 3
+  beq carryLoop
+  lwz r0, 0x18(r1)
+  mtlr r0
+  blr
 
 applyFlash:
   #Set r0 to color. First 6 digits are color, last 2 digits are opacity.

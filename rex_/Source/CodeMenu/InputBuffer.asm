@@ -1,110 +1,78 @@
 
-################################
-Per Player Input Buffer [Desiac]
-################################
+###########################################################
+Per Player and Per Name Input Buffer V2.0 [Desiac, R+]
+#
+# 2.0: Each name now has its own buffer (0-5), set with the
+#      "BUFFER" row of CSS Custom Controls.
+#      The value for each player is settled once, when the
+#      match is set up, and kept in the match settings:
+#        1. Code Menu "Input Buffer", if it isn't 0
+#        2. The buffer of the player's name
+#        3. 0 (the Damage Gauge 3-frame rule still applies)
+#      Nothing can change it during the match, and replays
+#      keep it because they save the match settings.
+###########################################################
+.alias CodeMenuStart  = 0x804E
+.alias CodeMenuHeader = 0x02C4       #Offset of word containing location of the player 1 toggle. Source is compiled with headers for this.
+.alias TagSize        = 0x124
+.alias TagBuffer      = 0x121        #Buffer byte in each name's record. First of 3 bytes the game never uses, right after the controls (0xF4-0x120).
+.alias NoTag          = 0x78
 
-  .alias CodeMenuStart = 0x804E
-  .alias CodeMenuHeader = 0x02C4       #Offset of word containing location of the player 1 toggle. Source is compiled with headers for this.
+#Names are reset by copying 0x2D bytes of default controls. Copy 1 more (a 0), so a new name can't inherit the buffer of a deleted one.
+op li r5, 0x2E @ $8004D270
+op li r5, 0x2E @ $8004D3AC
+op li r5, 0x2E @ $8004D548
+
+#Match setup, right after the controls of each name are loaded and right before the replay copies the match settings.
+#Not reached when watching a replay, so the recorded values are used there.
+HOOK @ $8095FF5C
+{
+  lis r10, CodeMenuStart
+  lis r11, 0x805A
+  lwz r11, 0xE0(r11)
+  lwz r11, 0x28(r11)          #Name records
+  mr r12, r31                 #Match settings
+  li r9, 4
+  mtctr r9
+playerLoop:
+  lwz r8, CodeMenuHeader(r10) #\ Code Menu Input Buffer of this player
+  lbz r9, 0xB(r8)             #/
+  cmpwi r9, 0
+  bne storeBuffer             #Anything other than 0 overrides the name
+  lbz r8, 0xB0(r12)           #Name index (0x98 + 0x18)
+  cmplwi r8, NoTag
+  bge storeBuffer             #No name = 0
+  mulli r8, r8, TagSize
+  add r8, r8, r11
+  lbz r9, TagBuffer(r8)
+  cmplwi r9, 5
+  ble storeBuffer
+  li r9, 0                    #Not a value the menu can save
+storeBuffer:
+  lbz r8, 0xE5(r12)           #\ 0x4D (+ 0x98). Player 1's lowest two bits are ALC and the 3-frame buffer (see L-Cancel.asm),
+  rlwimi r8, r9, 2, 24, 29    #| so this uses the six above them.
+  stb r8, 0xE5(r12)           #/
+  addi r12, r12, 0x5C
+  addi r10, r10, 4
+  bdnz playerLoop
+  lbz r0, 0x8(r31)            #Original operation
+}
 
 HOOK @ $8085B788
-{  
-  stw r3, 0x015C (r31)    #Store Original input buffer.
-  b AccessStoredData
-CodeStart:
-  mtlr r3 #Restore Link Register
-  lwz r3, 44(r31)       
-  lwz r3, 244(r3)       #Obtain Player ID by means beyond me.
-  mulli r3, r3, 0x4
-  lwzx r3, r3, r4     #Load Stored Option Selection  
-  cmpwi r3, 0         #If selected input buffer is not 0, override.
-  beq END
-  stw r3, 0x015C (r31)
-  b END
-AccessStoredData:
-  mflr r3
-  bl 0x4
-  mflr r4
-  addi r4, r4, 0x30    #Access Storage Area in following Pulse Code
-  b CodeStart
-END:
-}
-
-PULSE
 {
-CreateStorage:
-  mflr r6
-  bl 0x4
-  mflr r16
-  addi r16, r16, 0xC   #Create a storage area
-  b Initialize
-  nop #Player1 Storage 
-  nop #Player2 Storage
-  nop #Player3 Storage
-  nop #Player4 Storage
-  nop #InitializeState
-  nop #Temp Storage
-  nop #Temp Storage 2
-Initialize:
-  mtlr r6 #Restore Link Register, free up R6
-  stw r7, 0x14 (r16)  #Store R7
-  stw r8, 0x18 (r16)  #Store R8
-  lwz r6, 16 (r16)
-  li r7, 1
-  cmpw r6, r7
-  beq CodeStart
-  li r6, 0
-  stw r6, 0(r16)
-  stw r6, 4(r16)
-  stw r6, 8(r16)
-  stw r6, 12(r16)
-  stw r7, 16(r16)
-CodeStart:
-  lis r6, 0x8058
-  ori r6, r6, 0x4084    #Pause to Hold. This is 1 when in Game. Input Buffer changing in game crashes
-  lwz r6, 0 (r6)
-  cmpwi r6, 1
-  beq LockCodeMenu
-  lis r6, 0x804E
-  ori r6, r6, 0x0034    #Code Menu On/Off. If Code Menu is off, do not update.
-  lwz r6, 0 (r6)
-  cmpwi r6, 0
-  bne StoreBufferData
-  b Restore
-LockCodeMenu:
-  lis r6, CodeMenuStart
-  ori r6, r6, CodeMenuHeader
-  lwz r7, 0x0 (r6)  #Lock Code Menu if in game.
-  lwz r8, 0x0 (r16)
-  stb r8, 0xB (r7)
-  lwz r7, 0x4 (r6) 
-  lwz r8, 0x4 (r16)
-  stb r8, 0xB (r7)
-  lwz r7, 0x8 (r6) 
-  lwz r8, 0x8 (r16)
-  stb r8, 0xB (r7)
-  lwz r7, 0xC (r6) 
-  lwz r8, 0xC (r16)
-  stb r8, 0xB (r7)
-  b Restore
-StoreBufferData:
-  lis r6, CodeMenuStart
-  ori r6, r6, CodeMenuHeader
-  lwz r7, 0x0 (r6)  #Load from Code Menu Toggles, move to Storage
-  lbz r7, 0xB (r7)
-  stw r7, 0x0 (r16)
-  lwz r7, 0x4 (r6)
-  lbz r7, 0xB (r7)
-  stw r7, 0x4 (r16)
-  lwz r7, 0x8 (r6)
-  lbz r7, 0xB (r7)
-  stw r7, 0x8 (r16)
-  lwz r7, 0xC (r6)
-  lbz r7, 0xB (r7)
-  stw r7, 0xC (r16)
-Restore:
-  lwz r7, 0x14 (r16)  #Restore R7
-  lwz r8, 0x18 (r16)  #Restore R7
-return:
-  blr
+  lwz r4, 0x2C(r31)
+  lwz r4, 0xF4(r4)            #Player ID
+  cmplwi r4, 3
+  bgt storeBuffer             #Not one of the four players
+  mulli r4, r4, 0x5C
+  lis r12, 0x805A
+  lwz r12, 0xE0(r12)
+  lwz r12, 0x8(r12)           #Match settings
+  add r12, r12, r4
+  lbz r12, 0xE5(r12)
+  rlwinm. r12, r12, 30, 2, 31
+  beq storeBuffer             #0 keeps the original buffer
+  mr r3, r12
+storeBuffer:
+  stw r3, 0x15C(r31)          #Original operation
 }
-.RESET

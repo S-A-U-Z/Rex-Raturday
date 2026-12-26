@@ -201,9 +201,9 @@ ThrowReleaseTable:
          0.0,       7.2672,  | # Super Sonic
       0.4263,       9.8485,  | # Sephiroth
          0.0,          0.0,  | # Kumatora
-         0.0,          0.0,  | # Unknown
+         0.0,          0.0,  | # Mach Rider
       0.4263,       9.8485,  | # Pyra
-         0.0,          0.0,  | # Unknown
+         0.0,       6.0042,  | # Ice Climber (solo)
          0.0,          0.0,  | # Unknown
       0.2257,       8.5516,  | # Banjo-Kazooie
      -0.4884,      12.3475,  | # Incineroar

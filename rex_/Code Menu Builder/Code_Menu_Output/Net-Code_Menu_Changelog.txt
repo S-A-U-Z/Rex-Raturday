@@ -388,19 +388,19 @@ Parsing Options XML from "./Code_Menu_Output/Net-Code_Menu_Options.xml"...
 [CHANGED] "Player 1 Codes > Automatic L-Cancelling"
 	- Default Option is now "Modified" (index 2)
 [CHANGED] "Player 1 Codes > ALC Modifier"
-	- Default Value is now 0.70
+	- Default Value is now 0.75
 [CHANGED] "Player 2 Codes > Automatic L-Cancelling"
 	- Default Option is now "Modified" (index 2)
 [CHANGED] "Player 2 Codes > ALC Modifier"
-	- Default Value is now 0.70
+	- Default Value is now 0.75
 [CHANGED] "Player 3 Codes > Automatic L-Cancelling"
 	- Default Option is now "Modified" (index 2)
 [CHANGED] "Player 3 Codes > ALC Modifier"
-	- Default Value is now 0.70
+	- Default Value is now 0.75
 [CHANGED] "Player 4 Codes > Automatic L-Cancelling"
 	- Default Option is now "Modified" (index 2)
 [CHANGED] "Player 4 Codes > ALC Modifier"
-	- Default Value is now 0.70
+	- Default Value is now 0.75
 Note: Backed up ".././pf/menu3/dnet.cmnu" and overwrote it with the newly built Code Menu.
 
 Writing ASM file... Success!
