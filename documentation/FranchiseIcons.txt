@@ -1,0 +1,46 @@
+Franchise Icon Quick Guide:
+00/01: Mario
+01/02: Donkey Kong
+02/03: Zelda
+03/04: Metroid
+04/05: Yoshi
+05/06: Kirby
+06/07: Star Fox
+07/08: Pokemon
+08/09: F-Zero
+09/10: MOTHER
+0A/11: Ice Climber
+0B/12: Wario
+0C/13: Kid Icarus
+0D/14: Pikmin
+0E/15: Fire Emblem
+0F/16: ROB
+10/17: Metal Gear
+11/18: Game & Watch
+12/19: Sonic
+13/20: Smash
+14/21: Bowser
+15/22: Golden Sun
+16/23: Xenoblade
+17/24: Final Fantasy
+18/25: Street Fighter
+19/26: Bomberman
+1A/27: PAC-MAN
+1B/28: BlazBlue
+1C/29: Wii Fit
+1E/31: Fate
+1F/32: Mega Man
+20/33: Persona
+21/34: Castlevania
+22/35: Fatal Fury
+23/36: Punch Out
+24/37: Undertale
+25/38: Mortal Kombat
+26/39: Dr. Mario
+27/40: Bayonetta
+28/41: VectorMan
+29/42: Animal Crossing
+2A/43: Banjo-Kazooie
+2B/44: Dragon Quest
+2C/45: Joy Mech Fight
+2D/46: Kingdom Hearts

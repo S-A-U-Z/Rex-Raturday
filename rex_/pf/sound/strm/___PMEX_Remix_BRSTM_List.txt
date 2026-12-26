@@ -1,0 +1,475 @@
+PMEX REMIX BRSTMS
+
+List of all used BRSTMs (Use 32000Hz for all BRSTMs and 22050Hz for longer songs [1:29+ min] )
+
+[MENU MUSIC]
+X01 - Brawl Main Theme [Rock / Trap Mashup] by ALM5252 ft. Tonindo, Jim Walter, & Takara
+X02 - Rainbow Road 64 [Remix] by TroyAnthony
+X03 - I Don't Want to Say Goodbye [Remastered] by TroyAnthony
+X08 - Infinite's Theme [Remix] (PMEX REMIX Results Screen) by TroyAnthony
+0000FE00 - Prepare For Battle by TroyAnthony
+0000FE01 - Encounter [Remix] by ALM5252
+0000FE02 - Infinite's Theme [Remix] (Instrumental) by TroyAnthony
+0000FE03 - Stage Select (Sonic Adventure 2)
+0000FE04 - Tengen Toppa Gurren Lagann OST - Sorairo Days / 空色デイズ - Instrumental
+0000FE05 - Respect Your Elders (Leffen Diss Track) [Instrumental] by BKNAPP
+0000FE06 - The Concept of Love (Jet Set Radio Future)
+W30 - BAD APPLE!! METAL COVER by RichaadEB ft. Cristina Vee
+
+
+[REPLACED BRAWL SONGS]
+A08 - Super Mario World Medley
+A15 - Defino's Secret
+C02 - Link's Theme (Soul Calibur II)
+C18 - Hyrule Castle 64
+G05 - Star Wolf (Star Fox Zero)
+G11 - Main Theme (After Burner Climax)
+H03 - Ending (Giratina and the Sky Warrior) [Anime]
+H04 - Gym (Hoenn) [Anime]
+H05 - Wild Pokemon Battle (Hoenn) [Anime]
+N05 - Title (Animal Crossing) [PM]
+N06 - Kicks' Twilite Funk (2:00 a.m.)
+P04 - Destroyed Skyworld
+Q04 - Octopus (G&W Gallery)
+R03 - Hanenbow by Garrett Williamson (feat. Adam Kirby and Audio Selah)
+R06 - Check Mii Out!
+R12 - Escape
+S03 - Metal Gear Saga (Metal Gear Solid 3)
+S05 - Snake Eater (Metal Gear Solid 3)
+S06 - Sins of the Father (Metal Gear Solid V)
+S07 - A Phantom Pain (Metal Gear Solid V)
+S10 - Rules of Nature (Metal Gear Rising Revengence)
+T01 - Multi-Man Melee 2 (Melee)
+T05 - SSB4 Master Hand LEAKED Theme (Iik leef niet meer voor jou)
+U02 - Sky Sanctuary [Classic] (Sonic Generations)
+U03 - Chemical Plant [Classic] (Sonic Generations)
+U04 - City Escape [Classic] (Sonic Generations)
+U07 - All Hail Shadow
+U10 - What I'm Made Of (Sonic Heroes)
+U11 - E.G.G.M.A.N. (Sonic Adventure 2 Battle)
+U12 - His World [Zebrahead] (Sonic The Hedgehog)
+U13 - You Can Do Anything
+W06 - Dream Land 64
+W15 - Yoshi's Story (Melee)
+W20 - Mario Paint Medley
+X15 - All-Star Rest Area (Melee)
+X25 - Battlefield (Super Smash Bros. Ultimate)
+X26 - Break The Targets! Remix by Hexioum [Edited by ALM5252]
+
+
+
+[ADDED MUSIC]
+
+[OTHER / NON SPECIFIC]
+0000F410 - Kongo Jungle 64
+0000F426 - Clock Town
+0000F427 - Gusty Garden (Mario & Sonic and the Rio 2016 Olympic Games)
+0000F428 - Duck Hunt Medley (For Wii U)
+0000F431 - Encounter (Metal Gear Solid)
+0000F432 - Duel (Metal Gear Solid)
+0000F433 - Ganondorf Battle (Wind Waker)
+0000F434 - Brinstar [NES]
+0000F435 - Bowser's Castle PM
+0000F436 - Bowsers Castle [Redux] (Mario Kart: Double Dash!!)
+0000F437 - Athletic Theme (New Super Mario Bros.) (Mario & Sonic at the London 2012 Olympic Games)
+0000F438 - Dream Land 64 [Remaster] by TroyAnthony
+0000F440 - Jump Up, Super Star! [Instrumental] (Super Mario Odyssey)
+0000F441 - Sonic Heroes (Prototype)
+0000F442 - Wild Pokémon Battle (Kanto) [Anime]
+0000F443 - Kanto Trainer Battle (Burning Battlefield) [Anime]
+0000F444 - Gym Theme II (Kanto) [Anime]
+0000F445 - Silver Bullet tempo REMIX
+0000F446 - Corneria (SNES) [Star Fox]
+0000F447 - Star Fox Medley (SNES Demake) [ALM5252]
+0000F448 - Main Theme [After Burner]
+0000F449 - Sargasso (Hostiles Revisited) [Star Fox Assault]
+0000F44A - Fourside (Melee)
+0000F4F1 - Space Armada (SNES) [Star Fox]
+0000F4F2 - Asteroid, Venom Orbital (SNES) [Star Fox]
+0000F4F3 - Sector X, Sector Z (SNES) [Star Fox]
+0000F4F4 - World Bowser [Cover] by TFS | Vociferous
+0000F4F5 - Yoshi's Island 64
+0000F4F6 - Saffron City [Anime Theme]
+0000F4F8 - Mushroom Gorge
+0000F4F9 - Final Destination 64
+0000F4FA - Battlefield 64
+0000F4FB - Sector Z 64 [Remaster] by TroyAnthony
+0000F4FC - Planet Zebes 64 [Remaster] by TroyAnthony
+0000FF0B - Final Destination Mashup (Brawl) [Remix] by ALM5252 ft. Jim Walter & Takara
+0000FF01 - Boss - Shadow Queen Part 1 (Peach Form)
+0000FF02 - Boss - Shadow Queen Part 2
+0000FF03 - Balloon Fight (NES)
+0000FF04 - Balloon Fight Medley
+0000FF05 -
+0000FF06 -
+0000FF07 -
+0000FF08 -
+
+
+[METAL CAVERN]
+0000F41A - Metal Cavern 64
+0000F41B - Metal Battle (Melee)
+0000F41C - Hazy Maze Cave
+
+[WARIO LAND]
+0000F41D - Bad Mario (by Phonetic Hero)
+0000F41E - Work It!
+0000F41F - Hurry Up!
+0000F420 - Greenhorn Forest (Wario World)
+0000F421 - Stonecarving City (Wario Land Shake It)
+
+[SKYLOFT]
+0000F422 - Ballad of the Goddess / Ghirahim's Theme [For Wii U]
+0000F423 - Skyloft: Skyward Sword (Hyrule Warriors)
+
+[PAC-MAZE]
+0000F424 - PAC-MAN (Club Mix) (For Wii U)
+0000F425 - PAC-MAN'S PARK / BLOCK TOWN (For Wii U)
+
+
+[MEMENTOS]
+---Persona 5 Mementos---
+0000F200 - Last Surprise
+0000F201 - Beneath the Mask (Ult)
+0000F202 - Wake Up, Get Up, Get Out There
+0000F203 - Take Over
+0000F204 - Colors Flying High
+0000F205 - Jaldabaoth
+0000F206 - Keeper of Lust
+0000F207 - Life Will Change
+0000F208 - Whims of Fate
+0000F209 - Blooming Villain
+0000F20A - Rivers in the Desert
+0000F20B - Will Power
+---Persona 4 Mementos---
+0000F20C - Reach Out To The Truth
+0000F20D - Time To Make History
+0000F20E - Pursuing My True Self
+0000F20F - I'll Face Myself
+0000F210 - New World Fool
+0000F211 - The Almighty
+0000F212 - The Fog (ATLUS Konishi Mix)
+0000F213 - specialist -Reincarnation:PERSONA4-
+0000F214 - Ying Yang
+---Persona 3 Mementos---
+0000F215 - Mass Destruction
+0000F216 - Wiping All Out
+0000F217 - Changing Seasons
+0000F218 - Master of Tartarus
+0000F219 - The Battle For Everyone's Souls
+
+[SNOWDIN]
+0000F429 - Snowdin (Chill Trap Remix) By: CG5 & the Great Dolvondo
+0000F42A - Megalo Strike Back
+0000F42B - ASGORE
+0000F42C - Dummy!
+0000F42D - Bonetrousle
+0000F42E - Death by Glamour
+0000F42F - Enemy Approaching
+0000F430 - Megalovania
+
+[DELTARUNE]
+0000F43A - THE WORLD REVOLVING
+0000F43B - Rude Buster
+0000F43C - Chaos King
+
+[MIDGAR]
+0000F21A - Those Who Fight
+0000F21B - Those Who Fight Further
+0000F21C - On the Verge of Assault
+0000F21D - Opening - Bombing Mission
+0000F21E - Main Theme of FINAL FANTASY VII
+0000F21F - J-E-N-O-V-A
+0000F220 - Birth of a God
+0000F221 - Aerith's Theme
+0000F222 - One Winged Angel
+0000F223 - Those Who Fight (AC Version)
+0000F224 - Those Who Fight Further (AC Version)
+0000F225 - Advent: One Winged Angel
+0000F226 - FFVII Remake OST Squat Music Mini Game (Those Who Fight)
+
+[MEGA MAN CLASSIC]
+0000F227 - Mega Man 2 Medley
+0000F228 - Mega Man Retro Medley
+0000F229 - Mega Man 4 Medley
+0000F22A - Air Man Stage
+0000F22B - Flash Man Stage
+0000F22C - Metal Man Stage
+0000F22D - Wood Man Stage
+0000F22E - Spark Man Stage
+0000F22F - Hard Man Stage
+0000F230 - Top Man Stage
+0000F231 - Shadow Man Stage
+0000F232 - Napalm Man Stage
+0000F233 - Gravity Man Stage
+0000F234 - Dark Man Stage
+0000F235 - ELECTRONICAL COMMUNICATION
+0000F236 - We're the Robots
+
+[MEGA MAN X]
+0000F237 - Opening Stage
+0000F238 - Vile's Theme
+0000F239 - Spark Mandrill Stage
+0000F23A - Armored Armadillo Stage
+0000F23B - Theme of Zero (Mega Man X2)
+0000F23C - Under Fire (Mega Man X3 Opening Stage)
+0000F23D - Blast Hornet Stage
+0000F23E - Sky Lagoon Medley
+0000F23F - Dynamo
+0000F240 - X vs. Zero
+0000F241 - vs. Boss (Mega Man X5)
+0000F242 - Sigma (Mega Man X6)
+0000F243 - Our Blood Boils
+0000F244 - Booster Forest
+0000F245 - Jakob
+0000F246 - vs. Lumine 2nd
+
+[DOCTOR'S OFFICE]
+0000F247 - Doctor's Office (Dr. Mario) [Chill v2. Smash Wii U]
+0000F248 - Fever (Melee)
+0000F249 - Chill (Brawl)
+0000F24A - Lip's Theme (Panel de Pon)
+0000F24B - Yoshi's Theme (Tetris Attack)
+0000F24C - Wario's Picross: Stage B REMIX [Mario Picross] (TroyAnthony)
+0000F24D - Super Mario Bros. (Tetris DS)
+0000F24E - Super Mario Bros. 3 (Tetris DS)
+0000F24F - Fever (NES)
+0000F250 - Virus Buster Fever (Dr. Mario Online ℞)
+0000F251 - Theme A (Tetris)
+
+[WUHU ISLAND]
+0000F252 - Light Plane (Vocal Mix)
+0000F253 - Wii Sports Resort Ver. 2 (Smash Wii U)
+0000F254 - Wii Sports Series Medley (Smash Wii U)
+0000F255 - Main Menu (Wii Party)
+
+[SUZAKU CASTLE]
+0000F256 - Ryu's Theme (Smash Wii U)
+0000F257 - Ken's Theme (Smash Wii U)
+0000F258 - Guile's Theme (Smash Ult)
+0000F259 - Theme of Ryu (Street Fighter V)
+0000F25A - Made in U.S.A. (Ken Stage) [Super Street Fighter 2 Turbo HD Remix]
+0000F25B - Mountain Breaker (Akuma Stage) [Super Street Fighter 2 Turbo HD Remix]
+0000F25C - Character Select (Arcade Mode) [Street Fighter IV]
+
+[BOMBERMAN BLAST]
+0000F25D - Bomberman Blast (Bomberman) [NeroGB Trailer Remix]
+0000F25E - Bomberman 64 - Battle
+0000F25F - Bomberman Blast - Battle
+0000F260 - Bomberman Generation - Standard Battle
+0000F261 - Bomberman Hero - Redial
+0000F262 - Bomberman Online - Battle 1
+0000F263 - Bomberman World - Vs Bagular
+0000F264 - Super Bomberman 2 - Battle 2
+0000F265 - Super Bomberman 2 - Battle 3
+0000F266 - Super Bomberman R - Battle 1
+
+[DIVE TO THE HEART]
+0000F267 - Simple and Clean (PlanitB Remix)
+0000F268 - Rage Awakened ~The Origin~
+0000F269 - Another Side, Another Story -Battle Ver.- (OST)
+0000F26A - All for One
+0000F26B - Unbreakable Chains
+0000F26C - The 13th Struggle KH CoM (TroyAnthony Remix)
+
+[FOUNTAIN OF DREAMS]
+0000F26D - Fountain of Dreams (Melee)
+0000F26E - Rainbow Resort
+0000F26F - vs Nightmare
+0000F270 - Rock Star
+0000F271 - King Dedede (Star Stacker)
+0000F272 - Masked Dedede
+0000F273 - King Dedede (Drum&Bass Remix)
+0000F274 - City Trial
+0000F275 - Grand Doomer
+0000F276 - Galacta Knight
+
+[BOXING RING]
+0000F277 - Minor Circuit
+0000F278 - Jogging/Countdown
+0000F279 - World Circuit Theme
+0000F27A - Tomorrow's Passion
+0000F27B - Balrog's Theme (SSF4)
+
+[DRACULA'S CASTLE]
+0000F27C - Vampire Killer
+0000F27D - Out of Time
+0000F27E - Bloody Tears
+0000F27F - Beginning
+0000F280 - Theme of Simon
+0000F281 - Divine Bloodlines
+0000F282 - Prologue
+
+[VENUS LIGHTHOUSE]
+0000F283 - Battle Theme (Golden Sun)
+0000F284 - Lost Age Medley
+0000F285 - Weyard
+0000F286 - Venus Lighthouse
+0000F287 - Saturos and Menardi
+0000F288 - Doom Dragon
+0000F289 - Battle (Stone Region)
+0000F28A - Battle (Water Region)
+0000F28B - Battle (Ice Region)
+
+[GAUR PLAINS]
+0000F28C - You Will Know Our Names
+0000F28D - Xenoblade Chronicles Medley
+0000F28E - One Who Gets In Our Way
+0000F28F - Time to Fight!
+0000F290 - Mechanical Rhythm
+0000F291 - Gaur Plain
+0000F292 - Engage the Enemy
+
+[ARENA FEROX]
+0000F293 - Id ~ Purpose
+0000F294 - Prelude (Ablaze)
+0000F295 - Duty (Ablaze)
+0000F296 - Destiny (Ablaze)
+0000F297 - Conquest (Ablaze)
+
+[EMERALD COAST]
+0000F43D - Azure Blue World
+0000F43E - Wave Ocean ~The Water's Edge~
+0000F43F - It Doesn't Matter (Sonic's Theme)
+
+[PUMPKIN HILL]
+0000F298 - A Ghost's Pumpkin Soup
+0000F299 - Mr. Unsmiley
+0000F29A - Unknown From M.E. (Adventure 2)
+
+[RADICAL HIGHWAY]
+0000F29B - Vengeance Is Mine (TroyAnthony REMIX)
+0000F29C - Rumbling HWY
+0000F29D - Throw it All Away
+
+[EGG CARRIER]
+0000F2AA - Skydeck A Go! Go!
+0000F2AB - Tornado & Scramble
+0000F2AC - Theme of Eggman
+
+[DEAD LINE]
+0000F2A0 - What U Need
+0000F2A1 - Vela Nova
+
+[CASINO NIGHT]
+0000F2A2 - Casino Night Zone (Generations)
+
+[BOB-OMB BATTLEFIELD]
+0000F2A3 - Throwback Galaxy
+0000F2A4 - Main Theme (Super Mario 64)
+
+[WII FIT STUDIO]
+0000F2A5 - Super Hoop
+0000F2A6 - Rhythm Boxing
+0000F2A7 - Core Luge
+0000F2A8 - Bathtime Theme (Vocal Mix)
+
+[HYDROCITY]
+0000F4F0 - Hydrocity Act 2
+
+[TVC STAGES]
+0000F1A9 - Daigo Temple (Cherry Blossoms)
+0000F1AA - Daigo Temple (Moonlight)
+0000F1AB - Gesellschaft (Clear Skies)
+0000F1AC - Gesellschaft (Storm)
+0000F1AD - Les Vagas
+0000F1AE - Orbital Ring Systems Cargo Bay
+0000F1AF - Uncharted Region of China
+0000F1B0 - Washinkyo, Amehon
+
+[BANJO STAGE]
+0000F2B1 - Main Theme (Banjo-Kazooie Nuts and Bolts)
+0000F2B2 - Spiral Mountain
+0000F2B3 - Mumbo's Mountain
+0000F2B4 - Gobi's Valley
+0000F2B5 - Treasure Trove Cove
+0000F2B6 - Malevolent Mansion [Mad Monster Mansion] (OC ReMix)
+0000F2B7 - Final Battle (Vs. Gruntilda) [GaMetal]
+
+[JSR Tracklist]
+0000F2B8 - Dragula (JSR Remix)
+0000F2B9 - Electric Tooth Brush
+0000F2BA - Funky Dealer
+0000F2BB - On The Bowl
+0000F2BC - Sneakman
+
+[MARIO GALAXY]
+0000F2BD - Gusty Garden (Super Mario Galaxy)
+0000F2BE - Dream Ski Jumping (Good Egg Galaxy)
+0000F2BF - Dream Hurdles - Battlerock Galaxy (Super Mario Galaxy)
+0000F2C0 - Cloudtop Cruise (Mario Kart 8)
+0000F2C1 - Bowser's Galaxy Generator (Super Mario Galaxy 2)
+0000F2C2 - Puzzle Plank Galaxy (Super Mario Galaxy 2)
+0000F2C3 - Beat Block Galaxy
+
+[OKAMI STAGE]
+0000F2C4 - Amaterasu's Theme
+0000F2C5 - The Sun Rises
+0000F2C6 - Ushiwaka's Dance ~ Playing with Ushiwaka
+
+[THE PIT - MORTAL KOMBAT]
+0000F2C7 - The Pit
+0000F2C8 - Dead Pool Theme
+0000F2C9 - The Subway
+0000F2CA - Dark Prison
+0000F2CB - The Kombat Tomb (MK2)
+0000F2CC - Train Yourself (Mortal Kombat)
+0000F2CD - Mortal Kombat 2 Theme
+
+[DRAGONBALL STAGE]
+0000F2CE - Goku [Dragonball FighterZ]
+0000F2CF - World Tournament Arena [Dragonball FighterZ]
+0000F2D0 - Planet Namek [Dragonball FighterZ]
+0000F2D1 - Kami's Lookout [Dragon Ball Z Extreme Butoden]
+0000F2D2 - Hyperbolic Time Chamber [Dragon Ball Z: Budokai 3]
+0000F2D3 - Ultimate Battle [Dragon Ball Super]
+
+[WHITE WAFERS]
+0000F2D4 - Boss [Kirby Return to Dreamland]
+0000F2D5 - Above The Clouds
+0000F2D6 - Shiver Star Factory (remix)
+
+
+[VICTORIES]
+Z18 - Mr. Game & Watch Victory Theme (Melee)
+Z47 - Sonic Victory Theme (Sonic Adventure 2)
+0000F3F8 - Fire Emblem Awakening Victory Theme
+0000F3F9 - Fire Emblem Fates Victory Theme
+0000F110 - 
+0000FF0C - Bowser Victory Theme PM
+0000FF0D - Persona 4 Victory Theme
+0000FF0E - Zero Victory Theme
+0000FF2C - Star Wolf Victory Theme
+0000FF4A - Metal Sonic Victory Theme
+0000FF4C - Golden Sun Victory Theme
+0000FF4D - 
+0000FF4E - Dark Samus Victory Theme
+0000FF4F - Final Fantasy VII Victory Theme
+0000FF5A - Xenoblade Victory Theme
+0000FF5C - Final Fantasy VIII Victory Theme
+0000FF76 - Super Smash Bros. Victory Theme
+0000FF77 - Castlevania Victory Theme
+0000FF7A - Metal Face Victory Theme
+0000FF7B - 
+0000FF7D - Persona 5 Victory Theme
+0000FF7F - Wii Fit Victory Theme
+0000FF26 - Mewtwo Victory Theme
+0000FF40 - Dr. Mario Victory Theme EX
+0000FF42 - Dante Victory Theme
+0000FF43 - Ridley Victory Theme EX
+0000FF46 - Ganondorf Victory Theme
+0000FF48 - Geno Victory Theme EX
+0000FF49 - Shadow Victory Theme
+0000FF50 - Dark Pit Victory Theme
+0000FF52 - Street Fighter II Victory Theme
+0000FF62 - Sephiroth Victory Theme
+0000FF63 - Punch-Out Victory Theme
+0000FF64 - PAC-MAN Victory Theme
+0000FF69 - Masked Man Victory Theme
+0000FF6F - Sans Victory Theme
+0000FF85 - Bomberman Victory Theme
+0000FF86 - Mortal Kombat Victory Theme
+0000FF87 - Bayonetta Victory Theme
+0000FFA0 - Fates Victory Theme
+0000FFA2 - King of Fighters Victory Theme
+

@@ -1,0 +1,126 @@
+000: common sfx/announcer voice lines
+
+### CHARACTERS ###
+001: Mario, Dr. Mario, Yellow Alloy, Metal Mario
+002: Link
+003: Pit
+004: Meta Knight, Brawl Meta Knight
+005: King Dedede
+006: Donkey Kong, Giant Donkey Kong
+007: Samus, Zero Suit Samus, Suitless Samus, Ult ZSS
+008: Yoshi
+009: Kirby, Green Alloy
+00A: Fox
+00B: Pikachu, Sandbag
+00C: Luigi, Dr. Luigi
+00D: Captain Falcon, Red Alloy
+00E: Ness
+00F: Bowser, Dry Bowser, Giga Bowser, Giga Dry Bowser
+010: Peach
+011: Zelda, Sheik, Blue Alloy
+012: Ice Climbers
+013: Marth
+014: Mr. Game & Watch
+015: Falco, Ult Falco
+016: Ganondorf, Sword Ganondorf
+017: Wario, Wario-Man
+018: Olimar, Alph, Louie
+019: Lucas, Masked Man, Ult Lucas
+01A: Diddy Kong
+01B: unused?
+01C: Charizard, Mega Charizard X
+01D: Squirtle
+01E: Ivysaur
+01F: Lucario, Mega Lucario
+020: Ike
+021: R.O.B.
+022: Jigglypuff, Big Jigglypuff
+023: Toon Link
+024: Wolf, Ult Wolf
+025: Solid Snake
+026: Sonic, Super Sonic
+07A: Knuckle Joe
+144: Mewtwo, Mega Mewtwo Y
+145: Roy, Ult Roy
+146: Lyn
+148: Isaac
+149: Sukapon
+14C: -v-No. 13
+153: Cloud
+154: Bomberman
+155: Master Chief
+157: Ridley
+158: Ryu
+15F: Ken
+160: Sephiroth
+161: Waluigi
+163: Alucard
+164: Banjo & Kazooie
+165: Zeraora
+176: Knuckles
+177: Toad
+178: Bandana Waddle Dee
+17D: Mythra
+183: Sub-Zero
+184: Terry
+189: Zero
+18A: Phantom Ganon
+18B: Ninten
+18C: Geno
+18E: Metal Sonic
+18F: Lucina
+198: Squall
+19D: Black Shadow
+19E: Joker
+19F: Pichu
+1A0: Young Link
+1A2: Shulk
+1A3: Chrom
+1A5: Steve
+1A8: Yu
+1A9: Shovel Knight
+1AC: Ult Lucina
+1AE: Black Knight
+1AF: Robin (Male)
+1B0: Robin (Female)
+1B3: Dark Pit
+1B4: Corrin (Male)
+1B5: Corrin (Female)
+1B7: Silver
+1BB: Shadow, Super Shadow
+1C1: Elizabeth
+1C6: Zack
+1C7: Richter
+1C8: Simon
+1C9: Hero
+1CB: Palutena
+1D1: Sora
+1D2: Kazuya
+1DD: Primid
+1E3: Wii Fit Trainer (Female)
+1E4: Wii Fit Trainer (Male)
+1E8: VectorMan
+1ED: Daisy
+* 1F0: Little Mac, Giga Mac
+1F2: Sans
+201: Mega Man X
+202: Incineroar
+203: King K. Rool
+205: Ult Dark Samus
+208: Pyra
+213: Rock
+219: Big Boss
+224: Fierce Deity
+22B: Navarre
+22E: Blaziken
+230: Toon Zelda
+232: Isabelle
+233: Deathborn
+238: Tails
+23A: Pac-Man
+23B: Metal Face
+23E: Dark Samus
+23F: Blood Falcon
+240: Dragon King
+243: Bayonetta
+172: Roxas
