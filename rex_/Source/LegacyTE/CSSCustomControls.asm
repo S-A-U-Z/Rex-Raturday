@@ -1,5 +1,5 @@
 ##################################################
-CSS Custom Controls V2.0 [Fracture, DukeItOut]
+CSS Custom Controls V2.1 [Fracture, DukeItOut, R+]
 ##################################################
 # Rewritten for stability and feature
 # reasons to prevent it from occupying
@@ -11,9 +11,14 @@ CSS Custom Controls V2.0 [Fracture, DukeItOut]
 # Made portable. Note: It is now dependent 
 # on sc_selcharacter.pac containing Msg
 # data in Misc Data 140, 150, 160, 170 and 180!
+#
+# 2.1: Added the input buffer of the name (0-5) as the
+# last row. InputBuffer.asm is what makes use of it.
 ##################################################
 .alias TagSize = 0x124		# Size of each individual tag in memory
 							# Configured this way should custom tag sizes happen in the future.
+.alias BufferIndex = 0x41		# Where the input buffer is stored in the tag. Shared by all controller types.
+.alias BufferText = 19			# First of the 6 buffer values (0-5) in Misc Data 140
 .alias SFX_Enter2		=	0x26	# (Menu 17)
 .alias SFX_Enter3		=	0x25	# (Menu 16)
 .alias SFX_Exit2   		= 	0x28	# (Menu 19)
@@ -48,7 +53,7 @@ HOOK @ $8069FE78	# Done so there's room for a pointer below.
 
 InputTable:
 
-byte[4] 11, 12, 9, 12		# Input slots (-1) for each controller type. GC, Classic, Wiimote, Wiimote+Nunchuk
+byte[4] 12, 13, 9, 13		# Input slots (-1) for each controller type. GC, Classic, Wiimote, Wiimote+Nunchuk. The last one is Buffer (not on Wiimote)
 byte[4] 8, 9, -1, -1   # C-Stick slot
 byte[4] 11, 12, -1, 11 # Tap Jump slot
 byte[4] -1, -1, -1, 12 # Shake Smash slot
@@ -107,15 +112,15 @@ byte[8] 0, 1, 2, 3, 4, 9, 0, 0
 byte[8] 0, 1, 2, 3, 4, 5, 6, 7
 byte[8] 8, 9, 10, 11, 0, 0, 0, 0
 
-byte[8] 0x14, 0x15, 0x16, 0x17, 0x18, 0x19, 0x1A, 0x1B	# 12: L, R, Z, D^, D<>, Dv, A, B
-byte[8] 0x1C, 0x1D, 0x1E, 0x1F, 0, 0, 0, 0				# C-Stick, Y, X, Tap Jump
+byte[8] 0x14, 0x15, 0x16, 0x17, 0x18, 0x19, 0x1A, 0x1B	# 13: L, R, Z, D^, D<>, Dv, A, B
+byte[8] 0x1C, 0x1D, 0x1E, 0x1F, 0x41, 0, 0, 0			# C-Stick, Y, X, Tap Jump, Buffer
 
 # Classic Controller
 byte[8] 0, 1, 2, 3, 4, 5, 6, 7
 byte[8] 8, 9, 10, 11, 12, 0, 0, 0
 
-byte[8] 0x34, 0x35, 0x36, 0x37, 0x38, 0x39, 0x3A, 0x3B	# 13: L, R, ZL, ZR, D^, D<>, Dv, A
-byte[8] 0x3C, 0x3D, 0x3E, 0x3F, 0x40, 0, 0, 0			# B, C-Stick, Y, X, Tap Jump
+byte[8] 0x34, 0x35, 0x36, 0x37, 0x38, 0x39, 0x3A, 0x3B	# 14: L, R, ZL, ZR, D^, D<>, Dv, A
+byte[8] 0x3C, 0x3D, 0x3E, 0x3F, 0x40, 0x41, 0, 0		# B, C-Stick, Y, X, Tap Jump, Buffer
 
 # Wiimote
 byte[8] 0, 1, 2, 3, 4, 5, 6, 7
@@ -128,8 +133,8 @@ byte[8] 0, 0, 0, 0, 0, 0, 0, 0
 byte[8] 0, 1, 2, 3, 4, 5, 6, 7 
 byte[8] 8, 9, 10, 11, 12, 0, 0, 0
 
-byte[8] 0x28, 0x29, 0x2A, 0x2B, 0x2C, 0x2D, 0x2E, 0x2F	# 13: 1, 2, 1+2, A, B, A+B, C, Z
-byte[8] 0x30, 0x31, 0x32, 0x33, 0x33, 0, 0, 0			# D^, D<>, Dv, Tap Jump, Shake Smash
+byte[8] 0x28, 0x29, 0x2A, 0x2B, 0x2C, 0x2D, 0x2E, 0x2F	# 14: 1, 2, 1+2, A, B, A+B, C, Z
+byte[8] 0x30, 0x31, 0x32, 0x33, 0x33, 0x41, 0, 0		# D^, D<>, Dv, Tap Jump, Shake Smash, Buffer
 
 
 
@@ -321,6 +326,11 @@ APressP2:
   cmpw r4, r0; bne- notTheCStick		# /  
   addi r30, r30, 0x1					# Add one option for C-Stick (Smash)
 notTheCStick:
+  lbzx r0, r17, r14						# \
+  cmpw r4, r0; bne+ notTheBuffer		# | If this is the last row, it is the buffer
+  li r30, 5								# | There are 6 settings (0-5)!
+  b notTheTap							# /
+notTheBuffer:
   addi r12, r17, 12						# \
   lbzx r0, r12, r14						# | If this is Shake Smash
   cmpw r4, r0; beq- OnOffSetting		# /
@@ -370,7 +380,8 @@ APressP3:
   
   lwz r6, 0x44(r5)		# Check which option we're on
   addi r12, r18, 0x10	# By default, assume this is going to be a normal button
-  lwz r0, 0x6C(r5); cmpwi r0, 9; beq- CStickConfig	# If there is one more option than usual, it's a C-Stick
+  lwz r0, 0x6C(r5); cmpwi r0, 5; beq- notTapJump	# If there are 6 options, this is the buffer. The index is the value to save
+					cmpwi r0, 9; beq- CStickConfig	# If there is one more option than usual, it's a C-Stick
 					cmpwi r0, 6; bne+ ButtonConfig	# If there are 7 options, this is a Wiimote
 WiiButtonConfig: 
   addi r12, r18, 0x50	# Offset 0x50 for Wiimote button type index
@@ -570,6 +581,7 @@ NormalMode:
 
 loc_0xC4:								# MOVE IT OVER
   mr r29, r4
+  cmpwi r0, BufferIndex; beq WriteBuffer	# Input buffer?
 #
 # Prepare to write the option's name
 #
@@ -609,6 +621,11 @@ loc_0xC8:		# Check if this is is a boolean toggle
   addi r29, r29, 10					# TAP JUMP/SHAKE SMASH OFF, ON are 10 and 11
   b loc_0x138
 notBoolean:
+  cmpwi r3, 0x5;  bne+ notBuffer	# if the entry count is 5 (technically 6), this is the buffer
+WriteBuffer:
+  addi r29, r29, BufferText
+  b loc_0x138
+notBuffer:
   cmpwi r3, 8; beq ButtonSetup
   cmpwi r3, 9; beq CStickSetup
 WiimoteButtonSetup:
@@ -917,6 +934,11 @@ HOOK @ $806A0714
 # 0x3E X		-	BUTTON
 # 0x3F Y		-	BUTTON
 # 0x40 TAP JUMP	-	TOGGLE (0x80)
+#
+# All Controller Types
+#
+# 0x41 INPUT BUFFER	-	VALUE (0-5) (Unused padding in the original game. See InputBuffer.asm)
+# 0x42-0x43 (Unused padding)
 
 # Input Settings:
 # 00 - ATTACK

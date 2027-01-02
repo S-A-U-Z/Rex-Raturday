@@ -8,7 +8,7 @@
         "NodePath": "char_bust_tex_lz77",
         "FileExtension": "pac"
       },
-      "HDImageLocation": "BrawlInstaller\\Character Cosmetics\\",
+      "HDImageLocation": "menu\\Character Portraits\\",
       "CreateHDTextureFolder": true,
       "ModelPath": null,
       "PatSettings": [],
@@ -46,7 +46,7 @@
         "NodePath": "",
         "FileExtension": "brres"
       },
-      "HDImageLocation": "BrawlInstaller\\Character Cosmetics\\",
+      "HDImageLocation": "menu\\Character Portraits\\",
       "CreateHDTextureFolder": true,
       "ModelPath": null,
       "PatSettings": [],
@@ -84,7 +84,7 @@
         "NodePath": "Misc Data [30]",
         "FileExtension": "pac"
       },
-      "HDImageLocation": "BrawlInstaller\\Character Selection Screen\\Names\\",
+      "HDImageLocation": "menu2\\Character Select\\Character Names\\",
       "CreateHDTextureFolder": false,
       "ModelPath": null,
       "PatSettings": [
@@ -141,7 +141,7 @@
         "NodePath": "",
         "FileExtension": "brres"
       },
-      "HDImageLocation": "BrawlInstaller\\Character Cosmetics\\",
+      "HDImageLocation": "info\\Battle Portraits\\",
       "CreateHDTextureFolder": true,
       "ModelPath": null,
       "PatSettings": [],
@@ -179,7 +179,7 @@
         "NodePath": "",
         "FileExtension": "brres"
       },
-      "HDImageLocation": "BrawlInstaller\\Character Cosmetics\\",
+      "HDImageLocation": "menu\\Stock Icons\\",
       "CreateHDTextureFolder": true,
       "ModelPath": null,
       "PatSettings": [],
@@ -217,7 +217,7 @@
         "NodePath": "Misc Data [70]",
         "FileExtension": "pac"
       },
-      "HDImageLocation": "BrawlInstaller\\Character Selection Screen\\Icons\\",
+      "HDImageLocation": "menu2\\Character Select\\Character Icons\\",
       "CreateHDTextureFolder": false,
       "ModelPath": null,
       "PatSettings": [
@@ -265,7 +265,7 @@
         "NodePath": "",
         "FileExtension": "brres"
       },
-      "HDImageLocation": "BrawlInstaller\\Solo\\Subspace Emissary\\Character Icons\\",
+      "HDImageLocation": "menu\\Subspace Character Select\\Character Icons\\",
       "CreateHDTextureFolder": false,
       "ModelPath": null,
       "PatSettings": [
@@ -313,7 +313,7 @@
         "NodePath": "",
         "FileExtension": "brres"
       },
-      "HDImageLocation": "BrawlInstaller\\Menu\\Replays\\Character Icons\\",
+      "HDImageLocation": "menu2\\Main Menu\\Replays\\",
       "CreateHDTextureFolder": false,
       "ModelPath": null,
       "PatSettings": [
@@ -399,7 +399,7 @@
         "NodePath": "Misc Data [30]",
         "FileExtension": "pac"
       },
-      "HDImageLocation": "BrawlInstaller\\Franchise Logos\\",
+      "HDImageLocation": "menu2\\Character Select\\Franchise Icons\\",
       "CreateHDTextureFolder": false,
       "ModelPath": null,
       "PatSettings": [
@@ -523,7 +523,7 @@
         "NodePath": "MenuMain_en/Texture Data [11]",
         "FileExtension": "pac"
       },
-      "HDImageLocation": "BrawlInstaller\\Menu\\Data\\Group Records\\",
+      "HDImageLocation": "menu2\\Main Menu\\Records\\",
       "CreateHDTextureFolder": false,
       "ModelPath": null,
       "PatSettings": [],
@@ -561,7 +561,7 @@
         "NodePath": "Misc Data [80]",
         "FileExtension": "pac"
       },
-      "HDImageLocation": "BrawlInstaller\\Stage Selection Screen\\Stage Banners\\",
+      "HDImageLocation": "menu2\\Stage Select\\Stage Banners\\",
       "CreateHDTextureFolder": false,
       "ModelPath": null,
       "PatSettings": [
@@ -618,7 +618,7 @@
         "NodePath": "Misc Data [80]",
         "FileExtension": "pac"
       },
-      "HDImageLocation": "BrawlInstaller\\Stage Selection Screen\\Franchise Icons\\",
+      "HDImageLocation": "menu2\\Stage Select\\Franchise Icons\\",
       "CreateHDTextureFolder": false,
       "ModelPath": null,
       "PatSettings": [
@@ -666,7 +666,7 @@
         "NodePath": "Misc Data [80]",
         "FileExtension": "pac"
       },
-      "HDImageLocation": "BrawlInstaller\\Stage Selection Screen\\Stage Icons\\",
+      "HDImageLocation": "menu2\\Stage Select\\Stage Icons\\",
       "CreateHDTextureFolder": false,
       "ModelPath": null,
       "PatSettings": [
@@ -714,7 +714,7 @@
         "NodePath": "Misc Data [0]",
         "FileExtension": "pac"
       },
-      "HDImageLocation": "BrawlInstaller\\Stage Selection Screen\\Stage Icons\\",
+      "HDImageLocation": "menu2\\Stage Select\\Stage Icons\\",
       "CreateHDTextureFolder": false,
       "ModelPath": null,
       "PatSettings": [
@@ -762,7 +762,7 @@
         "NodePath": "Misc Data [0]",
         "FileExtension": "pac"
       },
-      "HDImageLocation": "BrawlInstaller\\Stage Selection Screen\\Franchise Icons\\",
+      "HDImageLocation": "menu2\\Stage Select\\Franchise Icons\\",
       "CreateHDTextureFolder": false,
       "ModelPath": null,
       "PatSettings": [
@@ -810,7 +810,7 @@
         "NodePath": "Misc Data [0]",
         "FileExtension": "pac"
       },
-      "HDImageLocation": "BrawlInstaller\\Stage Selection Screen\\Stage Banners\\",
+      "HDImageLocation": "menu2\\Stage Select\\Stage Banners\\",
       "CreateHDTextureFolder": false,
       "ModelPath": null,
       "PatSettings": [
@@ -867,7 +867,7 @@
         "NodePath": "Misc Data [80]",
         "FileExtension": "pac"
       },
-      "HDImageLocation": "BrawlInstaller\\Stage Selection Screen\\Names\\",
+      "HDImageLocation": "menu2\\Stage Select\\Stage Names\\",
       "CreateHDTextureFolder": false,
       "ModelPath": null,
       "PatSettings": [
@@ -924,7 +924,7 @@
         "NodePath": "Misc Data [0]",
         "FileExtension": "pac"
       },
-      "HDImageLocation": "BrawlInstaller\\Stage Selection Screen\\Names\\",
+      "HDImageLocation": "menu2\\Stage Select\\Stage Names\\",
       "CreateHDTextureFolder": false,
       "ModelPath": null,
       "PatSettings": [
@@ -981,7 +981,7 @@
         "NodePath": "Misc Data [80]",
         "FileExtension": "pac"
       },
-      "HDImageLocation": "BrawlInstaller\\Stage Selection Screen\\Names\\",
+      "HDImageLocation": "menu2\\Stage Select\\Location Names\\",
       "CreateHDTextureFolder": false,
       "ModelPath": null,
       "PatSettings": [
@@ -1029,7 +1029,7 @@
         "NodePath": "Misc Data [0]",
         "FileExtension": "pac"
       },
-      "HDImageLocation": "BrawlInstaller\\Stage Selection Screen\\Names\\",
+      "HDImageLocation": "menu2\\Stage Select\\Location Names\\",
       "CreateHDTextureFolder": false,
       "ModelPath": null,
       "PatSettings": [
@@ -1077,7 +1077,7 @@
         "NodePath": "Misc Data [30]",
         "FileExtension": "pac"
       },
-      "HDImageLocation": "BrawlInstaller\\Franchise Logos\\",
+      "HDImageLocation": "info\\HUD\\Franchise Icons\\",
       "CreateHDTextureFolder": false,
       "ModelPath": null,
       "PatSettings": [
@@ -1125,7 +1125,7 @@
         "NodePath": "Misc Data [30]",
         "FileExtension": "pac"
       },
-      "HDImageLocation": "BrawlInstaller\\Franchise Logos\\",
+      "HDImageLocation": "info\\HUD\\Franchise Icons\\",
       "CreateHDTextureFolder": false,
       "ModelPath": null,
       "PatSettings": [
@@ -1173,7 +1173,7 @@
         "NodePath": "Misc Data [30]",
         "FileExtension": "pac"
       },
-      "HDImageLocation": "BrawlInstaller\\Franchise Logos\\",
+      "HDImageLocation": "info\\HUD\\Franchise Icons\\",
       "CreateHDTextureFolder": false,
       "ModelPath": null,
       "PatSettings": [
@@ -1221,7 +1221,7 @@
         "NodePath": "Misc Data [30]",
         "FileExtension": "pac"
       },
-      "HDImageLocation": "BrawlInstaller\\Franchise Logos\\",
+      "HDImageLocation": "info\\HUD\\Franchise Icons\\",
       "CreateHDTextureFolder": false,
       "ModelPath": null,
       "PatSettings": [
@@ -1269,7 +1269,7 @@
         "NodePath": "Misc Data [30]",
         "FileExtension": "pac"
       },
-      "HDImageLocation": "BrawlInstaller\\Franchise Logos\\",
+      "HDImageLocation": "info\\HUD\\Franchise Icons\\",
       "CreateHDTextureFolder": false,
       "ModelPath": null,
       "PatSettings": [
@@ -1317,7 +1317,7 @@
         "NodePath": "Misc Data [30]",
         "FileExtension": "pac"
       },
-      "HDImageLocation": "BrawlInstaller\\Franchise Logos\\",
+      "HDImageLocation": "info\\HUD\\Franchise Icons\\",
       "CreateHDTextureFolder": false,
       "ModelPath": null,
       "PatSettings": [
@@ -1365,7 +1365,7 @@
         "NodePath": "Misc Data [30]",
         "FileExtension": "pac"
       },
-      "HDImageLocation": "BrawlInstaller\\Franchise Logos\\",
+      "HDImageLocation": "info\\HUD\\Franchise Icons\\",
       "CreateHDTextureFolder": false,
       "ModelPath": null,
       "PatSettings": [
@@ -1413,7 +1413,7 @@
         "NodePath": "Misc Data [8]",
         "FileExtension": "pac"
       },
-      "HDImageLocation": "BrawlInstaller\\Solo\\Subspace Emissary\\Stock Icons\\",
+      "HDImageLocation": "menu2\\Subspace HUD\\Stock Icons\\",
       "CreateHDTextureFolder": false,
       "ModelPath": null,
       "PatSettings": [],
@@ -1451,7 +1451,7 @@
         "NodePath": "Misc Data [0]",
         "FileExtension": "pac"
       },
-      "HDImageLocation": "BrawlInstaller\\Franchise Logos\\",
+      "HDImageLocation": "menu2\\Subspace HUD\\",
       "CreateHDTextureFolder": false,
       "ModelPath": null,
       "PatSettings": [
@@ -1499,7 +1499,7 @@
         "NodePath": "MenuMain_en/Texture Data [11]",
         "FileExtension": "brres"
       },
-      "HDImageLocation": "BrawlInstaller\\Menu\\Replays\\Character Icons\\",
+      "HDImageLocation": "menu2\\Main Menu\\Replays\\",
       "CreateHDTextureFolder": false,
       "ModelPath": null,
       "PatSettings": [],
@@ -1537,7 +1537,7 @@
         "NodePath": "Misc Data [40]",
         "FileExtension": "brres"
       },
-      "HDImageLocation": "BrawlInstaller\\Menu\\Replays\\Character Icons\\",
+      "HDImageLocation": "menu2\\Main Menu\\Replays\\",
       "CreateHDTextureFolder": false,
       "ModelPath": null,
       "PatSettings": [
@@ -1594,7 +1594,7 @@
         "NodePath": "MenuRule_en/Model Data [0]",
         "FileExtension": "pac"
       },
-      "HDImageLocation": "BrawlInstaller\\Random Stage Select\\Stage Banners\\",
+      "HDImageLocation": "menu2\\Stage Select\\Random Stage Switch\\",
       "CreateHDTextureFolder": false,
       "ModelPath": null,
       "PatSettings": [
@@ -1651,7 +1651,7 @@
         "NodePath": "MenuRule_en/Model Data [0]",
         "FileExtension": "pac"
       },
-      "HDImageLocation": "BrawlInstaller\\Random Stage Select\\Stage Banners\\",
+      "HDImageLocation": "menu2\\Stage Select\\Random Stage Switch\\",
       "CreateHDTextureFolder": false,
       "ModelPath": null,
       "PatSettings": [
@@ -1708,7 +1708,7 @@
         "NodePath": "",
         "FileExtension": "brres"
       },
-      "HDImageLocation": "BrawlInstaller\\Menu\\Replays\\Stage Icons\\",
+      "HDImageLocation": "menu2\\Main Menu\\Replays\\",
       "CreateHDTextureFolder": false,
       "ModelPath": null,
       "PatSettings": [
@@ -1928,7 +1928,7 @@
         "NodePath": "Misc Data [80]",
         "FileExtension": "pac"
       },
-      "HDImageLocation": "BrawlInstaller\\Stage Selection Screen\\Game Logos\\",
+      "HDImageLocation": "menu2\\Stage Select\\Game Logos\\",
       "CreateHDTextureFolder": false,
       "ModelPath": null,
       "PatSettings": [
@@ -1976,7 +1976,7 @@
         "NodePath": "",
         "FileExtension": "brres"
       },
-      "HDImageLocation": "BrawlInstaller\\Solo\\Subspace Emissary\\Character Icons\\",
+      "HDImageLocation": "menu\\Subspace Character Select\\Character Icons\\",
       "CreateHDTextureFolder": false,
       "ModelPath": null,
       "PatSettings": [],
@@ -2329,7 +2329,7 @@
     ],
     "VictoryThemeTracklist": "Results",
     "CreditsThemeTracklist": "Credits",
-    "BinFileHDTexturePath": "BrawlInstaller\\Stage Selection Screen\\Menu Alts",
+    "BinFileHDTexturePath": "menu2\\Stage Select\\Menu Alts",
     "RosterFiles": [
       {
         "FilePath": "pf\\BrawlEx\\css.bx",

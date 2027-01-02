@@ -7,12 +7,12 @@
 .GOTO->Table_Skip
 Table:
 	word[242] |
-0x00A10000, 0x01A60101, 0x023F0202, 0xFFFFFFFF,  | # Mario, Donkey Kong, Link, Samus
-0x0480A504, 0xFFFFFFFF, 0xFFFFFFFF, 0xFFFFFFFF,  | # Zero Suit Samus, Yoshi, Kirby, Fox
+0x00A10000, 0x01A60101, 0x023F0202, 0x03A50303,  | # Mario, Donkey Kong, Link, Samus
+0x04800404, 0xFFFFFFFF, 0xFFFFFFFF, 0xFFFFFFFF,  | # Zero Suit Samus, Yoshi, Kirby, Fox
 0xFFFFFFFF, 0xFFFFFFFF, 0x0A470A0A, 0xFFFFFFFF,  | # Pikachu, Luigi, Captain Falcon, Ness
-0x0C300C0C, 0x0D5E0D0D, 0xFFFFFFFF, 0xFFFFFFFF,  | # Bowser, Peach, Zelda, Sheik
+0x0C300C0C, 0x0D5E0D0D, 0x0E5D0E0E, 0xFFFFFFFF,  | # Bowser, Peach, Zelda, Sheik
 0x108F1010, 0xFFFFFFFF, 0xFFFFFFFF, 0x13A71313,  | # Ice Climbers, Marth, Mr. Game & Watch, Falco
-0x14A41414, 0x15351515, 0x169B1616, 0x17509817,  | # Ganondorf, Wario, Meta Knight, Pit
+0x14A41414, 0x15351515, 0x169B1616, 0xFFFFFFFF,  | # Ganondorf, Wario, Meta Knight, Pit
 0xFFFFFFFF, 0x19A81919, 0xFFFFFFFF, 0xFFFFFFFF,  | # Olimar, Lucas, Diddy Kong, Unknown
 0x1C941C1C, 0xFFFFFFFF, 0xFFFFFFFF, 0x1FB21F1F,  | # Charizard, Squirtle, Ivysaur, King Dedede
 0x20A32020, 0xFFFFFFFF, 0xFFFFFFFF, 0x239C2323,  | # Lucario, Ike, R.O.B., Jigglypuff
@@ -127,8 +127,8 @@ HOOK @ $806948F4                # [0x20 bytes into symbol "exchangeCharKindDetai
 {
   %PTSlotCompareBody(r4, 0)
 }
-op nop @ $806948E4                   # \
-op nop @ $806948F0                   # / Disable a pair of branches preventing IDs lower than 0xE to be properly checked.
+op b 0x14 @ $806948E0                # \
+op b 0x98 @ $80693D20                # / [R+] Zelda and Samus use the table too (vanilla sent them to the Sheik / ZSS switch). 2nd line: return to CSS keeps Sheik, ZSS and the PT Pokemon as they are.
 op lbzx r4, r11, r0 @ $80694928      # LBZX the new ID from the character's table entry address, as was set up in the previous hook!
 
 # Replaces: op cmpwi r28, RED	@ $806965B4
@@ -136,8 +136,8 @@ HOOK @ $806965B4                # [0x44 bytes into symbol "sendSystemCharKind/[m
 {
   %PTSlotCompareBody(r28, 0)
 }
-op nop @ $806965A4                   # \
-op nop @ $806965B0                   # / Disable a pair of branches preventing IDs lower than 0xE to be properly checked.
+op b 0x14 @ $806965A0                # \
+op nop @ $806965B0                   # / [R+] Same for sendSystemCharKind, so Samus and Zelda L-loads reach the match.
 op lbzx r28, r11, r0 @ $806965E8     # LBZX the new ID from the character's table entry address, as was set up in the previous hook!
 
 # Reset selectedPoke when moving between character slots on the CSS!

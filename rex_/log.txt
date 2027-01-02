@@ -325,5 +325,3 @@ Source/Extras/Netplay.asm
 	Fixed OSReport Syntax on File Reading [DukeItOut]
 Source/Extras/More.asm
 Custom Random Names (150) - Gated [Sauz]
-Source/Raturdays/KJoeFireball.asm
-	[Raturdays] Knuckle Joe fireball direction + charge aura/loss + muted fireball sounds [Claude]

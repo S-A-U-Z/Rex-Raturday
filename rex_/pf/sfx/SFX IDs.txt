@@ -124,3 +124,5 @@
 240: Dragon King
 243: Bayonetta
 172: Roxas
+242: Goemon
+1B6: Ult Dark Pit (PMEX Remix 0.95DX bank)

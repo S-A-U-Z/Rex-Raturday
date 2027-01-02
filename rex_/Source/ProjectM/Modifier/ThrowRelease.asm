@@ -210,9 +210,9 @@ ThrowReleaseTable:
          0.0,          0.0,  | # Unknown
         -0.6,       9.5311,  | # Mega Charizard X
       0.4263,       9.8485,  | # Roy
-         0.0,          0.0,  | # Unknown
+         0.0,       7.2672,  | # Goemon
       0.4263,       9.8485,  | # Zack
-         0.0,          0.0,  | # Unknown
+      0.2257,       8.5516,  | # Dark Pit (Ultimate)
          0.0,          0.0,  | # Giga Dry Bowser
       0.3466,       8.2405,  | # Bayonetta
          0.0,          5.0,  | # Meta Knight

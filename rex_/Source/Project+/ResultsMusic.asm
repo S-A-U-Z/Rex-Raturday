@@ -62,8 +62,8 @@ ClassicResultsTable:
 0x276B, 0xF01D, 0x27FA, 0xF00D,  | # Wolf, Mythra, Super Sonic, Sephiroth
 0x2797, 0xF000, 0xF01D, 0xF000,  | # Kumatora, Mach Rider, Pyra, Ice Climber
 0x0000, 0xF034, 0xF045, 0x0000,  | # Unknown, Banjo-Kazooie, Incineroar, Unknown
-0x276E, 0x2788, 0x0000, 0xF00C,  | # Mega Charizard X, Roy, Unknown, Zack
-0x0000, 0x281D, 0xF041, 0x275C,  | # Unknown, Giga Dry Bowser, Bayonetta, Meta Knight
+0x276E, 0x2788, 0xF000, 0xF00C,  | # Mega Charizard X, Roy, Goemon, Zack
+0xF000, 0x281D, 0xF041, 0x275C,  | # Dark Pit (Ultimate), Giga Dry Bowser, Bayonetta, Meta Knight
 0x276F, 0xF01A, 0x0000, 0xF000,  | # Big Jigglypuff, Silver, Unknown, Mega Mewtwo Y
 0x0000, 0xF01E, 0xF01F, 0x2776,  | # Unknown, Metal Mario, Sora, Mega Lucario
 0xF015, 0xF020, 0x272D, 0x2765,  | # Ganondorf, Suitless Samus, Giant D.K., Falco

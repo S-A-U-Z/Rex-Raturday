@@ -135,8 +135,8 @@ HOOK @ $8068482C        #Go to SSS (This occurs only while holding L)
 0x88, 0x89, 0x8A, 0x8B,  | # Wolf, Mythra, Super Sonic, Sephiroth
 0x8C, 0x8D, 0x8E, 0x8F,  | # Kumatora, Mach Rider, Pyra, Unknown
 0x90, 0x91, 0x92, 0x93,  | # Unknown, Banjo-Kazooie, Incineroar, Unknown
-0x94, 0x95, 0x96, 0x97,  | # Mega Charizard X, Roy, Unknown, Zack
-0x98, 0x99, 0x9A, 0x9B,  | # Unknown, Giga Dry Bowser, Bayonetta, Meta Knight
+0x94, 0x95, 0x96, 0x97,  | # Mega Charizard X, Roy, Goemon, Zack
+0x98, 0x99, 0x9A, 0x9B,  | # Dark Pit (Ultimate), Giga Dry Bowser, Bayonetta, Meta Knight
 0x9C, 0x9D, 0x9E, 0x9F,  | # Big Jigglypuff, Silver, Unknown, Mega Mewtwo Y
 0xA0, 0xA1, 0xA2, 0xA3,  | # Unknown, Metal Mario, Sora, Mega Lucario
 0xA4, 0xA5, 0xA6, 0xA7,  | # Ganondorf, Suitless Samus, Giant D.K., Falco
