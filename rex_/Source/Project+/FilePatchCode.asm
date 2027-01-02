@@ -665,6 +665,9 @@ op  blr  @ $8001eb94
 ##########################################
 SDHC/SDXC Extension 2.0 [Bero, Exul Anima]
 ##########################################
+# R+: the flag at 0x805A9350 moved to 0x805A9390. L-Cancel.asm (success rate) and CustomAI.asm use
+# 0x805A9350 (0x30 past r2) as scratch space. A value left there sent SD writes through a command that
+# fails when the card is write protected, and then no file opened any more (crash on the results screen).
 .macro LoadAddress(<arg1>,<arg2>)	// Simple register address load math
 {
 	.alias temp_Hi = <arg2> / 0x10000 
@@ -719,7 +722,7 @@ loc_0x30:
 }
 HOOK @ $803CB620
 {
-  %LoadAddress(r11,0x805A9350)
+  %LoadAddress(r11,0x805A9390)
   lwz r11, 0(r11)
   cmpwi r11, 0x0;  beq- loc_0x34
   cmpwi r4, 0x40;  beq- loc_0x34
@@ -792,7 +795,7 @@ loc_0x18:
 HOOK @ $803EE0BC
 {
   li r0, 0x0
-  %LoadAddress(r3,0x805A9350)
+  %LoadAddress(r3,0x805A9390)
   stw r0, 0(r3)
   lis r3, 0x805A
 }

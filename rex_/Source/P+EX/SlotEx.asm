@@ -7,12 +7,12 @@
 .GOTO->Table_Skip
 Table:
 	word[242] |
-0x00A10000, 0x01A60101, 0xFFFFFFFF, 0xFFFFFFFF,  | # Mario, Donkey Kong, Link, Samus
+0x00A10000, 0x01A60101, 0x023F0202, 0xFFFFFFFF,  | # Mario, Donkey Kong, Link, Samus
 0x0480A504, 0xFFFFFFFF, 0xFFFFFFFF, 0xFFFFFFFF,  | # Zero Suit Samus, Yoshi, Kirby, Fox
 0xFFFFFFFF, 0xFFFFFFFF, 0x0A470A0A, 0xFFFFFFFF,  | # Pikachu, Luigi, Captain Falcon, Ness
 0x0C300C0C, 0x0D5E0D0D, 0xFFFFFFFF, 0xFFFFFFFF,  | # Bowser, Peach, Zelda, Sheik
 0x108F1010, 0xFFFFFFFF, 0xFFFFFFFF, 0x13A71313,  | # Ice Climbers, Marth, Mr. Game & Watch, Falco
-0x14A41414, 0x15351515, 0x169B1616, 0x17501717,  | # Ganondorf, Wario, Meta Knight, Pit
+0x14A41414, 0x15351515, 0x169B1616, 0x17509817,  | # Ganondorf, Wario, Meta Knight, Pit
 0xFFFFFFFF, 0x19A81919, 0xFFFFFFFF, 0xFFFFFFFF,  | # Olimar, Lucas, Diddy Kong, Unknown
 0x1C941C1C, 0xFFFFFFFF, 0xFFFFFFFF, 0x1FB21F1F,  | # Charizard, Squirtle, Ivysaur, King Dedede
 0x20A32020, 0xFFFFFFFF, 0xFFFFFFFF, 0x239C2323,  | # Lucario, Ike, R.O.B., Jigglypuff
@@ -27,7 +27,7 @@ Table:
 0x44264444, 0xFFFFFFFF, 0xFFFFFFFF, 0xFFFFFFFF,  | # Big Boss, Ken, Phantom Ganon, Blood Falcon
 0xFFFFFFFF, 0xFFFFFFFF, 0xFFFFFFFF, 0x4B844B4B,  | # Unknown, Unknown, Unknown, Lucina
 0xFFFFFFFF, 0x4DBD4D4D, 0xFFFFFFFF, 0x4F974F4F,  | # Dr. Luigi, Shadow, Nu-13, Cloud
-0xFFFFFFFF, 0xFFFFFFFF, 0x52455252, 0xFFFFFFFF,  | # Dark Pit, Sukapon, Ryu, Ninten
+0x50985050, 0xFFFFFFFF, 0x52455252, 0xFFFFFFFF,  | # Dark Pit, Sukapon, Ryu, Ninten
 0x54995454, 0xFFFFFFFF, 0xFFFFFFFF, 0xFFFFFFFF,  | # Dry Bowser, Geno, Elizabeth, Navarre
 0xFFFFFFFF, 0x59AD5959, 0xFFFFFFFF, 0xFFFFFFFF,  | # Alph, Chrom, Shulk, Yu Narukami
 0xFFFFFFFF, 0xFFFFFFFF, 0xFFFFFFFF, 0xFFFFFFFF,  | # Squall, Toon Zelda, Daisy, Knuckle Joe
@@ -39,13 +39,13 @@ Table:
 0xFFFFFFFF, 0xFFFFFFFF, 0xFFFFFFFF, 0x77787777,  | # Bandana Dee, Sub-Zero, Sandbag, Simon
 0xFFFFFFFF, 0xFFFFFFFF, 0xFFFFFFFF, 0x7BB07B7B,  | # Richter, Black Shadow, Metal Face, Terry
 0xFFFFFFFF, 0xFFFFFFFF, 0xFFFFFFFF, 0xFFFFFFFF,  | # Fierce Deity, Joker, VectorMan, Wii Fit Trainer
-0xFFFFFFFF, 0xFFFFFFFF, 0xFFFFFFFF, 0xFFFFFFFF,  | # Zero Suit Samus, Roxas, Excitebiker, Mega Man
+0x80A58080, 0xFFFFFFFF, 0xFFFFFFFF, 0xFFFFFFFF,  | # Zero Suit Samus, Roxas, Excitebiker, Mega Man
 0xFFFFFFFF, 0xFFFFFFFF, 0xFFFFFFFF, 0xFFFFFFFF,  | # Lucina, Deathborn, Hero, Fancy Pants
 0xFFFFFFFF, 0xFFFFFFFF, 0xFFFFFFFF, 0xFFFFFFFF,  | # Wolf, Mythra, Super Sonic, Sephiroth
 0xFFFFFFFF, 0xFFFFFFFF, 0xFFFFFFFF, 0xFFFFFFFF,  | # Kumatora, Mach Rider, Pyra, Ice Climber
 0xFFFFFFFF, 0xFFFFFFFF, 0xFFFFFFFF, 0xFFFFFFFF,  | # Unknown, Banjo-Kazooie, Incineroar, Unknown
-0xFFFFFFFF, 0xFFFFFFFF, 0xFFFFFFFF, 0xFFFFFFFF,  | # Mega Charizard X, Roy, Unknown, Zack
-0xFFFFFFFF, 0xFFFFFFFF, 0xFFFFFFFF, 0xFFFFFFFF,  | # Unknown, Giga Dry Bowser, Bayonetta, Meta Knight
+0xFFFFFFFF, 0xFFFFFFFF, 0xFFFFFFFF, 0xFFFFFFFF,  | # Mega Charizard X, Roy, Goemon, Zack
+0xFFFFFFFF, 0xFFFFFFFF, 0xFFFFFFFF, 0xFFFFFFFF,  | # Dark Pit (Ultimate), Giga Dry Bowser, Bayonetta, Meta Knight
 0xFFFFFFFF, 0xFFFFFFFF, 0xFFFFFFFF, 0xFFFFFFFF,  | # Big Jigglypuff, Silver, Unknown, Mega Mewtwo Y
 0xFFFFFFFF, 0xFFFFFFFF, 0xA281A2A2, 0xFFFFFFFF,  | # Unknown, Metal Mario, Sora, Mega Lucario
 0xFFFFFFFF, 0xFFFFFFFF, 0xFFFFFFFF, 0xFFFFFFFF,  | # Ganondorf, Suitless Samus, Giant D.K., Falco
@@ -182,7 +182,20 @@ HOOK @ $80693D1C                # [0x04 bytes into symbol "initCharKind/[muSelCh
   subi r12, r4, 0x28
   cmplwi r12, 0x1
   ble exit
-  
+
+  # [R+] A character with its own icon on the current roster stays as it is (EX Only / L-Loads Only rosters).
+  lis r6, 0x9013                     # \ Roster file: icon count at 0x9012C80C, icon list at 0x9012C810
+  lhz r7, -0x37F4(r6)                # /
+  subi r6, r6, 0x37F1
+ownIconLoop:
+  subic. r7, r7, 0x1
+  blt- noOwnIcon
+  lbzu r8, 0x1(r6)
+  cmplw r8, r4
+  bne+ ownIconLoop
+  b exit
+noOwnIcon:
+
   %lwd(r11, LocalMemoryAddrLoc)      # Get table pointer...
   subi r11, r11, 0x4                 # ... and set it up for our loop!
   li r12, MaxCharCount               # \ Set the count register up to limit the number
@@ -204,8 +217,21 @@ subSlotLoopHead:
   blt+ subSlotLoopHead               # / If we didn't match, restart the loop if there are still sub-slots to check!
   b skipChecks                       # If we failed to find a match altogether, ensure we skip past the match found code.
 
-  entryMatch:                        # \
-  mr r4, r12                         # / If we *did* find a match, then overwrite r4 with the first byte's ID!
+  entryMatch:
+  # [R+] Only accept this base character if its icon is on the current roster; otherwise keep looking.
+  lis r6, 0x9013
+  lhz r7, -0x37F4(r6)
+  subi r6, r6, 0x37F1
+  cmpwi r7, 0x0                      # \ No roster loaded: accept (original behaviour)
+  beq- baseOnRoster                  # /
+baseIconLoop:
+  subic. r7, r7, 0x1
+  blt- skipChecks
+  lbzu r8, 0x1(r6)
+  cmplw r8, r12
+  bne+ baseIconLoop
+baseOnRoster:
+  mr r4, r12                         # If we *did* find a match, then overwrite r4 with the first byte's ID!
 
   skipChecks:
   cmplw r12, r4                      # Compare the loaded value with the original ID.
@@ -277,7 +303,20 @@ HOOK @ $8068AE28                # [0x64 bytes into symbol "buttonProcInFaceArea/
   subi r12, r4, 0x28                 # r4 contains the current muCharKind
   cmplwi r12, 0x1
   ble exit
-  
+
+  # [R+] A character with its own icon on the current roster stays as it is (EX Only / L-Loads Only rosters).
+  lis r6, 0x9013                     # \ Roster file: icon count at 0x9012C80C, icon list at 0x9012C810
+  lhz r7, -0x37F4(r6)                # /
+  subi r6, r6, 0x37F1
+ownIconLoop:
+  subic. r7, r7, 0x1
+  blt- noOwnIcon
+  lbzu r8, 0x1(r6)
+  cmplw r8, r4
+  bne+ ownIconLoop
+  b exit
+noOwnIcon:
+
   %lwd(r11, LocalMemoryAddrLoc)      # Get table pointer...
   subi r11, r11, 0x4                 # ... and set it up for our loop!
   li r12, MaxCharCount               # \ Set the count register up to limit the number
@@ -299,8 +338,21 @@ subSlotLoopHead:
   blt+ subSlotLoopHead               # / If we didn't match, restart the loop if there are still sub-slots to check!
   b skipChecks                       # If we failed to find a match altogether, ensure we skip past the match found code.
 
-  entryMatch:                        # \
-  mr r4, r12                         # / If we *did* find a match, then overwrite r4 with the first byte's ID!
+  entryMatch:
+  # [R+] Only accept this base character if its icon is on the current roster; otherwise keep looking.
+  lis r6, 0x9013
+  lhz r7, -0x37F4(r6)
+  subi r6, r6, 0x37F1
+  cmpwi r7, 0x0                      # \ No roster loaded: accept (original behaviour)
+  beq- baseOnRoster                  # /
+baseIconLoop:
+  subic. r7, r7, 0x1
+  blt- skipChecks
+  lbzu r8, 0x1(r6)
+  cmplw r8, r12
+  bne+ baseIconLoop
+baseOnRoster:
+  mr r4, r12                         # If we *did* find a match, then overwrite r4 with the first byte's ID!
 
   skipChecks:
   cmplw r12, r4                      # Compare the loaded value with the original ID.

@@ -296,7 +296,7 @@
 		</codeMenuSelection>
 		<codeMenuFloat name="ALC Modifier">
 			<minValue value="0.099000" />
-			<defaultValue value="0.700000" editable="true" />
+			<defaultValue value="0.750000" editable="true" />
 			<maxValue value="3.000000" />
 			<speed value="0.050000" />
 		</codeMenuFloat>
@@ -334,7 +334,7 @@
 		</codeMenuSelection>
 		<codeMenuFloat name="ALC Modifier">
 			<minValue value="0.099000" />
-			<defaultValue value="0.700000" editable="true" />
+			<defaultValue value="0.750000" editable="true" />
 			<maxValue value="3.000000" />
 			<speed value="0.050000" />
 		</codeMenuFloat>
@@ -372,7 +372,7 @@
 		</codeMenuSelection>
 		<codeMenuFloat name="ALC Modifier">
 			<minValue value="0.099000" />
-			<defaultValue value="0.700000" editable="true" />
+			<defaultValue value="0.750000" editable="true" />
 			<maxValue value="3.000000" />
 			<speed value="0.050000" />
 		</codeMenuFloat>
@@ -410,7 +410,7 @@
 		</codeMenuSelection>
 		<codeMenuFloat name="ALC Modifier">
 			<minValue value="0.099000" />
-			<defaultValue value="0.700000" editable="true" />
+			<defaultValue value="0.750000" editable="true" />
 			<maxValue value="3.000000" />
 			<speed value="0.050000" />
 		</codeMenuFloat>
