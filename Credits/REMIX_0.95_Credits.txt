@@ -1,0 +1,78 @@
+NihilHazard - REMIX Admin, Director of Development and especially the director for this update. Came up with initial concepts for 0.95's goals
+as well as assisting with balance ideas for many characters on the roster while playtesting. 
+
+ALM5252 - REMIX Admin, Co-Director of Development, Provided HD Cosmestics for the menus and battle portraits, Helping out with 3D Battle Portraits, some balance changes to characters
+and creating the brand new revamped Dive To The Heart with alt variants.
+
+Trevor - REMIX Admin, General Moveset Coding & Graphics.
+
+TroyAnthony - REMIX Admin, Moral support and vibes.
+
+Moe - REMIX Admin, Offered the base moveset files for Bayonetta.
+
+MonteRicard - For putting together the trailer, Recolor assistance for (Vectorman,Zeraora,Navarre), 3D Battle Portraits, Dive To The Heart Remix Alt Textures
+and tons of promotional artwork.
+
+Sejkt - Provided footage for the trailer and lots of playtesting.
+
+GoldenNickXT - Plenty of General Moveset Assistance such as Isabelle's Down Special for example and ported models for alt costumes.
+
+Atma - Created many recolors for the roster such as (Palutena, Zeraora, Sora, Deathborn, Belmonts, Bayonetta) 
+and provided backported animation sets for (Belmonts, Sora, Banjo, and Bayonetta). As well as refine/assist with (Little Mac, Hero, Pichu, Isabelle).
+
+Decokilla Caliburtek - Had a hand in the majority of psa/moveset edits and balancing alongside providing additional polish and some PSA bug fixing.
+
+Edisonic - Also assisted with moveset edits and provided models for Bayonetta, Isabelle and Timeless Sora.
+
+SirGimmick - The driving force behind building the SD, created some renders such as (Bandana Dee Hats)
+and also offered many recolors/alternate costumes to the roster like (UnderFell Sans, Buff Ryu, Garou Terry, Knuckle Joe) as well as some minor costume-related bug fixes.
+
+SoN1c2001 - Supplied many of the renders for this release such as Banjo, Sora, Sephiroth, and many more. Also helped out with Quality of Life soundbank edits.
+
+Joker - First of the three CEOs of Motion Trails, Created Trails for many of the roster, made some recolors for Classic Dark Pit, Renders for 
+Mad Scientist Dr. Mario, Brawlified Plague Dr. Luigi, Ported Falco over Wolf for Modern Falco L-Load and offered Zeraora's soundbank.
+
+SpiritNeox - Second of the three CEOs of Motion Trails, Also created trails for many of the roster.
+
+Afshin - Third of the three CEOs of Motion Trails, On top of providing character trails and helping with character soundbanks,
+Has coded movesets for many different characters including Sephiroth, Belmonts, and many others.
+
+Ely - Provided Backported Animation Sets for Pyra, Mythra, Isabelle, Pichu, and Wii Fit Trainer, While also providing alt costumes such as Ray01 Zero.
+
+Rocky38 - Made the revamped model of Navarre, supplied new recolors for Lyn,
+and created several new alternate costumes such as Tokyo Mirage Sessions Chrom, Awakening Lyn, and Dark Dawn Isaac.
+
+Walk - Offered models for many Smash Ultimate characters such as Mythra, Hero, Simon,Richter, Pichu, and more.
+
+RedipsTheCooler - Also provided General PSA Assistance, handled the main codeset of the build, added expressions for Pichu and Isabelle,
+and created many new renders for the roster such as Default Isaac, Bayonetta and Fierce Deity Link.
+
+Ryan Flake (King Bob) - Offered us his updated Tennis Waluigi moveset as well as moral support.
+
+MetaNite64 - Musician for some original REMIX exclusive tracks and helped out with some render and costume work.
+
+Hecko, Riccoe and Sweet - General Playtesting for REMIX 0.95.
+
+BlazingFireOmega - Made some animations for Isaac.
+
+ChaseTant - Provided Deathborn's Voice. 
+
+Louis Richardson - Provided Zeraora's Voice.
+
+OrbyyOrbinaunt - Revised Zero Renders.
+
+Grand Azel - Base Trails for Mario, Luigi, Peach, Knuckles, and Banjo. Also helped out with Banjo's PSA.
+
+Happymilla - Offered animation sets for Sephiroth, Hero, Zeraora, and Shulk while also assisting with Pyra and Mythra.
+
+THD - GFX for Ninten and Masked Man down special.
+
+WarioTails - Offered Models for Wii Fit Trainer and Sora, Helped out with small Quality of Life stuff such as Belmont's Holy Water and supplied hair physics for Sephiroth.
+
+Skirch - Vectorman Balance Changes
+
+BraveDragonWolf - Cloud Sword Glow Model.
+
+FireStarMarth - Robin Rune GFX.
+
+

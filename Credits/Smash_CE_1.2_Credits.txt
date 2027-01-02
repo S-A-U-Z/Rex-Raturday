@@ -1,0 +1,96 @@
+Smash CE 1.2 Main Development team:
+
+- SuperSmasherFan (PSA, Costumes and Cosmetics, Team Lead)
+- DesiacX (Codes, Team Lead)
+- FWCrash (Previous Team Lead, Retired)
+- Volt (Server Management)
+- SpencyRock (Announcer)
+- Terror (PSA and SFX)
+- Shranux (Costumes and Cosmetics)
+- Ubergruvin (Costumes and Cosmetics)
+- Xenthos (Costumes and Cosmetics)
+
+
+Credits for Knuckles and Lyn:
+
+- PMDT
+- Bringo
+- Ishmael205
+- Nano
+- SDoom
+- Edisonic (porting Knuckles)
+- The Remix Team (Revamp/base of Lyn)
+- SuperSmasherFan (Balance and Animation improvements/changes for Lyn)
+- Shranux (Improved Model and textures for Lyn)
+
+Credits for Toad:
+
+- KingBobGaming (Creator)
+- SuperSmasherFan
+- BringoBrongo
+- PureHatredDictator
+- catscatscats99
+- PussPuss
+- Ubervugin (Brawlifying and edits)
+- Xenthos (Brawlified Cosmetics)
+- Alm5252 
+- Kuuso
+- Jut
+- Neroven
+- FWCrash
+- CaliburTek
+- What The Cheick
+- Sharanux
+- RedipsTheCooler
+- NickirixXT
+- hyo
+- WarioTails358
+- Trevor
+- gank
+
+
+Yohan's SSS and Stagelist tool:
+Yohan, with credit to David V. Kimball, SOJ, Liberty Ernie, Mawwk, Denz, The Legacy TE TeamSpunit, Phantom Wings, SOJ, Oshtoby, The PMDT, Sabre, Pegthaniel, and Filthy Casual
+
+Asthetical changes:
+
+- KingJigglyPuff - Color dependant tail trails for Mewtwo, color dependant razor leafs for Ivysaur, Iron Tail U-Smash for Pikachu (Edited by Terror), Snake Box Walk, Costume slot specific Articles for Link (Edited by Teror),
+Costume slot specific Swords for Ganondorf (Edited by Terror)
+- Nanobuds, Velen and Ryztiq - Metal Sonic model assets (edited by SuperSmasherFan)
+
+20-Alt Project assets:
+
+Ice Luigi recolor:
+- MoeMacCornick
+- Damon
+Flying Luigi recolor:
+- Damon
+Mr. L + Purple Waluigi recolor:
+- PMDT
+- ChucklesDemKnuckles
+Casino Luigi 2.0 and recolors:
+- Sub
+- Layell
+- Kazoomageddon
+- Xenthos
+- Sylv
+- Ryztic
+- KTH
+- Wumb0
+- Pyro
+Gooigi:
+- BringoBrongo
+- Ryztiq
+- Xenthos
+- KorytheMaril
+
+Special thanks to:
+
+- Legacy TE and Legacy XP Development teams
+- Remix Development team
+- Kirbeast for custom Launcher/Forwarder
+- Sunsette, Knuckles the Don't Chuckles, Jut, and Sacean for Testing/balancing for Lyn
+
+Anything used and not specifically credited in here can be found in the TE/XP 2.1 Credits.
+
+

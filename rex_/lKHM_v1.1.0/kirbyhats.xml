@@ -1,0 +1,1931 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<kirbyHatList version="v1.1.0">
+    <kirbyHat fighterID="0x00" name="MARIO">
+        <!--Table 1-->
+        <num name="TopStatusKind" value="0x00000140" />
+        <!--Table 2-->
+        <writeCMD name="AbilityProcesses">
+            <num name="TargetModuleID" value="sora_melee" />
+            <num name="TargetOffset" value="0x0007BA98" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <!--Table 3-->
+        <writeCMD name="AbilityInfo_1">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x000078F0" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <num name="AbilityInfo_2" value="0x00000001" />
+        <num name="AbilityInfo_3" value="0x0000023B" />
+        <num name="AbilityInfo_4" value="0x00000000" />
+        <!--Table 4-->
+        <writeCMD name="ConvertParams_1" />
+        <writeCMD name="ConvertParams_2" />
+        <writeCMD name="ConvertParams_3" />
+        <writeCMD name="ConvertParams_4" />
+        <!--Table 5-->
+        <num name="NodeConvertIndex" value="0x02" />
+    </kirbyHat>
+    <kirbyHat fighterID="0x01" name="DONKEY">
+        <!--Table 1-->
+        <num name="TopStatusKind" value="0x00000177" />
+        <!--Table 2-->
+        <writeCMD name="AbilityProcesses">
+            <num name="TargetModuleID" value="sora_melee" />
+            <num name="TargetOffset" value="0x0007C0D0" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <!--Table 3-->
+        <writeCMD name="AbilityInfo_1" />
+        <num name="AbilityInfo_2" value="0x00000000" />
+        <num name="AbilityInfo_3" value="0x00000286" />
+        <num name="AbilityInfo_4" value="0x01000000" />
+        <!--Table 4-->
+        <writeCMD name="ConvertParams_1" />
+        <writeCMD name="ConvertParams_2">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x000081A4" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <writeCMD name="ConvertParams_3" />
+        <writeCMD name="ConvertParams_4" />
+        <!--Table 5-->
+        <num name="NodeConvertIndex" value="0x00" />
+    </kirbyHat>
+    <kirbyHat fighterID="0x02" name="LINK">
+        <!--Table 1-->
+        <num name="TopStatusKind" value="0x000001A8" />
+        <!--Table 2-->
+        <writeCMD name="AbilityProcesses">
+            <num name="TargetModuleID" value="sora_melee" />
+            <num name="TargetOffset" value="0x0007C498" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <!--Table 3-->
+        <writeCMD name="AbilityInfo_1">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x00007A28" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <num name="AbilityInfo_2" value="0x00000002" />
+        <num name="AbilityInfo_3" value="0x000002E4" />
+        <num name="AbilityInfo_4" value="0x00000000" />
+        <!--Table 4-->
+        <writeCMD name="ConvertParams_1" />
+        <writeCMD name="ConvertParams_2">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x000086EC" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <writeCMD name="ConvertParams_3" />
+        <writeCMD name="ConvertParams_4" />
+        <!--Table 5-->
+        <num name="NodeConvertIndex" value="0x02" />
+    </kirbyHat>
+    <kirbyHat fighterID="0x03" name="SAMUS">
+        <!--Table 1-->
+        <num name="TopStatusKind" value="0x000001AE" />
+        <!--Table 2-->
+        <writeCMD name="AbilityProcesses">
+            <num name="TargetModuleID" value="sora_melee" />
+            <num name="TargetOffset" value="0x000806D8" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <!--Table 3-->
+        <writeCMD name="AbilityInfo_1">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x00007A64" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <num name="AbilityInfo_2" value="0x00000001" />
+        <num name="AbilityInfo_3" value="0x000002F8" />
+        <num name="AbilityInfo_4" value="0x00000000" />
+        <!--Table 4-->
+        <writeCMD name="ConvertParams_1">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x000087D4" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <writeCMD name="ConvertParams_2">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x000087AC" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <writeCMD name="ConvertParams_3" />
+        <writeCMD name="ConvertParams_4" />
+        <!--Table 5-->
+        <num name="NodeConvertIndex" value="0x02" />
+    </kirbyHat>
+    <kirbyHat fighterID="0x04" name="YOSHI">
+        <!--Table 1-->
+        <num name="TopStatusKind" value="0x00000159" />
+        <!--Table 2-->
+        <writeCMD name="AbilityProcesses">
+            <num name="TargetModuleID" value="sora_melee" />
+            <num name="TargetOffset" value="0x000828D8" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <!--Table 3-->
+        <writeCMD name="AbilityInfo_1">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x00007980" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <num name="AbilityInfo_2" value="0x00000001" />
+        <num name="AbilityInfo_3" value="0x00000259" />
+        <num name="AbilityInfo_4" value="0x00000000" />
+        <!--Table 4-->
+        <writeCMD name="ConvertParams_1">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x00008054" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <writeCMD name="ConvertParams_2" />
+        <writeCMD name="ConvertParams_3" />
+        <writeCMD name="ConvertParams_4" />
+        <!--Table 5-->
+        <num name="NodeConvertIndex" value="0x02" />
+    </kirbyHat>
+    <kirbyHat fighterID="0x05" name="KIRBY">
+        <!--Table 1-->
+        <num name="TopStatusKind" value="0xFFFFFFFF" />
+        <!--Table 2-->
+        <writeCMD name="AbilityProcesses">
+            <num name="TargetModuleID" value="sora_melee" />
+            <num name="TargetOffset" value="0x0007BA98" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <!--Table 3-->
+        <writeCMD name="AbilityInfo_1" />
+        <num name="AbilityInfo_2" value="0x00000000" />
+        <num name="AbilityInfo_3" value="0x00000330" />
+        <num name="AbilityInfo_4" value="0x00000000" />
+        <!--Table 4-->
+        <writeCMD name="ConvertParams_1" />
+        <writeCMD name="ConvertParams_2" />
+        <writeCMD name="ConvertParams_3" />
+        <writeCMD name="ConvertParams_4" />
+        <!--Table 5-->
+        <num name="NodeConvertIndex" value="0x02" />
+    </kirbyHat>
+    <kirbyHat fighterID="0x06" name="FOX">
+        <!--Table 1-->
+        <num name="TopStatusKind" value="0x00000141" />
+        <!--Table 2-->
+        <writeCMD name="AbilityProcesses">
+            <num name="TargetModuleID" value="sora_melee" />
+            <num name="TargetOffset" value="0x00085CB8" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <!--Table 3-->
+        <writeCMD name="AbilityInfo_1">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x00007914" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <num name="AbilityInfo_2" value="0x00000002" />
+        <num name="AbilityInfo_3" value="0x00000219" />
+        <num name="AbilityInfo_4" value="0x00000000" />
+        <!--Table 4-->
+        <writeCMD name="ConvertParams_1">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x00007CAC" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <writeCMD name="ConvertParams_2">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x00007C6C" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <writeCMD name="ConvertParams_3" />
+        <writeCMD name="ConvertParams_4" />
+        <!--Table 5-->
+        <num name="NodeConvertIndex" value="0x02" />
+    </kirbyHat>
+    <kirbyHat fighterID="0x07" name="PIKACHU">
+        <!--Table 1-->
+        <num name="TopStatusKind" value="0x00000135" />
+        <!--Table 2-->
+        <writeCMD name="AbilityProcesses">
+            <num name="TargetModuleID" value="sora_melee" />
+            <num name="TargetOffset" value="0x00086CD8" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <!--Table 3-->
+        <writeCMD name="AbilityInfo_1">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x00007A10" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <num name="AbilityInfo_2" value="0x00000002" />
+        <num name="AbilityInfo_3" value="0x0000020A" />
+        <num name="AbilityInfo_4" value="0x00000000" />
+        <!--Table 4-->
+        <writeCMD name="ConvertParams_1" />
+        <writeCMD name="ConvertParams_2">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x0000865C" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <writeCMD name="ConvertParams_3" />
+        <writeCMD name="ConvertParams_4" />
+        <!--Table 5-->
+        <num name="NodeConvertIndex" value="0x02" />
+    </kirbyHat>
+    <kirbyHat fighterID="0x08" name="LUIGI">
+        <!--Table 1-->
+        <num name="TopStatusKind" value="0x0000017B" />
+        <!--Table 2-->
+        <writeCMD name="AbilityProcesses">
+            <num name="TargetModuleID" value="sora_melee" />
+            <num name="TargetOffset" value="0x00087998" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <!--Table 3-->
+        <writeCMD name="AbilityInfo_1">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x000079E0" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <num name="AbilityInfo_2" value="0x00000001" />
+        <num name="AbilityInfo_3" value="0x00000290" />
+        <num name="AbilityInfo_4" value="0x00000000" />
+        <!--Table 4-->
+        <writeCMD name="ConvertParams_1" />
+        <writeCMD name="ConvertParams_2" />
+        <writeCMD name="ConvertParams_3" />
+        <writeCMD name="ConvertParams_4" />
+        <!--Table 5-->
+        <num name="NodeConvertIndex" value="0x02" />
+    </kirbyHat>
+    <kirbyHat fighterID="0x09" name="CAPTAIN">
+        <!--Table 1-->
+        <num name="TopStatusKind" value="0x00000133" />
+        <!--Table 2-->
+        <writeCMD name="AbilityProcesses">
+            <num name="TargetModuleID" value="sora_melee" />
+            <num name="TargetOffset" value="0x0007BA98" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <!--Table 3-->
+        <writeCMD name="AbilityInfo_1" />
+        <num name="AbilityInfo_2" value="0x00000000" />
+        <num name="AbilityInfo_3" value="0x00000206" />
+        <num name="AbilityInfo_4" value="0x00000000" />
+        <!--Table 4-->
+        <writeCMD name="ConvertParams_1" />
+        <writeCMD name="ConvertParams_2">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x0000868C" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <writeCMD name="ConvertParams_3" />
+        <writeCMD name="ConvertParams_4" />
+        <!--Table 5-->
+        <num name="NodeConvertIndex" value="0x02" />
+    </kirbyHat>
+    <kirbyHat fighterID="0x0A" name="NESS">
+        <!--Table 1-->
+        <num name="TopStatusKind" value="0x00000173" />
+        <!--Table 2-->
+        <writeCMD name="AbilityProcesses">
+            <num name="TargetModuleID" value="sora_melee" />
+            <num name="TargetOffset" value="0x00088050" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <!--Table 3-->
+        <writeCMD name="AbilityInfo_1">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x000079D4" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <num name="AbilityInfo_2" value="0x00000001" />
+        <num name="AbilityInfo_3" value="0x0000027E" />
+        <num name="AbilityInfo_4" value="0x00000000" />
+        <!--Table 4-->
+        <writeCMD name="ConvertParams_1">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x0000814C" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <writeCMD name="ConvertParams_2">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x00008174" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <writeCMD name="ConvertParams_3" />
+        <writeCMD name="ConvertParams_4" />
+        <!--Table 5-->
+        <num name="NodeConvertIndex" value="0x02" />
+    </kirbyHat>
+    <kirbyHat fighterID="0x0B" name="KOOPA">
+        <!--Table 1-->
+        <num name="TopStatusKind" value="0x000001B5" />
+        <!--Table 2-->
+        <writeCMD name="AbilityProcesses">
+            <num name="TargetModuleID" value="sora_melee" />
+            <num name="TargetOffset" value="0x00088A00" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <!--Table 3-->
+        <writeCMD name="AbilityInfo_1">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x00007A70" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <num name="AbilityInfo_2" value="0x00000001" />
+        <num name="AbilityInfo_3" value="0x000002FE" />
+        <num name="AbilityInfo_4" value="0x00000000" />
+        <!--Table 4-->
+        <writeCMD name="ConvertParams_1">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x000088BC" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <writeCMD name="ConvertParams_2">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x00008814" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <writeCMD name="ConvertParams_3" />
+        <writeCMD name="ConvertParams_4" />
+        <!--Table 5-->
+        <num name="NodeConvertIndex" value="0x02" />
+    </kirbyHat>
+    <kirbyHat fighterID="0x0C" name="PEACH">
+        <!--Table 1-->
+        <num name="TopStatusKind" value="0x00000156" />
+        <!--Table 2-->
+        <writeCMD name="AbilityProcesses">
+            <num name="TargetModuleID" value="sora_melee" />
+            <num name="TargetOffset" value="0x000891F0" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <!--Table 3-->
+        <writeCMD name="AbilityInfo_1">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x00007908" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <num name="AbilityInfo_2" value="0x00000001" />
+        <num name="AbilityInfo_3" value="0x00000253" />
+        <num name="AbilityInfo_4" value="0x00000000" />
+        <!--Table 4-->
+        <writeCMD name="ConvertParams_1">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x00007F0C" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <writeCMD name="ConvertParams_2">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x00007ED4" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <writeCMD name="ConvertParams_3">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x00007F24" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <writeCMD name="ConvertParams_4" />
+        <!--Table 5-->
+        <num name="NodeConvertIndex" value="0x02" />
+    </kirbyHat>
+    <kirbyHat fighterID="0x0D" name="ZELDA">
+        <!--Table 1-->
+        <num name="TopStatusKind" value="0x0000016A" />
+        <!--Table 2-->
+        <writeCMD name="AbilityProcesses">
+            <num name="TargetModuleID" value="sora_melee" />
+            <num name="TargetOffset" value="0x0007BA98" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <!--Table 3-->
+        <writeCMD name="AbilityInfo_1" />
+        <num name="AbilityInfo_2" value="0x00000000" />
+        <num name="AbilityInfo_3" value="0x0000026C" />
+        <num name="AbilityInfo_4" value="0x00000000" />
+        <!--Table 4-->
+        <writeCMD name="ConvertParams_1" />
+        <writeCMD name="ConvertParams_2">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x00008074" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <writeCMD name="ConvertParams_3" />
+        <writeCMD name="ConvertParams_4" />
+        <!--Table 5-->
+        <num name="NodeConvertIndex" value="0x02" />
+    </kirbyHat>
+    <kirbyHat fighterID="0x0E" name="SHEIK">
+        <!--Table 1-->
+        <num name="TopStatusKind" value="0x0000016B" />
+        <!--Table 2-->
+        <writeCMD name="AbilityProcesses">
+            <num name="TargetModuleID" value="sora_melee" />
+            <num name="TargetOffset" value="0x0008BB30" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <!--Table 3-->
+        <writeCMD name="AbilityInfo_1">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x000079B0" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <num name="AbilityInfo_2" value="0x00000002" />
+        <num name="AbilityInfo_3" value="0x0000026E" />
+        <num name="AbilityInfo_4" value="0x00000000" />
+        <!--Table 4-->
+        <writeCMD name="ConvertParams_1">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x0000809C" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <writeCMD name="ConvertParams_2">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x000080C4" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <writeCMD name="ConvertParams_3" />
+        <writeCMD name="ConvertParams_4" />
+        <!--Table 5-->
+        <num name="NodeConvertIndex" value="0x02" />
+    </kirbyHat>
+    <kirbyHat fighterID="0x0F" name="POPO">
+        <!--Table 1-->
+        <num name="TopStatusKind" value="0x00000158" />
+        <!--Table 2-->
+        <writeCMD name="AbilityProcesses">
+            <num name="TargetModuleID" value="sora_melee" />
+            <num name="TargetOffset" value="0x0008CC58" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <!--Table 3-->
+        <writeCMD name="AbilityInfo_1">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x0000792C" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <num name="AbilityInfo_2" value="0x00000002" />
+        <num name="AbilityInfo_3" value="0x00000257" />
+        <num name="AbilityInfo_4" value="0x00000000" />
+        <!--Table 4-->
+        <writeCMD name="ConvertParams_1" />
+        <writeCMD name="ConvertParams_2">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x00007F34" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <writeCMD name="ConvertParams_3" />
+        <writeCMD name="ConvertParams_4" />
+        <!--Table 5-->
+        <num name="NodeConvertIndex" value="0x02" />
+    </kirbyHat>
+    <kirbyHat fighterID="0x10" name="NANA">
+        <!--Table 1-->
+        <num name="TopStatusKind" value="0xFFFFFFFF" />
+        <!--Table 2-->
+        <writeCMD name="AbilityProcesses">
+            <num name="TargetModuleID" value="sora_melee" />
+            <num name="TargetOffset" value="0x0007BA98" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <!--Table 3-->
+        <writeCMD name="AbilityInfo_1">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x0000792C" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <num name="AbilityInfo_2" value="0x00000002" />
+        <num name="AbilityInfo_3" value="0x00000257" />
+        <num name="AbilityInfo_4" value="0x00000000" />
+        <!--Table 4-->
+        <writeCMD name="ConvertParams_1" />
+        <writeCMD name="ConvertParams_2" />
+        <writeCMD name="ConvertParams_3" />
+        <writeCMD name="ConvertParams_4" />
+        <!--Table 5-->
+        <num name="NodeConvertIndex" value="0x02" />
+    </kirbyHat>
+    <kirbyHat fighterID="0x11" name="MARTH">
+        <!--Table 1-->
+        <num name="TopStatusKind" value="0x00000180" />
+        <!--Table 2-->
+        <writeCMD name="AbilityProcesses">
+            <num name="TargetModuleID" value="sora_melee" />
+            <num name="TargetOffset" value="0x0008D758" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <!--Table 3-->
+        <writeCMD name="AbilityInfo_1">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x00007AE8" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <num name="AbilityInfo_2" value="0x00000001" />
+        <num name="AbilityInfo_3" value="0x0000029A" />
+        <num name="AbilityInfo_4" value="0x00000000" />
+        <!--Table 4-->
+        <writeCMD name="ConvertParams_1">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x00008244" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <writeCMD name="ConvertParams_2">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x00008214" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <writeCMD name="ConvertParams_3" />
+        <writeCMD name="ConvertParams_4" />
+        <!--Table 5-->
+        <num name="NodeConvertIndex" value="0x02" />
+    </kirbyHat>
+    <kirbyHat fighterID="0x12" name="GAMEWATCH">
+        <!--Table 1-->
+        <num name="TopStatusKind" value="0x000001BB" />
+        <!--Table 2-->
+        <writeCMD name="AbilityProcesses">
+            <num name="TargetModuleID" value="sora_melee" />
+            <num name="TargetOffset" value="0x0008DAC0" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <!--Table 3-->
+        <writeCMD name="AbilityInfo_1">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x00007A94" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <num name="AbilityInfo_2" value="0x00000002" />
+        <num name="AbilityInfo_3" value="0x00000314" />
+        <num name="AbilityInfo_4" value="0x01000000" />
+        <!--Table 4-->
+        <writeCMD name="ConvertParams_1" />
+        <writeCMD name="ConvertParams_2">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x00008604" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <writeCMD name="ConvertParams_3" />
+        <writeCMD name="ConvertParams_4" />
+        <!--Table 5-->
+        <num name="NodeConvertIndex" value="0x01" />
+    </kirbyHat>
+    <kirbyHat fighterID="0x13" name="FALCO">
+        <!--Table 1-->
+        <num name="TopStatusKind" value="0x00000142" />
+        <!--Table 2-->
+        <writeCMD name="AbilityProcesses">
+            <num name="TargetModuleID" value="sora_melee" />
+            <num name="TargetOffset" value="0x0008E500" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <!--Table 3-->
+        <writeCMD name="AbilityInfo_1">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x00007950" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <num name="AbilityInfo_2" value="0x00000002" />
+        <num name="AbilityInfo_3" value="0x0000021F" />
+        <num name="AbilityInfo_4" value="0x01000000" />
+        <!--Table 4-->
+        <writeCMD name="ConvertParams_1">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x00007CFC" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <writeCMD name="ConvertParams_2">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x00007CBC" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <writeCMD name="ConvertParams_3" />
+        <writeCMD name="ConvertParams_4" />
+        <!--Table 5-->
+        <num name="NodeConvertIndex" value="0x02" />
+    </kirbyHat>
+    <kirbyHat fighterID="0x14" name="GANON">
+        <!--Table 1-->
+        <num name="TopStatusKind" value="0x0000016A" />
+        <!--Table 2-->
+        <writeCMD name="AbilityProcesses">
+            <num name="TargetModuleID" value="sora_melee" />
+            <num name="TargetOffset" value="0x0007BA98" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <!--Table 3-->
+        <writeCMD name="AbilityInfo_1" />
+        <num name="AbilityInfo_2" value="0x00000000" />
+        <num name="AbilityInfo_3" value="0x0000026C" />
+        <num name="AbilityInfo_4" value="0x00000000" />
+        <!--Table 4-->
+        <writeCMD name="ConvertParams_1" />
+        <writeCMD name="ConvertParams_2">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x00008074" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <writeCMD name="ConvertParams_3" />
+        <writeCMD name="ConvertParams_4" />
+        <!--Table 5-->
+        <num name="NodeConvertIndex" value="0x02" />
+    </kirbyHat>
+    <kirbyHat fighterID="0x15" name="WARIO">
+        <!--Table 1-->
+        <num name="TopStatusKind" value="0x0000014B" />
+        <!--Table 2-->
+        <writeCMD name="AbilityProcesses">
+            <num name="TargetModuleID" value="sora_melee" />
+            <num name="TargetOffset" value="0x0008F260" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <!--Table 3-->
+        <writeCMD name="AbilityInfo_1" />
+        <num name="AbilityInfo_2" value="0x00000000" />
+        <num name="AbilityInfo_3" value="0x0000023D" />
+        <num name="AbilityInfo_4" value="0x00000000" />
+        <!--Table 4-->
+        <writeCMD name="ConvertParams_1">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x00008924" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <writeCMD name="ConvertParams_2">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x000088CC" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <writeCMD name="ConvertParams_3" />
+        <writeCMD name="ConvertParams_4" />
+        <!--Table 5-->
+        <num name="NodeConvertIndex" value="0x02" />
+    </kirbyHat>
+    <kirbyHat fighterID="0x16" name="METAKNIGHT">
+        <!--Table 1-->
+        <num name="TopStatusKind" value="0x00000136" />
+        <!--Table 2-->
+        <writeCMD name="AbilityProcesses">
+            <num name="TargetModuleID" value="sora_melee" />
+            <num name="TargetOffset" value="0x0008F668" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <!--Table 3-->
+        <writeCMD name="AbilityInfo_1">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x00007AD0" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <num name="AbilityInfo_2" value="0x00000001" />
+        <num name="AbilityInfo_3" value="0x0000020C" />
+        <num name="AbilityInfo_4" value="0x00000000" />
+        <!--Table 4-->
+        <writeCMD name="ConvertParams_1" />
+        <writeCMD name="ConvertParams_2">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x00007AF4" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <writeCMD name="ConvertParams_3" />
+        <writeCMD name="ConvertParams_4" />
+        <!--Table 5-->
+        <num name="NodeConvertIndex" value="0x02" />
+    </kirbyHat>
+    <kirbyHat fighterID="0x17" name="PIT">
+        <!--Table 1-->
+        <num name="TopStatusKind" value="0x000001B6" />
+        <!--Table 2-->
+        <writeCMD name="AbilityProcesses">
+            <num name="TargetModuleID" value="sora_melee" />
+            <num name="TargetOffset" value="0x0008F9B8" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <!--Table 3-->
+        <writeCMD name="AbilityInfo_1">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x00007A7C" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <num name="AbilityInfo_2" value="0x00000002" />
+        <num name="AbilityInfo_3" value="0x00000304" />
+        <num name="AbilityInfo_4" value="0x00000000" />
+        <!--Table 4-->
+        <writeCMD name="ConvertParams_1" />
+        <writeCMD name="ConvertParams_2">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x00008634" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <writeCMD name="ConvertParams_3" />
+        <writeCMD name="ConvertParams_4" />
+        <!--Table 5-->
+        <num name="NodeConvertIndex" value="0x02" />
+    </kirbyHat>
+    <kirbyHat fighterID="0x18" name="SZEROSUIT">
+        <!--Table 1-->
+        <num name="TopStatusKind" value="0x000001BC" />
+        <!--Table 2-->
+        <writeCMD name="AbilityProcesses">
+            <num name="TargetModuleID" value="sora_melee" />
+            <num name="TargetOffset" value="0x000818A0" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <!--Table 3-->
+        <writeCMD name="AbilityInfo_1">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x00007AAC" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <num name="AbilityInfo_2" value="0x00000002" />
+        <num name="AbilityInfo_3" value="0x00000316" />
+        <num name="AbilityInfo_4" value="0x00000000" />
+        <!--Table 4-->
+        <writeCMD name="ConvertParams_1" />
+        <writeCMD name="ConvertParams_2">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x0000861C" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <writeCMD name="ConvertParams_3" />
+        <writeCMD name="ConvertParams_4" />
+        <!--Table 5-->
+        <num name="NodeConvertIndex" value="0x02" />
+    </kirbyHat>
+    <kirbyHat fighterID="0x19" name="PIKMIN">
+        <!--Table 1-->
+        <num name="TopStatusKind" value="0x000001A5" />
+        <!--Table 2-->
+        <writeCMD name="AbilityProcesses">
+            <num name="TargetModuleID" value="sora_melee" />
+            <num name="TargetOffset" value="0x00090690" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <!--Table 3-->
+        <writeCMD name="AbilityInfo_1">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x00007944" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <num name="AbilityInfo_2" value="0x00000001" />
+        <num name="AbilityInfo_3" value="0x000002DE" />
+        <num name="AbilityInfo_4" value="0x01000000" />
+        <!--Table 4-->
+        <writeCMD name="ConvertParams_1" />
+        <writeCMD name="ConvertParams_2" />
+        <writeCMD name="ConvertParams_3" />
+        <writeCMD name="ConvertParams_4" />
+        <!--Table 5-->
+        <num name="NodeConvertIndex" value="0x03" />
+    </kirbyHat>
+    <kirbyHat fighterID="0x1A" name="LUCAS">
+        <!--Table 1-->
+        <num name="TopStatusKind" value="0x0000016F" />
+        <!--Table 2-->
+        <writeCMD name="AbilityProcesses">
+            <num name="TargetModuleID" value="sora_melee" />
+            <num name="TargetOffset" value="0x00090878" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <!--Table 3-->
+        <writeCMD name="AbilityInfo_1">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x000079C8" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <num name="AbilityInfo_2" value="0x00000001" />
+        <num name="AbilityInfo_3" value="0x00000276" />
+        <num name="AbilityInfo_4" value="0x00000000" />
+        <!--Table 4-->
+        <writeCMD name="ConvertParams_1">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x000080F4" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <writeCMD name="ConvertParams_2">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x0000811C" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <writeCMD name="ConvertParams_3" />
+        <writeCMD name="ConvertParams_4" />
+        <!--Table 5-->
+        <num name="NodeConvertIndex" value="0x02" />
+    </kirbyHat>
+    <kirbyHat fighterID="0x1B" name="DIDDY">
+        <!--Table 1-->
+        <num name="TopStatusKind" value="0x0000018C" />
+        <!--Table 2-->
+        <writeCMD name="AbilityProcesses">
+            <num name="TargetModuleID" value="sora_melee" />
+            <num name="TargetOffset" value="0x00091220" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <!--Table 3-->
+        <writeCMD name="AbilityInfo_1">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x000079EC" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <num name="AbilityInfo_2" value="0x00000001" />
+        <num name="AbilityInfo_3" value="0x000002B5" />
+        <num name="AbilityInfo_4" value="0x00000000" />
+        <!--Table 4-->
+        <writeCMD name="ConvertParams_1">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x00008444" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <writeCMD name="ConvertParams_2">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x000083EC" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <writeCMD name="ConvertParams_3" />
+        <writeCMD name="ConvertParams_4" />
+        <!--Table 5-->
+        <num name="NodeConvertIndex" value="0x02" />
+    </kirbyHat>
+    <kirbyHat fighterID="0x1C" name="POKETRAINER">
+        <!--Table 1-->
+        <num name="TopStatusKind" value="0xFFFFFFFF" />
+        <!--Table 2-->
+        <writeCMD name="AbilityProcesses">
+            <num name="TargetModuleID" value="sora_melee" />
+            <num name="TargetOffset" value="0x0007BA98" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <!--Table 3-->
+        <writeCMD name="AbilityInfo_1" />
+        <num name="AbilityInfo_2" value="0x00000000" />
+        <num name="AbilityInfo_3" value="0x00000330" />
+        <num name="AbilityInfo_4" value="0x00000000" />
+        <!--Table 4-->
+        <writeCMD name="ConvertParams_1" />
+        <writeCMD name="ConvertParams_2" />
+        <writeCMD name="ConvertParams_3" />
+        <writeCMD name="ConvertParams_4" />
+        <!--Table 5-->
+        <num name="NodeConvertIndex" value="0x02" />
+    </kirbyHat>
+    <kirbyHat fighterID="0x1D" name="POKELIZARDON">
+        <!--Table 1-->
+        <num name="TopStatusKind" value="0x00000144" />
+        <!--Table 2-->
+        <writeCMD name="AbilityProcesses">
+            <num name="TargetModuleID" value="sora_melee" />
+            <num name="TargetOffset" value="0x00092100" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <!--Table 3-->
+        <writeCMD name="AbilityInfo_1">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x0000798C" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <num name="AbilityInfo_2" value="0x00000001" />
+        <num name="AbilityInfo_3" value="0x00000227" />
+        <num name="AbilityInfo_4" value="0x00000000" />
+        <!--Table 4-->
+        <writeCMD name="ConvertParams_1">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x00007E04" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <writeCMD name="ConvertParams_2">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x00007D5C" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <writeCMD name="ConvertParams_3" />
+        <writeCMD name="ConvertParams_4" />
+        <!--Table 5-->
+        <num name="NodeConvertIndex" value="0x02" />
+    </kirbyHat>
+    <kirbyHat fighterID="0x1E" name="POKEZENIGAME">
+        <!--Table 1-->
+        <num name="TopStatusKind" value="0x00000148" />
+        <!--Table 2-->
+        <writeCMD name="AbilityProcesses">
+            <num name="TargetModuleID" value="sora_melee" />
+            <num name="TargetOffset" value="0x00093170" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <!--Table 3-->
+        <writeCMD name="AbilityInfo_1">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x000079A4" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <num name="AbilityInfo_2" value="0x00000001" />
+        <num name="AbilityInfo_3" value="0x00000233" />
+        <num name="AbilityInfo_4" value="0x00000000" />
+        <!--Table 4-->
+        <writeCMD name="ConvertParams_1">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x00007EB4" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <writeCMD name="ConvertParams_2">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x00007E64" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <writeCMD name="ConvertParams_3" />
+        <writeCMD name="ConvertParams_4" />
+        <!--Table 5-->
+        <num name="NodeConvertIndex" value="0x02" />
+    </kirbyHat>
+    <kirbyHat fighterID="0x1F" name="POKEFUSHIGISOU">
+        <!--Table 1-->
+        <num name="TopStatusKind" value="0x00000145" />
+        <!--Table 2-->
+        <writeCMD name="AbilityProcesses">
+            <num name="TargetModuleID" value="sora_melee" />
+            <num name="TargetOffset" value="0x00092920" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <!--Table 3-->
+        <writeCMD name="AbilityInfo_1">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x00007998" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <num name="AbilityInfo_2" value="0x00000001" />
+        <num name="AbilityInfo_3" value="0x0000022D" />
+        <num name="AbilityInfo_4" value="0x00000000" />
+        <!--Table 4-->
+        <writeCMD name="ConvertParams_1">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x00007E44" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <writeCMD name="ConvertParams_2">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x00007E14" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <writeCMD name="ConvertParams_3" />
+        <writeCMD name="ConvertParams_4" />
+        <!--Table 5-->
+        <num name="NodeConvertIndex" value="0x02" />
+    </kirbyHat>
+    <kirbyHat fighterID="0x20" name="DEDEDE">
+        <!--Table 1-->
+        <num name="TopStatusKind" value="0x00000192" />
+        <!--Table 2-->
+        <writeCMD name="AbilityProcesses">
+            <num name="TargetModuleID" value="sora_melee" />
+            <num name="TargetOffset" value="0x0009AC70" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <!--Table 3-->
+        <writeCMD name="AbilityInfo_1">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x00007A04" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <num name="AbilityInfo_2" value="0x00000001" />
+        <num name="AbilityInfo_3" value="0x000002C1" />
+        <num name="AbilityInfo_4" value="0x00000000" />
+        <!--Table 4-->
+        <writeCMD name="ConvertParams_1">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x0000856C" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <writeCMD name="ConvertParams_2">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x00008504" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <writeCMD name="ConvertParams_3" />
+        <writeCMD name="ConvertParams_4" />
+        <!--Table 5-->
+        <num name="NodeConvertIndex" value="0x02" />
+    </kirbyHat>
+    <kirbyHat fighterID="0x21" name="LUCARIO">
+        <!--Table 1-->
+        <num name="TopStatusKind" value="0x000001AA" />
+        <!--Table 2-->
+        <writeCMD name="AbilityProcesses">
+            <num name="TargetModuleID" value="sora_melee" />
+            <num name="TargetOffset" value="0x0009B790" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <!--Table 3-->
+        <writeCMD name="AbilityInfo_1">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x00007A58" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <num name="AbilityInfo_2" value="0x00000001" />
+        <num name="AbilityInfo_3" value="0x000002F0" />
+        <num name="AbilityInfo_4" value="0x00000000" />
+        <!--Table 4-->
+        <writeCMD name="ConvertParams_1">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x00008784" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <writeCMD name="ConvertParams_2">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x0000873C" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <writeCMD name="ConvertParams_3" />
+        <writeCMD name="ConvertParams_4" />
+        <!--Table 5-->
+        <num name="NodeConvertIndex" value="0x02" />
+    </kirbyHat>
+    <kirbyHat fighterID="0x22" name="IKE">
+        <!--Table 1-->
+        <num name="TopStatusKind" value="0x0000017C" />
+        <!--Table 2-->
+        <writeCMD name="AbilityProcesses">
+            <num name="TargetModuleID" value="sora_melee" />
+            <num name="TargetOffset" value="0x0009C660" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <!--Table 3-->
+        <writeCMD name="AbilityInfo_1">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x00007ADC" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <num name="AbilityInfo_2" value="0x00000001" />
+        <num name="AbilityInfo_3" value="0x00000292" />
+        <num name="AbilityInfo_4" value="0x00000000" />
+        <!--Table 4-->
+        <writeCMD name="ConvertParams_1">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x00008204" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <writeCMD name="ConvertParams_2">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x000081CC" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <writeCMD name="ConvertParams_3" />
+        <writeCMD name="ConvertParams_4" />
+        <!--Table 5-->
+        <num name="NodeConvertIndex" value="0x02" />
+    </kirbyHat>
+    <kirbyHat fighterID="0x23" name="ROBOT">
+        <!--Table 1-->
+        <num name="TopStatusKind" value="0x00000191" />
+        <!--Table 2-->
+        <writeCMD name="AbilityProcesses">
+            <num name="TargetModuleID" value="sora_melee" />
+            <num name="TargetOffset" value="0x0009CA60" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <!--Table 3-->
+        <writeCMD name="AbilityInfo_1">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x000079F8" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <num name="AbilityInfo_2" value="0x00000001" />
+        <num name="AbilityInfo_3" value="0x000002BF" />
+        <num name="AbilityInfo_4" value="0x00000000" />
+        <!--Table 4-->
+        <writeCMD name="ConvertParams_1">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x000084F4" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <writeCMD name="ConvertParams_2">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x0000846C" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <writeCMD name="ConvertParams_3" />
+        <writeCMD name="ConvertParams_4" />
+        <!--Table 5-->
+        <num name="NodeConvertIndex" value="0x02" />
+    </kirbyHat>
+    <kirbyHat fighterID="0x25" name="PURIN">
+        <!--Table 1-->
+        <num name="TopStatusKind" value="0x00000184" />
+        <!--Table 2-->
+        <writeCMD name="AbilityProcesses">
+            <num name="TargetModuleID" value="sora_melee" />
+            <num name="TargetOffset" value="0x000A1F98" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <!--Table 3-->
+        <writeCMD name="AbilityInfo_1" />
+        <num name="AbilityInfo_2" value="0x00000000" />
+        <num name="AbilityInfo_3" value="0x000002A2" />
+        <num name="AbilityInfo_4" value="0x01000000" />
+        <!--Table 4-->
+        <writeCMD name="ConvertParams_1">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x000083AC" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <writeCMD name="ConvertParams_2">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x00008254" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <writeCMD name="ConvertParams_3" />
+        <writeCMD name="ConvertParams_4" />
+        <!--Table 5-->
+        <num name="NodeConvertIndex" value="0x04" />
+    </kirbyHat>
+    <kirbyHat fighterID="0x26" name="MEWTWO">
+        <!--Table 1-->
+        <num name="TopStatusKind" value="0x000001AA" />
+        <!--Table 2-->
+        <writeCMD name="AbilityProcesses">
+            <num name="TargetModuleID" value="sora_melee" />
+            <num name="TargetOffset" value="0x0009B790" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <!--Table 3-->
+        <writeCMD name="AbilityInfo_1">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x00007A58" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <num name="AbilityInfo_2" value="0x00000001" />
+        <num name="AbilityInfo_3" value="0x000002F0" />
+        <num name="AbilityInfo_4" value="0x00000000" />
+        <!--Table 4-->
+        <writeCMD name="ConvertParams_1">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x00008784" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <writeCMD name="ConvertParams_2">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x0000873C" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <writeCMD name="ConvertParams_3" />
+        <writeCMD name="ConvertParams_4" />
+        <!--Table 5-->
+        <num name="NodeConvertIndex" value="0x02" />
+    </kirbyHat>
+    <kirbyHat fighterID="0x27" name="ROY">
+        <!--Table 1-->
+        <num name="TopStatusKind" value="0x00000180" />
+        <!--Table 2-->
+        <writeCMD name="AbilityProcesses">
+            <num name="TargetModuleID" value="sora_melee" />
+            <num name="TargetOffset" value="0x0008D758" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <!--Table 3-->
+        <writeCMD name="AbilityInfo_1">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x00007AE8" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <num name="AbilityInfo_2" value="0x00000001" />
+        <num name="AbilityInfo_3" value="0x0000029A" />
+        <num name="AbilityInfo_4" value="0x00000000" />
+        <!--Table 4-->
+        <writeCMD name="ConvertParams_1">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x00008244" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <writeCMD name="ConvertParams_2">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x00008214" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <writeCMD name="ConvertParams_3" />
+        <writeCMD name="ConvertParams_4" />
+        <!--Table 5-->
+        <num name="NodeConvertIndex" value="0x02" />
+    </kirbyHat>
+    <kirbyHat fighterID="0x28" name="WALUIGI">
+        <!--Table 1-->
+        <num name="TopStatusKind" value="0x000001B6" />
+        <!--Table 2-->
+        <writeCMD name="AbilityProcesses">
+            <num name="TargetModuleID" value="sora_melee" />
+            <num name="TargetOffset" value="0x0008F9B8" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <!--Table 3-->
+        <writeCMD name="AbilityInfo_1">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x00007A7C" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <num name="AbilityInfo_2" value="0x00000002" />
+        <num name="AbilityInfo_3" value="0x00000304" />
+        <num name="AbilityInfo_4" value="0x00000000" />
+        <!--Table 4-->
+        <writeCMD name="ConvertParams_1" />
+        <writeCMD name="ConvertParams_2">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x00008634" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <writeCMD name="ConvertParams_3" />
+        <writeCMD name="ConvertParams_4" />
+        <!--Table 5-->
+        <num name="NodeConvertIndex" value="0x02" />
+    </kirbyHat>
+    <kirbyHat fighterID="0x29" name="TOONLINK">
+        <!--Table 1-->
+        <num name="TopStatusKind" value="0x000001A9" />
+        <!--Table 2-->
+        <writeCMD name="AbilityProcesses">
+            <num name="TargetModuleID" value="sora_melee" />
+            <num name="TargetOffset" value="0x0009D440" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <!--Table 3-->
+        <writeCMD name="AbilityInfo_1">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x00007A40" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <num name="AbilityInfo_2" value="0x00000002" />
+        <num name="AbilityInfo_3" value="0x000002EA" />
+        <num name="AbilityInfo_4" value="0x00000000" />
+        <!--Table 4-->
+        <writeCMD name="ConvertParams_1" />
+        <writeCMD name="ConvertParams_2">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x00008714" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <writeCMD name="ConvertParams_3" />
+        <writeCMD name="ConvertParams_4" />
+        <!--Table 5-->
+        <num name="NodeConvertIndex" value="0x02" />
+    </kirbyHat>
+    <kirbyHat fighterID="0x2A" name="RIDLEY">
+        <!--Table 1-->
+        <num name="TopStatusKind" value="0x000001AA" />
+        <!--Table 2-->
+        <writeCMD name="AbilityProcesses">
+            <num name="TargetModuleID" value="sora_melee" />
+            <num name="TargetOffset" value="0x0009B790" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <!--Table 3-->
+        <writeCMD name="AbilityInfo_1">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x00007A58" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <num name="AbilityInfo_2" value="0x00000001" />
+        <num name="AbilityInfo_3" value="0x000002F0" />
+        <num name="AbilityInfo_4" value="0x00000000" />
+        <!--Table 4-->
+        <writeCMD name="ConvertParams_1">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x00008784" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <writeCMD name="ConvertParams_2">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x0000873C" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <writeCMD name="ConvertParams_3" />
+        <writeCMD name="ConvertParams_4" />
+        <!--Table 5-->
+        <num name="NodeConvertIndex" value="0x02" />
+    </kirbyHat>
+    <kirbyHat fighterID="0x2B" name="ISAAC">
+        <!--Table 1-->
+        <num name="TopStatusKind" value="0xFFFFFFFF" />
+        <!--Table 2-->
+        <writeCMD name="AbilityProcesses">
+            <num name="TargetModuleID" value="sora_melee" />
+            <num name="TargetOffset" value="0x0007BA98" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <!--Table 3-->
+        <writeCMD name="AbilityInfo_1" />
+        <num name="AbilityInfo_2" value="0x00000000" />
+        <num name="AbilityInfo_3" value="0x00000330" />
+        <num name="AbilityInfo_4" value="0x00000000" />
+        <!--Table 4-->
+        <writeCMD name="ConvertParams_1" />
+        <writeCMD name="ConvertParams_2" />
+        <writeCMD name="ConvertParams_3" />
+        <writeCMD name="ConvertParams_4" />
+        <!--Table 5-->
+        <num name="NodeConvertIndex" value="0x02" />
+    </kirbyHat>
+    <kirbyHat fighterID="0x2C" name="WOLF">
+        <!--Table 1-->
+        <num name="TopStatusKind" value="0x00000143" />
+        <!--Table 2-->
+        <writeCMD name="AbilityProcesses">
+            <num name="TargetModuleID" value="sora_melee" />
+            <num name="TargetOffset" value="0x000A30F8" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <!--Table 3-->
+        <writeCMD name="AbilityInfo_1">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x00007968" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <num name="AbilityInfo_2" value="0x00000002" />
+        <num name="AbilityInfo_3" value="0x00000225" />
+        <num name="AbilityInfo_4" value="0x00000000" />
+        <!--Table 4-->
+        <writeCMD name="ConvertParams_1">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x00007D4C" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <writeCMD name="ConvertParams_2">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x00007D0C" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <writeCMD name="ConvertParams_3" />
+        <writeCMD name="ConvertParams_4" />
+        <!--Table 5-->
+        <num name="NodeConvertIndex" value="0x02" />
+    </kirbyHat>
+    <kirbyHat fighterID="0x2D" name="KNUCKLES">
+        <!--Table 1-->
+        <num name="TopStatusKind" value="0x000001A6" />
+        <!--Table 2-->
+        <writeCMD name="AbilityProcesses">
+            <num name="TargetModuleID" value="sora_melee" />
+            <num name="TargetOffset" value="0x000A1ED8" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <!--Table 3-->
+        <writeCMD name="AbilityInfo_1">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x000078FC" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <num name="AbilityInfo_2" value="0x00000001" />
+        <num name="AbilityInfo_3" value="0x0000031D" />
+        <num name="AbilityInfo_4" value="0x00000000" />
+        <!--Table 4-->
+        <writeCMD name="ConvertParams_1" />
+        <writeCMD name="ConvertParams_2" />
+        <writeCMD name="ConvertParams_3" />
+        <writeCMD name="ConvertParams_4" />
+        <!--Table 5-->
+        <num name="NodeConvertIndex" value="0x02" />
+    </kirbyHat>
+    <kirbyHat fighterID="0x2E" name="SNAKE">
+        <!--Table 1-->
+        <num name="TopStatusKind" value="0x0000015C" />
+        <!--Table 2-->
+        <writeCMD name="AbilityProcesses">
+            <num name="TargetModuleID" value="sora_melee" />
+            <num name="TargetOffset" value="0x000A1E60" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <!--Table 3-->
+        <writeCMD name="AbilityInfo_1">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x00007AC4" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <num name="AbilityInfo_2" value="0x00000001" />
+        <num name="AbilityInfo_3" value="0x0000025F" />
+        <num name="AbilityInfo_4" value="0x00000000" />
+        <!--Table 4-->
+        <writeCMD name="ConvertParams_1">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x00007FAC" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <writeCMD name="ConvertParams_2">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x00007F5C" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <writeCMD name="ConvertParams_3" />
+        <writeCMD name="ConvertParams_4">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x0000801C" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <!--Table 5-->
+        <num name="NodeConvertIndex" value="0x05" />
+    </kirbyHat>
+    <kirbyHat fighterID="0x2F" name="SONIC">
+        <!--Table 1-->
+        <num name="TopStatusKind" value="0x00000139" />
+        <!--Table 2-->
+        <writeCMD name="AbilityProcesses">
+            <num name="TargetModuleID" value="sora_melee" />
+            <num name="TargetOffset" value="0x000A1ED8" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <!--Table 3-->
+        <writeCMD name="AbilityInfo_1">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x000078FC" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <num name="AbilityInfo_2" value="0x00000001" />
+        <num name="AbilityInfo_3" value="0x00000211" />
+        <num name="AbilityInfo_4" value="0x00000000" />
+        <!--Table 4-->
+        <writeCMD name="ConvertParams_1">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x00007C5C" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <writeCMD name="ConvertParams_2">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x00007B94" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <writeCMD name="ConvertParams_3" />
+        <writeCMD name="ConvertParams_4" />
+        <!--Table 5-->
+        <num name="NodeConvertIndex" value="0x02" />
+    </kirbyHat>
+    <kirbyHat fighterID="0x30" name="GKOOPA">
+        <!--Table 1-->
+        <num name="TopStatusKind" value="0xFFFFFFFF" />
+        <!--Table 2-->
+        <writeCMD name="AbilityProcesses">
+            <num name="TargetModuleID" value="sora_melee" />
+            <num name="TargetOffset" value="0x0007BA98" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <!--Table 3-->
+        <writeCMD name="AbilityInfo_1">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x00007A70" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <num name="AbilityInfo_2" value="0x00000001" />
+        <num name="AbilityInfo_3" value="0x000002FE" />
+        <num name="AbilityInfo_4" value="0x00000000" />
+        <!--Table 4-->
+        <writeCMD name="ConvertParams_1" />
+        <writeCMD name="ConvertParams_2" />
+        <writeCMD name="ConvertParams_3" />
+        <writeCMD name="ConvertParams_4" />
+        <!--Table 5-->
+        <num name="NodeConvertIndex" value="0x02" />
+    </kirbyHat>
+    <kirbyHat fighterID="0x31" name="WARIOMAN">
+        <!--Table 1-->
+        <num name="TopStatusKind" value="0x0000014B" />
+        <!--Table 2-->
+        <writeCMD name="AbilityProcesses">
+            <num name="TargetModuleID" value="sora_melee" />
+            <num name="TargetOffset" value="0x0008F260" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <!--Table 3-->
+        <writeCMD name="AbilityInfo_1" />
+        <num name="AbilityInfo_2" value="0x00000000" />
+        <num name="AbilityInfo_3" value="0x0000023D" />
+        <num name="AbilityInfo_4" value="0x00000000" />
+        <!--Table 4-->
+        <writeCMD name="ConvertParams_1">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x00008924" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <writeCMD name="ConvertParams_2">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x000088CC" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <writeCMD name="ConvertParams_3" />
+        <writeCMD name="ConvertParams_4" />
+        <!--Table 5-->
+        <num name="NodeConvertIndex" value="0x02" />
+    </kirbyHat>
+    <kirbyHat fighterID="0x32" name="RED_ALLOY">
+        <!--Table 1-->
+        <num name="TopStatusKind" value="0xFFFFFFFF" />
+        <!--Table 2-->
+        <writeCMD name="AbilityProcesses">
+            <num name="TargetModuleID" value="sora_melee" />
+            <num name="TargetOffset" value="0x0007BA98" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <!--Table 3-->
+        <writeCMD name="AbilityInfo_1" />
+        <num name="AbilityInfo_2" value="0x00000000" />
+        <num name="AbilityInfo_3" value="0x00000330" />
+        <num name="AbilityInfo_4" value="0x00000000" />
+        <!--Table 4-->
+        <writeCMD name="ConvertParams_1" />
+        <writeCMD name="ConvertParams_2" />
+        <writeCMD name="ConvertParams_3" />
+        <writeCMD name="ConvertParams_4" />
+        <!--Table 5-->
+        <num name="NodeConvertIndex" value="0x02" />
+    </kirbyHat>
+    <kirbyHat fighterID="0x33" name="BLUE_ALLOY">
+        <!--Table 1-->
+        <num name="TopStatusKind" value="0xFFFFFFFF" />
+        <!--Table 2-->
+        <writeCMD name="AbilityProcesses">
+            <num name="TargetModuleID" value="sora_melee" />
+            <num name="TargetOffset" value="0x0007BA98" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <!--Table 3-->
+        <writeCMD name="AbilityInfo_1" />
+        <num name="AbilityInfo_2" value="0x00000000" />
+        <num name="AbilityInfo_3" value="0x00000330" />
+        <num name="AbilityInfo_4" value="0x00000000" />
+        <!--Table 4-->
+        <writeCMD name="ConvertParams_1" />
+        <writeCMD name="ConvertParams_2" />
+        <writeCMD name="ConvertParams_3" />
+        <writeCMD name="ConvertParams_4" />
+        <!--Table 5-->
+        <num name="NodeConvertIndex" value="0x02" />
+    </kirbyHat>
+    <kirbyHat fighterID="0x34" name="YELLOW_ALLOY">
+        <!--Table 1-->
+        <num name="TopStatusKind" value="0xFFFFFFFF" />
+        <!--Table 2-->
+        <writeCMD name="AbilityProcesses">
+            <num name="TargetModuleID" value="sora_melee" />
+            <num name="TargetOffset" value="0x0007BA98" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <!--Table 3-->
+        <writeCMD name="AbilityInfo_1" />
+        <num name="AbilityInfo_2" value="0x00000000" />
+        <num name="AbilityInfo_3" value="0x00000330" />
+        <num name="AbilityInfo_4" value="0x00000000" />
+        <!--Table 4-->
+        <writeCMD name="ConvertParams_1" />
+        <writeCMD name="ConvertParams_2" />
+        <writeCMD name="ConvertParams_3" />
+        <writeCMD name="ConvertParams_4" />
+        <!--Table 5-->
+        <num name="NodeConvertIndex" value="0x02" />
+    </kirbyHat>
+    <kirbyHat fighterID="0x35" name="GREEN_ALLOY">
+        <!--Table 1-->
+        <num name="TopStatusKind" value="0xFFFFFFFF" />
+        <!--Table 2-->
+        <writeCMD name="AbilityProcesses">
+            <num name="TargetModuleID" value="sora_melee" />
+            <num name="TargetOffset" value="0x0007BA98" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <!--Table 3-->
+        <writeCMD name="AbilityInfo_1" />
+        <num name="AbilityInfo_2" value="0x00000000" />
+        <num name="AbilityInfo_3" value="0x00000330" />
+        <num name="AbilityInfo_4" value="0x00000000" />
+        <!--Table 4-->
+        <writeCMD name="ConvertParams_1" />
+        <writeCMD name="ConvertParams_2" />
+        <writeCMD name="ConvertParams_3" />
+        <writeCMD name="ConvertParams_4" />
+        <!--Table 5-->
+        <num name="NodeConvertIndex" value="0x02" />
+    </kirbyHat>
+    <kirbyHat fighterID="0x36" name="DRMARIO">
+        <!--Table 1-->
+        <num name="TopStatusKind" value="0x00000140" />
+        <!--Table 2-->
+        <writeCMD name="AbilityProcesses">
+            <num name="TargetModuleID" value="sora_melee" />
+            <num name="TargetOffset" value="0x0007BA98" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <!--Table 3-->
+        <writeCMD name="AbilityInfo_1">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x000078F0" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <num name="AbilityInfo_2" value="0x00000001" />
+        <num name="AbilityInfo_3" value="0x0000023B" />
+        <num name="AbilityInfo_4" value="0x00000000" />
+        <!--Table 4-->
+        <writeCMD name="ConvertParams_1" />
+        <writeCMD name="ConvertParams_2" />
+        <writeCMD name="ConvertParams_3" />
+        <writeCMD name="ConvertParams_4" />
+        <!--Table 5-->
+        <num name="NodeConvertIndex" value="0x02" />
+    </kirbyHat>
+    <kirbyHat fighterID="0x40" name="DARKSAMUS">
+        <!--Table 1-->
+        <num name="TopStatusKind" value="0x000001AE" />
+        <!--Table 2-->
+        <writeCMD name="AbilityProcesses">
+            <num name="TargetModuleID" value="sora_melee" />
+            <num name="TargetOffset" value="0x000806D8" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <!--Table 3-->
+        <writeCMD name="AbilityInfo_1">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x00007A64" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <num name="AbilityInfo_2" value="0x00000001" />
+        <num name="AbilityInfo_3" value="0x000002F8" />
+        <num name="AbilityInfo_4" value="0x00000000" />
+        <!--Table 4-->
+        <writeCMD name="ConvertParams_1">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x000087D4" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <writeCMD name="ConvertParams_2">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x000087AC" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <writeCMD name="ConvertParams_3" />
+        <writeCMD name="ConvertParams_4" />
+        <!--Table 5-->
+        <num name="NodeConvertIndex" value="0x02" />
+    </kirbyHat>
+    <kirbyHat fighterID="0x41" name="PICHU">
+        <!--Table 1-->
+        <num name="TopStatusKind" value="0x00000135" />
+        <!--Table 2-->
+        <writeCMD name="AbilityProcesses">
+            <num name="TargetModuleID" value="sora_melee" />
+            <num name="TargetOffset" value="0x00086CD8" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <!--Table 3-->
+        <writeCMD name="AbilityInfo_1">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x00007A10" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <num name="AbilityInfo_2" value="0x00000002" />
+        <num name="AbilityInfo_3" value="0x0000020A" />
+        <num name="AbilityInfo_4" value="0x00000000" />
+        <!--Table 4-->
+        <writeCMD name="ConvertParams_1" />
+        <writeCMD name="ConvertParams_2">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x0000865C" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <writeCMD name="ConvertParams_3" />
+        <writeCMD name="ConvertParams_4" />
+        <!--Table 5-->
+        <num name="NodeConvertIndex" value="0x02" />
+    </kirbyHat>
+    <kirbyHat fighterID="0x44" name="BIGBOSS">
+        <!--Table 1-->
+        <num name="TopStatusKind" value="0x0000015C" />
+        <!--Table 2-->
+        <writeCMD name="AbilityProcesses">
+            <num name="TargetModuleID" value="sora_melee" />
+            <num name="TargetOffset" value="0x000A1E60" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <!--Table 3-->
+        <writeCMD name="AbilityInfo_1">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x00007AC4" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <num name="AbilityInfo_2" value="0x00000001" />
+        <num name="AbilityInfo_3" value="0x0000025F" />
+        <num name="AbilityInfo_4" value="0x01000000" />
+        <!--Table 4-->
+        <writeCMD name="ConvertParams_1">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x00007FAC" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <writeCMD name="ConvertParams_2">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x00007F5C" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <writeCMD name="ConvertParams_3" />
+        <writeCMD name="ConvertParams_4">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x0000801C" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <!--Table 5-->
+        <num name="NodeConvertIndex" value="0x05" />
+    </kirbyHat>
+    <kirbyHat fighterID="0x45" name="KEN">
+        <!--Table 1-->
+        <num name="TopStatusKind" value="0x00000140" />
+        <!--Table 2-->
+        <writeCMD name="AbilityProcesses">
+            <num name="TargetModuleID" value="sora_melee" />
+            <num name="TargetOffset" value="0x0007BA98" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <!--Table 3-->
+        <writeCMD name="AbilityInfo_1">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x000078F0" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <num name="AbilityInfo_2" value="0x00000001" />
+        <num name="AbilityInfo_3" value="0x0000023B" />
+        <num name="AbilityInfo_4" value="0x00000000" />
+        <!--Table 4-->
+        <writeCMD name="ConvertParams_1" />
+        <writeCMD name="ConvertParams_2" />
+        <writeCMD name="ConvertParams_3" />
+        <writeCMD name="ConvertParams_4" />
+        <!--Table 5-->
+        <num name="NodeConvertIndex" value="0x02" />
+    </kirbyHat>
+    <kirbyHat fighterID="0x4C" name="DRLUIGI">
+        <!--Table 1-->
+        <num name="TopStatusKind" value="0x0000017B" />
+        <!--Table 2-->
+        <writeCMD name="AbilityProcesses">
+            <num name="TargetModuleID" value="sora_melee" />
+            <num name="TargetOffset" value="0x00087998" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <!--Table 3-->
+        <writeCMD name="AbilityInfo_1">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x000079E0" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <num name="AbilityInfo_2" value="0x00000001" />
+        <num name="AbilityInfo_3" value="0x00000290" />
+        <num name="AbilityInfo_4" value="0x00000000" />
+        <!--Table 4-->
+        <writeCMD name="ConvertParams_1" />
+        <writeCMD name="ConvertParams_2" />
+        <writeCMD name="ConvertParams_3" />
+        <writeCMD name="ConvertParams_4" />
+        <!--Table 5-->
+        <num name="NodeConvertIndex" value="0x02" />
+    </kirbyHat>
+    <kirbyHat fighterID="0x4D" name="SHADOW">
+        <!--Table 1-->
+        <num name="TopStatusKind" value="0x00000139" />
+        <!--Table 2-->
+        <writeCMD name="AbilityProcesses">
+            <num name="TargetModuleID" value="sora_melee" />
+            <num name="TargetOffset" value="0x000A1ED8" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <!--Table 3-->
+        <writeCMD name="AbilityInfo_1">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x000078FC" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <num name="AbilityInfo_2" value="0x00000001" />
+        <num name="AbilityInfo_3" value="0x00000211" />
+        <num name="AbilityInfo_4" value="0x00000000" />
+        <!--Table 4-->
+        <writeCMD name="ConvertParams_1">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x00007C5C" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <writeCMD name="ConvertParams_2">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x00007B94" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <writeCMD name="ConvertParams_3" />
+        <writeCMD name="ConvertParams_4" />
+        <!--Table 5-->
+        <num name="NodeConvertIndex" value="0x02" />
+    </kirbyHat>
+    <kirbyHat fighterID="0x52" name="RYU">
+        <!--Table 1-->
+        <num name="TopStatusKind" value="0x00000140" />
+        <!--Table 2-->
+        <writeCMD name="AbilityProcesses">
+            <num name="TargetModuleID" value="sora_melee" />
+            <num name="TargetOffset" value="0x0007BA98" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <!--Table 3-->
+        <writeCMD name="AbilityInfo_1">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x000078F0" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <num name="AbilityInfo_2" value="0x00000001" />
+        <num name="AbilityInfo_3" value="0x0000023B" />
+        <num name="AbilityInfo_4" value="0x00000000" />
+        <!--Table 4-->
+        <writeCMD name="ConvertParams_1" />
+        <writeCMD name="ConvertParams_2" />
+        <writeCMD name="ConvertParams_3" />
+        <writeCMD name="ConvertParams_4" />
+        <!--Table 5-->
+        <num name="NodeConvertIndex" value="0x02" />
+    </kirbyHat>
+    <kirbyHat fighterID="0x54" name="KOOPADRY">
+        <!--Table 1-->
+        <num name="TopStatusKind" value="0x000001B5" />
+        <!--Table 2-->
+        <writeCMD name="AbilityProcesses">
+            <num name="TargetModuleID" value="sora_melee" />
+            <num name="TargetOffset" value="0x00088A00" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <!--Table 3-->
+        <writeCMD name="AbilityInfo_1">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x00007A70" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <num name="AbilityInfo_2" value="0x00000001" />
+        <num name="AbilityInfo_3" value="0x000002FE" />
+        <num name="AbilityInfo_4" value="0x00000000" />
+        <!--Table 4-->
+        <writeCMD name="ConvertParams_1">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x000088BC" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <writeCMD name="ConvertParams_2">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x00008814" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <writeCMD name="ConvertParams_3" />
+        <writeCMD name="ConvertParams_4" />
+        <!--Table 5-->
+        <num name="NodeConvertIndex" value="0x02" />
+    </kirbyHat>
+    <kirbyHat fighterID="0x62" name="SCEPTILE">
+        <!--Table 1-->
+        <num name="TopStatusKind" value="0x00000140" />
+        <!--Table 2-->
+        <writeCMD name="AbilityProcesses">
+            <num name="TargetModuleID" value="sora_melee" />
+            <num name="TargetOffset" value="0x0007BA98" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <!--Table 3-->
+        <writeCMD name="AbilityInfo_1">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x000078F0" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <num name="AbilityInfo_2" value="0x00000001" />
+        <num name="AbilityInfo_3" value="0x0000023B" />
+        <num name="AbilityInfo_4" value="0x00000000" />
+        <!--Table 4-->
+        <writeCMD name="ConvertParams_1">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x00008784" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <writeCMD name="ConvertParams_2">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x0000873C" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <writeCMD name="ConvertParams_3" />
+        <writeCMD name="ConvertParams_4" />
+        <!--Table 5-->
+        <num name="NodeConvertIndex" value="0x02" />
+    </kirbyHat>
+    <kirbyHat fighterID="0x85" name="DEATHBORN">
+        <!--Table 1-->
+        <num name="TopStatusKind" value="0x00000133" />
+        <!--Table 2-->
+        <writeCMD name="AbilityProcesses">
+            <num name="TargetModuleID" value="sora_melee" />
+            <num name="TargetOffset" value="0x0007BA98" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <!--Table 3-->
+        <writeCMD name="AbilityInfo_1" />
+        <num name="AbilityInfo_2" value="0x00000000" />
+        <num name="AbilityInfo_3" value="0x00000206" />
+        <num name="AbilityInfo_4" value="0x00000000" />
+        <!--Table 4-->
+        <writeCMD name="ConvertParams_1" />
+        <writeCMD name="ConvertParams_2">
+            <num name="TargetModuleID" value="ft_kirby" />
+            <num name="TargetOffset" value="0x0000868C" />
+            <num name="TargetSection" value="0x05" />
+        </writeCMD>
+        <writeCMD name="ConvertParams_3" />
+        <writeCMD name="ConvertParams_4" />
+        <!--Table 5-->
+        <num name="NodeConvertIndex" value="0x02" />
+    </kirbyHat>
+</kirbyHatList>
